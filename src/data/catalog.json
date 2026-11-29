@@ -5787,6 +5787,481 @@
       ]
     },
     {
+      "id": "bk2-lf4-gln-finalquiz",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf4",
+      "title": "BK2 LF4 · GLN-Finale – Spielpädagogik (schwer)",
+      "description": "13 Fallaufgaben für alle 13 Ich-kann-Kriterien. Wähle alle zutreffenden Aussagen oder ordne alle Fälle zu. Begründe deine Entscheidung vor dem Prüfen in eigenen Worten. Für eine Proberunde ohne Hinweise wähle den Prüfungsmodus.",
+      "example": false,
+      "sources": [],
+      "questions": [
+        {
+          "id": "gln-01-spiel",
+          "prompt": "Eine Fachkraft sagt: „Beim Spielen darf es weder Ziele noch Regeln geben.“ Welche Aussagen ergeben zusammen eine tragfähige Definition von Spiel?",
+          "explanation": "Spiel entsteht aus eigener Motivation und hat seinen Sinn vor allem im Tun. Kinder können dennoch Ziele und Regeln setzen. Ein Lernangebot kann Spiel ermöglichen, aber ein verpflichtendes Endprodukt ist kein Merkmal von Spiel.",
+          "materialIds": [
+            "bk2-lf4-5-0-merkmale-des-spiels",
+            "bk2-lf4-5-4-funktionen-des-spiels",
+            "bk2-lf4-5-7-das-freispiel-im-kindergarten",
+            "bk2-lf4-5-27-spiel-und-sozial-emotionale-entwicklung",
+            "bk2-lf4-5-28-spiel-und-kognitive-entwicklung"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Das Tun ist freiwillig und aus Sicht der Spielenden vor allem in sich sinnvoll."
+            },
+            {
+              "id": "a2",
+              "text": "Das Spiel ist erst dann zweckfrei, wenn die Kinder ohne Spielziel handeln."
+            },
+            {
+              "id": "a3",
+              "text": "Ein selbst gewähltes Spielziel oder vereinbarte Regeln schließen Spiel nicht aus."
+            },
+            {
+              "id": "a4",
+              "text": "Entscheidend ist, dass eine Fachkraft am Ende einen Kompetenzzuwachs nachweisen kann."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a3"
+          ]
+        },
+        {
+          "id": "gln-02-spiel",
+          "prompt": "Im selbst erfundenen Marktspiel können Merkmale, Wirkungen und Ziele gleichzeitig auftreten. Ordne nach der jeweils beschriebenen Funktion im Beispiel zu.",
+          "explanation": "Ein Merkmal beschreibt, wie gespielt wird. Ein Spielziel gibt der Handlung aus Sicht der Kinder eine Richtung. Eine Wirkung kann sich aus dem Spiel ergeben. Das pädagogische Ziel ist eine bewusst gesetzte Absicht der Fachkraft.",
+          "materialIds": [
+            "bk2-lf4-5-0-merkmale-des-spiels",
+            "bk2-lf4-5-4-funktionen-des-spiels",
+            "bk2-lf4-5-7-das-freispiel-im-kindergarten",
+            "bk2-lf4-5-27-spiel-und-sozial-emotionale-entwicklung",
+            "bk2-lf4-5-28-spiel-und-kognitive-entwicklung"
+          ],
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Ein Holzklotz gilt im Marktstand als Kasse.",
+              "right": "Spielmerkmal: Als-ob-Realität"
+            },
+            {
+              "id": "p2",
+              "left": "Die Kinder wollen für ihre Spielfiguren Essen zusammenstellen.",
+              "right": "Spielziel der Kinder"
+            },
+            {
+              "id": "p3",
+              "left": "Beim Aushandeln der Preise erproben die Kinder neue Wörter und Absprachen.",
+              "right": "Mögliche Entwicklungswirkung"
+            },
+            {
+              "id": "p4",
+              "left": "Die Fachkraft bietet Bildkarten an, um mehr Kindern Gesprächseinstiege zu ermöglichen.",
+              "right": "Absicht der pädagogischen Fachkraft"
+            }
+          ]
+        },
+        {
+          "id": "gln-03-entwicklung",
+          "prompt": "Nach Einstürzen verändern Kinder die Stützen einer Kugelbahn, greifen kleine Verbindungsteile und erklären einander ihre Vorgehensweise. Welche Entwicklungsbezüge lassen sich aus diesen Beobachtungen ableiten?",
+          "explanation": "Das Verändern der Stützen kann Problemlösen zeigen, das gezielte Greifen Feinmotorik und das Erklären den Sprachgebrauch. Für eine Aussage über langfristigen Entwicklungsgewinn bräuchte man weitere Beobachtungen.",
+          "materialIds": [
+            "bk2-lf4-5-29-spiel-und-spielforderung-textor",
+            "bk2-lf4-5-27-spiel-und-sozial-emotionale-entwicklung",
+            "bk2-lf4-5-28-spiel-und-kognitive-entwicklung"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die gemeinsame Handlung belegt, dass alle Kinder langfristig denselben Lernzuwachs erzielen."
+            },
+            {
+              "id": "a2",
+              "text": "Das Variieren der Stützen bietet Gelegenheit zum kognitiven Problemlösen."
+            },
+            {
+              "id": "a3",
+              "text": "Das gezielte Greifen kleiner Teile kann feinmotorische Koordination beanspruchen."
+            },
+            {
+              "id": "a4",
+              "text": "Das gegenseitige Erklären schafft einen Anlass für sprachliches Handeln."
+            },
+            {
+              "id": "a5",
+              "text": "Das Sprachhandeln ist hier ohne Bedeutung, weil das Materialziel im Vordergrund steht."
+            }
+          ],
+          "correctOptionIds": [
+            "a2",
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "gln-04-emotional-sozial",
+          "prompt": "Lea ärgert sich über eine verlorene Spielfigur, benennt ihren Ärger und beruhigt sich. Danach handelt sie mit Sam einen Wechsel aus. Welche Einordnung ist fachlich stimmig?",
+          "explanation": "Emotional ist hier der Umgang mit dem eigenen Ärger. Sozial ist die gemeinsame Regelung des Wechsels. Die Bereiche können sich gegenseitig beeinflussen, ohne dass das eine Verhalten automatisch das andere beweist.",
+          "materialIds": [
+            "bk2-lf4-5-27-spiel-und-sozial-emotionale-entwicklung",
+            "bk2-lf4-5-4-funktionen-des-spiels",
+            "bk2-lf4-5-10-rolle-der-padagogischen-fachkraft"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Das Benennen und Regulieren des Ärgers ist vor allem emotional."
+            },
+            {
+              "id": "a2",
+              "text": "Der ausgehandelte Wechsel zählt vor allem zur emotionalen Entwicklung, weil der Ärger der Auslöser war."
+            },
+            {
+              "id": "a3",
+              "text": "Die gegenseitige Vereinbarung zeigt einen sozialen Aushandlungsprozess."
+            },
+            {
+              "id": "a4",
+              "text": "Eine Beruhigung kann Aushandeln erleichtern, ist für sich aber noch kein Beleg dafür."
+            },
+            {
+              "id": "a5",
+              "text": "Unterschiedliche Entwicklungsbereiche können in einer Spielszene nicht gleichzeitig sichtbar sein."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "gln-05-formen",
+          "prompt": "Vier Phasen eines Spiels mit demselben Material. Ordne nach dem jeweils vorherrschenden Handlungsziel zu.",
+          "explanation": "Nicht das Material, sondern der Handlungsschwerpunkt bestimmt die Zuordnung. Erkunden von Wirkungen, Herstellen eines Produkts, Handeln in einer fiktiven Rolle und Befolgen von Spielregeln haben verschiedene Schwerpunkte.",
+          "materialIds": [
+            "bk2-lf4-5-5-spielformen",
+            "bk2-lf4-5-6-rollenspiel",
+            "bk2-lf4-5-29-spiel-und-spielforderung-textor"
+          ],
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Ein Kind prüft wiederholt, wie Klang und Bewegung eines Bauteils auf verschiedenen Böden ausfallen.",
+              "right": "Funktionsspiel"
+            },
+            {
+              "id": "p2",
+              "left": "Die Kinder verbinden Teile gezielt zu einer stabilen Fähranlegestelle.",
+              "right": "Konstruktionsspiel"
+            },
+            {
+              "id": "p3",
+              "left": "Ein Kind spielt die Kapitänin und nutzt ein Teil als Sprechfunkgerät.",
+              "right": "Symbol- und Rollenspiel"
+            },
+            {
+              "id": "p4",
+              "left": "Alle ziehen abwechselnd nach vorher vereinbarten Zugregeln bis zur Ziellinie.",
+              "right": "Regelspiel"
+            }
+          ]
+        },
+        {
+          "id": "gln-06-kooperationsformen",
+          "prompt": "In vier Beobachtungsprotokollen bauen Kinder mit Schienen. Ordne nach Art der Zusammenarbeit zu. Stelle dir anschließend die Entwicklung von nebeneinander zu gemeinsam vor und nenne ein Gegenargument gegen starre Altersgrenzen.",
+          "explanation": "Parallelspiel bedeutet nebeneinander ohne gemeinsames Vorhaben. Beim Miteinander-Spielen entsteht unmittelbare Abstimmung. Organisierte Spiele haben deutlicher verteilte Aufgaben oder Regeln; sie können auf ein gemeinsames Ziel oder einen Vergleich ausgerichtet sein. Die Formen können je nach Gruppe und Situation auch nebeneinander auftreten.",
+          "materialIds": [
+            "bk2-lf4-5-4-funktionen-des-spiels",
+            "bk2-lf4-5-27-spiel-und-sozial-emotionale-entwicklung",
+            "bk2-lf4-5-29-spiel-und-spielforderung-textor"
+          ],
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Jedes Kind baut seine eigene Strecke. Es schaut gelegentlich zur Nachbarstrecke.",
+              "right": "Parallelspiel"
+            },
+            {
+              "id": "p2",
+              "left": "Zwei Kinder verbinden spontan ihre Strecken und handeln eine Kreuzung aus.",
+              "right": "Miteinander-Spielen"
+            },
+            {
+              "id": "p3",
+              "left": "Die Kinder verteilen Bauabschnitte und koordinieren deren Anschlüsse für das gemeinsame Streckennetz.",
+              "right": "Organisiertes Kooperationsspiel"
+            },
+            {
+              "id": "p4",
+              "left": "Die Kinder vereinbaren Bauzeit und Punkte und vergleichen danach die Ergebnisse der Teams.",
+              "right": "Organisiertes Wettbewerbsspiel"
+            }
+          ]
+        },
+        {
+          "id": "gln-07-freispiel",
+          "prompt": "In der Freispielzeit stehen drei Bausätze bereit. Jede Gruppe muss den gewählten Bausatz in zehn Minuten nach demselben Plan fertigstellen. Welche Änderungen schaffen Freispiel, ohne den Schutzrahmen aufzugeben?",
+          "explanation": "Freie Wahl nur eines Materials macht eine verpflichtende Aufgabenfolge noch nicht zum Freispiel. Selbstbestimmte Tätigkeit, zugängliche Räume und Materialien, Zeit sowie verlässliche Grenzen eröffnen Raum für Selbstwirksamkeit und soziale Absprachen.",
+          "materialIds": [
+            "bk2-lf4-5-7-das-freispiel-im-kindergarten",
+            "bk2-lf4-5-10-rolle-der-padagogischen-fachkraft"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Kinder dürfen Thema, Spielpartner und Verlauf innerhalb der Schutzgrenzen mitbestimmen."
+            },
+            {
+              "id": "a2",
+              "text": "Die verbindliche Musterlösung bleibt, aber die Fachkraft bewertet das Ergebnis nicht mehr."
+            },
+            {
+              "id": "a3",
+              "text": "Ein längerer Zeitblock und zugängliche offene Materialien ermöglichen Vertiefung und eigene Ideen."
+            },
+            {
+              "id": "a4",
+              "text": "Damit es Freispiel ist, darf die Fachkraft auch bei Gefährdung keine Grenzen setzen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a3"
+          ]
+        },
+        {
+          "id": "gln-08-schemata",
+          "prompt": "Im Garten schüttet ein Kind Wasser um. Drinnen befördert es Bausteine von Kiste zu Kiste. Wie deutest du die Beobachtung mit dem Begriff Spielschema, ohne dem Kind ein festes Etikett zu geben?",
+          "explanation": "Ein Spielschema beschreibt ein wiederkehrendes Handlungsmuster, das in unterschiedlichen Situationen auftreten kann. Beobachtungen geben Anlass zu pädagogischen Hypothesen und Materialangeboten. Weder beweisen sie ein festes Entwicklungsniveau noch ersetzen sie die Einordnung der Spielform.",
+          "materialIds": [
+            "bk2-lf4-5-8-spielschemata"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Beobachtung reicht aus, um dem Kind eine feste Entwicklungsstufe zuzuschreiben."
+            },
+            {
+              "id": "a2",
+              "text": "Ein wiederkehrendes Muster des Bewegens von Material ist eine mögliche Deutung."
+            },
+            {
+              "id": "a3",
+              "text": "Weitere Beobachtungen und unterschiedliche Behälter können das vermutete Interesse verständlicher machen."
+            },
+            {
+              "id": "a4",
+              "text": "Transportieren beschreibt die gesamte Spielform und schließt Konstruktionsspiel grundsätzlich aus."
+            }
+          ],
+          "correctOptionIds": [
+            "a2",
+            "a3"
+          ]
+        },
+        {
+          "id": "gln-09-schemata",
+          "prompt": "Ordne für jede Beobachtung das passende Handlungsmuster und eine naheliegende Materialidee zu.",
+          "explanation": "Die Vordergrundhandlung liefert den Hinweis: verdecken und wiederfinden, gezielt sortieren, zusammenfügen oder stabilisieren. Die Materialidee soll die jeweilige Frage des Kindes weiter erprobbar machen.",
+          "materialIds": [
+            "bk2-lf4-5-8-spielschemata"
+          ],
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Ein Kind deckt eine Figur wiederholt ab und sucht sie danach.",
+              "right": "Verbergen: Tücher und geeignete Behälter anbieten."
+            },
+            {
+              "id": "p2",
+              "left": "Ein Kind gruppiert Steine immer wieder nach Größe.",
+              "right": "Ordnen: verschieden große, sichere Sortierteile anbieten."
+            },
+            {
+              "id": "p3",
+              "left": "Ein Kind fügt lose Elemente zusammen und löst sie wieder.",
+              "right": "Verbinden: große passende Steckteile anbieten."
+            },
+            {
+              "id": "p4",
+              "left": "Ein Kind verschiebt Gewichte, bis ein Brett nicht mehr kippt.",
+              "right": "Balance: eine geeignete Wippe mit leichten Gewichten anbieten."
+            }
+          ]
+        },
+        {
+          "id": "gln-10-begleitung",
+          "prompt": "Beim Brückenbau will eine Gruppe weiterprobieren. Ein Kind kommt mit seinen Vorschlägen kaum zu Wort. Kurz darauf kippt eine schwere Platte in den Laufweg. Welche Handlungen sind für den beschriebenen Verlauf begründbar?",
+          "explanation": "Beobachten hilft, das Vorhaben zu verstehen. Ein dosierter Impuls kann Beteiligung ermöglichen, ohne das Bauen zu übernehmen. Bei akuter Gefährdung muss die Fachkraft begründet und sofort eingreifen.",
+          "materialIds": [
+            "bk2-lf4-5-10-rolle-der-padagogischen-fachkraft",
+            "bk2-lf4-5-7-das-freispiel-im-kindergarten",
+            "bk2-lf4-5-11-kriterien-zur-beurteilung-von-spielzeug",
+            "bk2-lf4-5-14-spielzeugfreier-kindergarten"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Zunächst beobachten, welche Ideen die Gruppe verfolgt und wer Zugang zum Gespräch hat."
+            },
+            {
+              "id": "a2",
+              "text": "Mit einem kurzen Gesprächsimpuls Platz für den übergangenen Vorschlag schaffen."
+            },
+            {
+              "id": "a3",
+              "text": "Sobald ein Kind übergangen wird, die Brücke selbst entwerfen und die Aufgaben verbindlich verteilen."
+            },
+            {
+              "id": "a4",
+              "text": "Bei der kippenden Platte die Situation sofort sichern und erst danach die Gruppe weiterplanen lassen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2",
+            "a4"
+          ]
+        },
+        {
+          "id": "gln-11-spielzeug",
+          "prompt": "Zur Wahl stehen ein vielseitiger Steckbaukasten mit verschluckbaren Teilen und große, sichere Bauteile mit etwas weniger Möglichkeiten. Die Kita betreut auch Kinder, die Gegenstände in den Mund nehmen. Welche Bewertung ist fachlich tragfähig?",
+          "explanation": "Sicherheit ist eine Voraussetzung und muss zur konkreten Gruppe passen. Unter geeigneten Angeboten helfen unter anderem Spielwert, Entwicklungsangemessenheit, Haltbarkeit und Zugang bei der Auswahl.",
+          "materialIds": [
+            "bk2-lf4-5-11-kriterien-zur-beurteilung-von-spielzeug",
+            "bk2-lf4-5-12-fallbeispiel-und-spielzeugbeispiele-zu-spielformen",
+            "bk2-lf4-5-14-spielzeugfreier-kindergarten"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Verschluckbare Teile sind für den frei zugänglichen Bereich dieser Gruppe ungeeignet."
+            },
+            {
+              "id": "a2",
+              "text": "Mehr Gestaltungsmöglichkeiten gleichen ein konkretes Verschluckrisiko im offenen Regal aus."
+            },
+            {
+              "id": "a3",
+              "text": "Beim geeigneten Material sind Handhabbarkeit, Haltbarkeit und selbstständiger Zugang weiter zu prüfen."
+            },
+            {
+              "id": "a4",
+              "text": "Bei sicheren Bauteilen spielt deren Anregungsgehalt für die Auswahl keine Rolle."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a3"
+          ]
+        },
+        {
+          "id": "gln-12-spielzeugfrei",
+          "prompt": "Das Team möchte ab Montag alle gewohnten Spielsachen entfernen und behauptet, drei Monate ohne Spielzeug würden eine präventive Wirkung garantieren. Welche Korrekturen braucht der Projektplan?",
+          "explanation": "Die im Unterricht beschriebene Fassung ist ein vorbereitetes, zeitlich begrenztes Projekt mit veränderter Rolle der Fachkraft, Elternarbeit und externer Begleitung. Eigene Ideen und der Umgang mit Bedürfnissen sollen unterstützt werden. Der Verzicht allein garantiert keinen Erfolg.",
+          "materialIds": [
+            "bk2-lf4-5-14-spielzeugfreier-kindergarten",
+            "bk2-lf4-5-13-filmauftrag-spielzeugfreier-kindergarten"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Das Vorgehen mit Kindern, Team und Eltern vorbereiten und einen klaren Zeitraum vereinbaren."
+            },
+            {
+              "id": "a2",
+              "text": "Sobald Kinder Langeweile zeigen, jeden Tag ein für alle verpflichtendes Ersatzprogramm vorgeben."
+            },
+            {
+              "id": "a3",
+              "text": "Erwachsene begleiten und beobachten, ohne Spielideen ständig vorzugeben; externe Begleitung wird eingeplant."
+            },
+            {
+              "id": "a4",
+              "text": "Prävention als Projektziel formulieren und Wirkungen anhand von Beobachtungen besprechen."
+            },
+            {
+              "id": "a5",
+              "text": "Nach Ablauf des Projekts müssen herkömmliche Spielsachen dauerhaft verboten bleiben."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "gln-13-digital-spiele",
+          "prompt": "Ein digitales Bauspiel fordert zu gemeinsamen Lösungen heraus, enthält aber Kaufaufforderungen und verlangt unnötige Berechtigungen. Welche Entscheidungen zeigen eine begründete pädagogische Auswahl?",
+          "explanation": "Eine digitale Spielumgebung kann Gestaltung und Kooperation fördern. Vor der Auswahl zählt zugleich, ob Inhalt, Verständlichkeit, Zeit, Werbung, Käufe und Datenverarbeitung zur Gruppe passen. Ein gutes Spielziel hebt Risiken nicht auf; eine ähnliche werbe- und datensparsame Alternative kann dasselbe Ziel unterstützen.",
+          "materialIds": [
+            "bk2-lf4-5-20-digitale-spiele"
+          ],
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Kooperation als Chance prüfen: Können alle Kinder Entscheidungen treffen oder bedient nur eines das Gerät?"
+            },
+            {
+              "id": "a2",
+              "text": "Wenn Kaufaufforderungen und unnötige Berechtigungen nicht zuverlässig vermeidbar sind, eine passendere Alternative wählen."
+            },
+            {
+              "id": "a3",
+              "text": "Gemeinsames Problemlösen wiegt die Datenrisiken auf; die App kann deshalb ohne weitere Prüfung eingesetzt werden."
+            },
+            {
+              "id": "a4",
+              "text": "Eine ausgewählte Alternative zeitlich begrenzen, gemeinsam erproben und mit analogem Bauen verbinden."
+            },
+            {
+              "id": "a5",
+              "text": "Ein Zeitlimit ersetzt die Prüfung von Werbung und Berechtigungen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2",
+            "a4"
+          ]
+        }
+      ],
+      "materialIds": [
+        "bk2-lf4-5-0-merkmale-des-spiels",
+        "bk2-lf4-5-4-funktionen-des-spiels",
+        "bk2-lf4-5-7-das-freispiel-im-kindergarten",
+        "bk2-lf4-5-27-spiel-und-sozial-emotionale-entwicklung",
+        "bk2-lf4-5-28-spiel-und-kognitive-entwicklung",
+        "bk2-lf4-5-29-spiel-und-spielforderung-textor",
+        "bk2-lf4-5-10-rolle-der-padagogischen-fachkraft",
+        "bk2-lf4-5-5-spielformen",
+        "bk2-lf4-5-6-rollenspiel",
+        "bk2-lf4-5-8-spielschemata",
+        "bk2-lf4-5-11-kriterien-zur-beurteilung-von-spielzeug",
+        "bk2-lf4-5-14-spielzeugfreier-kindergarten",
+        "bk2-lf4-5-12-fallbeispiel-und-spielzeugbeispiele-zu-spielformen",
+        "bk2-lf4-5-13-filmauftrag-spielzeugfreier-kindergarten",
+        "bk2-lf4-5-20-digitale-spiele"
+      ]
+    },
+    {
       "id": "bk1-lf1-gesamtquiz",
       "subjectId": "bk1",
       "learningFieldId": "bk1-lf1",

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { catalog } from '../src/data/catalog';
+import { studySheets } from '../src/features/study-sheets/data';
 import { validateCatalog } from '../src/utils/validate';
 import { evaluate, isComplete } from '../src/features/quizzes/engine';
 
@@ -48,4 +49,24 @@ describe('BK2 LF1 bis LF4: Unterrichtsquizze und Lernkarten', () => {
     invalid.flashcardSets.find(s => s.id === 'bk2-lf3-lernkarten')!.cards[0]!.materialIds = [catalog.materials.find(m => m.learningFieldId === 'bk2-lf2')!.id];
     expect(() => validateCatalog(invalid)).toThrow('Ungültige Unterrichtsquelle');
   });
+});
+
+it('deckt im GLN-Finale jedes der 13 BK2-LF4-Kriterien mit einer belegten Aufgabe ab', () => {
+  const quiz = catalog.quizzes.find(item => item.id === 'bk2-lf4-gln-finalquiz')!;
+  const sheet = studySheets.find(item => item.id === 'bk2-lf4')!;
+  expect(quiz).toMatchObject({ subjectId: 'bk2', learningFieldId: 'bk2-lf4', example: false });
+  expect(quiz.questions).toHaveLength(13);
+  const answers = Object.fromEntries(quiz.questions.map((question, index) => {
+    const goal = sheet.objectives![index]!;
+    expect(question.id).toBe(`gln-${String(index + 1).padStart(2, '0')}-${goal.topicId}`);
+    expect(question.materialIds).toEqual(sheet.sections.find(section => section.id === goal.topicId)?.materialIds);
+    expect(question.explanation.length).toBeGreaterThan(60);
+    if (question.type === 'matching') return [question.id, Object.fromEntries(question.pairs.map(pair => [pair.id, pair.id]))];
+    expect(question.type).toBe('multiple');
+    expect(question.correctOptionIds.length).toBeGreaterThan(1);
+    return [question.id, question.correctOptionIds];
+  }));
+  expect(evaluate(quiz.questions, answers)).toMatchObject({ score: 13, total: 13, wrongQuestionIds: [] });
+  const first = quiz.questions[0]!;
+  expect(evaluate(quiz.questions, { ...answers, [first.id]: ['a1'] })).toMatchObject({ score: 12, wrongQuestionIds: [first.id] });
 });
