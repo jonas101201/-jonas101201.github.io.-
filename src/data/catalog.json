@@ -5115,6 +5115,678 @@
       ]
     },
     {
+      "id": "bk2-lf4-spiel-aufbau",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf4",
+      "title": "Spielpädagogik und Raumgestaltung – Aufbauquiz (mittel)",
+      "description": "Stufe 2: 12 neue Fragen zu Spielformen, Freispiel, Entwicklungsbereichen, Raum und Material. Begriffe unterscheiden und auf kurze Situationen anwenden.",
+      "example": false,
+      "sources": [],
+      "questions": [
+        {
+          "id": "spielziel",
+          "type": "single",
+          "prompt": "Kinder erfinden ein Zugspiel und wechseln mehrmals das Ziel der Reise. Welches Spielmerkmal ist hier besonders gut erkennbar?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Der Spielprozess steht im Vordergrund."
+            },
+            {
+              "id": "a2",
+              "text": "Ein äußerer Auftrag bestimmt das Ergebnis."
+            },
+            {
+              "id": "a3",
+              "text": "Ein festes Ergebnis ist der Hauptzweck."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Die Kinder können Ziele verändern, weil der Sinn hier im Spielen selbst liegt.",
+          "materialIds": [
+            "bk2-lf4-5-0-merkmale-des-spiels"
+          ]
+        },
+        {
+          "id": "gefuehl-regeln",
+          "type": "single",
+          "prompt": "Ein Kind benennt seinen Ärger und atmet ruhig weiter. Welcher Entwicklungsbereich zeigt sich in diesem Verhalten vorrangig?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Emotionale Entwicklung durch Wahrnehmen und Regulieren von Gefühlen."
+            },
+            {
+              "id": "a2",
+              "text": "Soziale Entwicklung durch gemeinsames Aushandeln von Regeln."
+            },
+            {
+              "id": "a3",
+              "text": "Motorische Entwicklung durch gezielte Feinbewegungen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Gefühle zu benennen und zu regulieren gehört hier zur emotionalen Entwicklung. Das Aushandeln einer Regel wäre ein sozialer Aspekt.",
+          "materialIds": [
+            "bk2-lf4-5-27-spiel-und-sozial-emotionale-entwicklung"
+          ]
+        },
+        {
+          "id": "funktion-plan",
+          "type": "single",
+          "prompt": "Ein Kind lässt Kugeln über verschiedene Bahnen rollen und vergleicht ihre Geschwindigkeit. Was kennzeichnet diese Spielphase?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Es erkundet eine Handlung und ihre Wirkung."
+            },
+            {
+              "id": "a2",
+              "text": "Es spielt eine vereinbarte Rolle."
+            },
+            {
+              "id": "a3",
+              "text": "Es baut einen Gegenstand mit festgelegtem Endergebnis."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Das wiederholte Ausprobieren von Bewegung und Wirkung steht im Vordergrund. Das passt zum Funktionsspiel.",
+          "materialIds": [
+            "bk2-lf4-5-5-spielformen"
+          ]
+        },
+        {
+          "id": "parallel-bauen",
+          "type": "single",
+          "prompt": "Zwei Kinder bauen nebeneinander verschiedene Türme und sprechen sich dabei nicht ab. Welche soziale Spielform passt am besten?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Parallelspiel."
+            },
+            {
+              "id": "a2",
+              "text": "Organisiertes Kooperationsspiel."
+            },
+            {
+              "id": "a3",
+              "text": "Wettbewerbsspiel mit Rangfolge."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Räumliche Nähe bedeutet noch kein gemeinsames Spielziel. Beide Kinder verfolgen hier ihr eigenes Vorhaben.",
+          "materialIds": [
+            "bk2-lf4-5-4-funktionen-des-spiels"
+          ]
+        },
+        {
+          "id": "freispiel-rahmen",
+          "type": "single",
+          "prompt": "Welcher Rahmen ermöglicht Kindern im Freispiel echte Entscheidungen?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Zeit zum Vertiefen, zugängliches Material und verständliche Grenzen."
+            },
+            {
+              "id": "a2",
+              "text": "Freie Partnerwahl, aber identische Spielschritte für alle."
+            },
+            {
+              "id": "a3",
+              "text": "Freie Materialwahl, aber eine vorgegebene Musterlösung."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Freispiel braucht einen verlässlichen Rahmen. Innerhalb dieses Rahmens sollen Kinder ihr Vorhaben selbst bestimmen können.",
+          "materialIds": [
+            "bk2-lf4-5-7-das-freispiel-im-kindergarten"
+          ]
+        },
+        {
+          "id": "transport",
+          "type": "single",
+          "prompt": "Ein Kind füllt Körbe, trägt sie durch den Raum und leert sie an einer anderen Stelle. Welches Spielschema fällt besonders auf?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Transportieren."
+            },
+            {
+              "id": "a2",
+              "text": "Verbergen."
+            },
+            {
+              "id": "a3",
+              "text": "Verbinden."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Das wiederholte Bewegen von Gegenständen von einem Ort zum anderen ist ein Hinweis auf das Transportschema.",
+          "materialIds": [
+            "bk2-lf4-5-8-spielschemata"
+          ]
+        },
+        {
+          "id": "offenes-material",
+          "type": "single",
+          "prompt": "Welches Materialangebot lässt besonders viele eigene Spielideen zu?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Tücher, Kartons und große Bausteine mit unterschiedlichen Nutzungsmöglichkeiten."
+            },
+            {
+              "id": "a2",
+              "text": "Ein Bausatz mit einer einzigen vorgesehenen Form."
+            },
+            {
+              "id": "a3",
+              "text": "Ein Spielgerät mit nur einer festen Abfolge von Reaktionen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Offene Materialien können Kinder unterschiedlich kombinieren und umdeuten. Ihre Eignung hängt auch von Sicherheit und Zugänglichkeit ab.",
+          "materialIds": [
+            "bk2-lf4-5-11-kriterien-zur-beurteilung-von-spielzeug"
+          ]
+        },
+        {
+          "id": "spielzeugfrei-material",
+          "type": "single",
+          "prompt": "Was gehört zu einem pädagogisch vorbereiteten spielzeugfreien Zeitraum?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Gewohnte Spielsachen zeitweise reduzieren und die Gruppe begleiten."
+            },
+            {
+              "id": "a2",
+              "text": "Alle Materialien entfernen und neue Spielideen sofort bewerten."
+            },
+            {
+              "id": "a3",
+              "text": "Fertige Spielsachen durch einen verbindlichen Bastelplan ersetzen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Der zeitweise Verzicht schafft Raum für eigene Ideen. Er braucht Vorbereitung, Begleitung und geeignete Spielmöglichkeiten.",
+          "materialIds": [
+            "bk2-lf4-5-14-spielzeugfreier-kindergarten"
+          ]
+        },
+        {
+          "id": "raum-orientierung",
+          "type": "single",
+          "prompt": "Welche Raumgestaltung erleichtert es Kindern, Material selbstständig zu finden und zurückzustellen?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Erkennbare Bereiche und erreichbare, feste Materialplätze."
+            },
+            {
+              "id": "a2",
+              "text": "Ein zentraler Vorrat, der nur für Erwachsene erreichbar ist."
+            },
+            {
+              "id": "a3",
+              "text": "Regelmäßig wechselnde Ablagen ohne sichtbare Kennzeichnung."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Feste, gut erkennbare Plätze erleichtern die Orientierung und geben Kindern Handlungsspielraum.",
+          "materialIds": [
+            "bk2-lf4-5-21-kriterien-der-raum-und-materialgestaltung"
+          ]
+        },
+        {
+          "id": "zufall",
+          "type": "single",
+          "prompt": "Ein Kind verliert ein reines Würfelspiel. Welche Schlussfolgerung ist fachlich angemessen?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Der Ausgang sagt hier wenig über Können oder Anstrengung aus."
+            },
+            {
+              "id": "a2",
+              "text": "Die Niederlage belegt eine ungeeignete Spielstrategie."
+            },
+            {
+              "id": "a3",
+              "text": "Mit größerer Anstrengung wäre der Sieg vorhersehbar gewesen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Bei einem reinen Zufallsspiel bestimmen die Würfelergebnisse den Ausgang. Niederlage und Fähigkeit sind getrennt zu betrachten.",
+          "materialIds": [
+            "bk2-lf4-5-16-wettbewerb"
+          ]
+        },
+        {
+          "id": "sicherheit-mitspielen",
+          "type": "single",
+          "prompt": "Ein Kind übernimmt im Rollenspiel immer nur die Hilfsaufgaben anderer. Woran erkennt die Fachkraft mehr als bloßes Dabeisein?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Das Kind kann eigene Rollen und Spielideen einbringen."
+            },
+            {
+              "id": "a2",
+              "text": "Das Kind bleibt während der ganzen Spielzeit im Raum."
+            },
+            {
+              "id": "a3",
+              "text": "Die anderen geben dem Kind regelmäßig dieselbe kleine Aufgabe."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Gleichberechtigte Beteiligung zeigt sich in eigenen Entscheidungen und Einfluss auf das Spiel.",
+          "materialIds": [
+            "bk2-lf4-5-30-resilienz-und-spiel"
+          ]
+        },
+        {
+          "id": "resilienz-ressource",
+          "type": "single",
+          "prompt": "Was beschreibt Resilienz im Zusammenhang mit Spiel am treffendsten?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Herausforderungen mithilfe eigener Fähigkeiten und verlässlicher Unterstützung bewältigen."
+            },
+            {
+              "id": "a2",
+              "text": "Bei schwierigen Aufgaben grundsätzlich keine Hilfe benötigen."
+            },
+            {
+              "id": "a3",
+              "text": "Bei Niederlagen möglichst keine Gefühle zeigen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Resilienz ist veränderlich und hängt auch von Beziehungen und verfügbaren Ressourcen ab.",
+          "materialIds": [
+            "bk2-lf4-5-30-resilienz-und-spiel"
+          ]
+        }
+      ],
+      "materialIds": [
+        "bk2-lf4-5-0-merkmale-des-spiels",
+        "bk2-lf4-5-27-spiel-und-sozial-emotionale-entwicklung",
+        "bk2-lf4-5-5-spielformen",
+        "bk2-lf4-5-4-funktionen-des-spiels",
+        "bk2-lf4-5-7-das-freispiel-im-kindergarten",
+        "bk2-lf4-5-8-spielschemata",
+        "bk2-lf4-5-11-kriterien-zur-beurteilung-von-spielzeug",
+        "bk2-lf4-5-14-spielzeugfreier-kindergarten",
+        "bk2-lf4-5-21-kriterien-der-raum-und-materialgestaltung",
+        "bk2-lf4-5-16-wettbewerb",
+        "bk2-lf4-5-30-resilienz-und-spiel"
+      ]
+    },
+    {
+      "id": "bk2-lf4-spiel-transfer",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf4",
+      "title": "Spielpädagogik und Raumgestaltung – Transferquiz (schwer)",
+      "description": "Stufe 3: 12 neue Fallfragen. Spielbegleitung, Beteiligung, Sicherheit und Raumgestaltung abwägen und pädagogische Entscheidungen begründen.",
+      "example": false,
+      "sources": [],
+      "questions": [
+        {
+          "id": "intervention-stufen",
+          "type": "single",
+          "prompt": "Zwei Kinder streiten über eine Rolle, schlagen aber selbst bereits Ideen vor. Wann ist ein Eingreifen angemessen?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Zunächst beobachten und nur bei Bedarf mit einer Frage unterstützen."
+            },
+            {
+              "id": "a2",
+              "text": "Vor jeder weiteren Idee die Rolle per Los zuteilen."
+            },
+            {
+              "id": "a3",
+              "text": "Den Streit unabhängig von seinem Verlauf immer allein lösen lassen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Die Kinder verhandeln bereits selbst. Ein kurzer Impuls lässt Eigenaktivität bestehen, während die Fachkraft bei Überforderung oder Gefährdung Verantwortung behält.",
+          "materialIds": [
+            "bk2-lf4-5-10-rolle-der-padagogischen-fachkraft"
+          ]
+        },
+        {
+          "id": "schema-gefahr",
+          "type": "single",
+          "prompt": "Ein Kind lässt wiederholt harte Bauteile aus der Höhe fallen; andere laufen darunter vorbei. Welche Reaktion verbindet Sicherheit mit dem Lerninteresse?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Gefährliches Fallenlassen stoppen und weiche Dinge an einer freien Stelle anbieten."
+            },
+            {
+              "id": "a2",
+              "text": "Die harten Bauteile durch gleich schwere Holzkugeln ersetzen."
+            },
+            {
+              "id": "a3",
+              "text": "Alle Fallversuche für die restliche Woche untersagen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Die Grenze gilt der Gefahr. Mit weichen Gegenständen kann das Kind Bewegung und unterschiedliche Wirkungen weiter erforschen.",
+          "materialIds": [
+            "bk2-lf4-5-8-spielschemata"
+          ]
+        },
+        {
+          "id": "rollen-zugang",
+          "type": "single",
+          "prompt": "Eine Rollenspielecke ist eng. Ein Kind mit Rollstuhl interessiert sich für das Spiel, erreicht aber die Requisiten nicht. Was ist der beste erste Schritt?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Mit den Kindern Wege freimachen und Requisiten erreichbar anordnen."
+            },
+            {
+              "id": "a2",
+              "text": "Dem Kind außerhalb der Ecke dauerhaft die Rolle der Kundschaft geben."
+            },
+            {
+              "id": "a3",
+              "text": "Das Spiel nach draußen verlegen und die Rollen vorab fest zuteilen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Der Zugang wird durch räumliche und materielle Barrieren erschwert. Deren Abbau lässt dem Kind und der Gruppe eigene Entscheidungen.",
+          "materialIds": [
+            "bk2-lf4-5-30-resilienz-und-spiel"
+          ]
+        },
+        {
+          "id": "raum-vorschlag",
+          "type": "single",
+          "prompt": "Die Gruppe wünscht sich eine ruhige Höhle. Der vorgeschlagene Platz versperrt den Ausgang. Wie kann die Fachkraft Beteiligung ermöglichen?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Sicherheitsgrenze begründen und mit der Gruppe sichere Varianten ausprobieren."
+            },
+            {
+              "id": "a2",
+              "text": "Die Gruppe über den blockierten Ausgang abstimmen lassen und das Ergebnis übernehmen."
+            },
+            {
+              "id": "a3",
+              "text": "Eine sichere Variante selbst bauen und die Entscheidung erst anschließend mitteilen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Sicherheit ist eine verbindliche Grenze. Beteiligung bleibt möglich, wenn Kinder die Entscheidungen innerhalb dieser Grenze mitgestalten.",
+          "materialIds": [
+            "bk2-lf4-5-21-kriterien-der-raum-und-materialgestaltung"
+          ]
+        },
+        {
+          "id": "wettbewerb-erneut",
+          "type": "single",
+          "prompt": "Nach mehreren Niederlagen möchte ein Kind nicht mehr teilnehmen. Welche Anpassung erlaubt gezieltes Weiterlernen?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Eine freiwillige kooperative Runde mit gemeinsamem Ziel anbieten und die Reaktion beobachten."
+            },
+            {
+              "id": "a2",
+              "text": "Dem Kind unbemerkt einen Sieg verschaffen und die Rangliste beibehalten."
+            },
+            {
+              "id": "a3",
+              "text": "Das Kind verpflichten, die aktuelle Runde zu beenden, bevor es eine andere Aufgabe versuchen darf."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Eine kooperative Variante senkt den Ranglistendruck und macht Beteiligung wieder möglich. Die Beobachtung hilft, die Wirkung der Anpassung zu beurteilen.",
+          "materialIds": [
+            "bk2-lf4-5-16-wettbewerb"
+          ]
+        },
+        {
+          "id": "digital-gestaltung",
+          "type": "single",
+          "prompt": "Zwei Kinder denken bei einem digitalen Rätsel laut nach. Ein drittes Kind schaut nur zu, weil es das Gerät nicht bedienen darf. Welche Anpassung verbessert die Beteiligung?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Bedienung und Mitentscheidung abwechseln und gemeinsam über Lösungswege sprechen."
+            },
+            {
+              "id": "a2",
+              "text": "Dem dritten Kind eine Beobachtungsaufgabe geben und die Bedienung bei den Erfahrenen lassen."
+            },
+            {
+              "id": "a3",
+              "text": "Die Bildschirmzeit verlängern, während die Rollen gleich bleiben."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Begleitung verbessert Beteiligung über verständliche Rollen und echte Mitentscheidung. Mehr Zeit allein beseitigt die Rollenbarriere nicht.",
+          "materialIds": [
+            "bk2-lf4-5-20-digitale-spiele"
+          ]
+        },
+        {
+          "id": "freispiel-impuls",
+          "type": "single",
+          "prompt": "Eine Gruppe baut im Freispiel lange an einer Stadt. Kurz vor Ende zeigt sie neue Ideen. Wie lässt sich der Übergang gestalten?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Das Ende ankündigen und mit der Gruppe vereinbaren, welche Teile stehen bleiben können."
+            },
+            {
+              "id": "a2",
+              "text": "Sofort aufräumen lassen und beim nächsten Mal dieselbe Stadt nach Vorlage bauen."
+            },
+            {
+              "id": "a3",
+              "text": "Die Spielzeit stets unbegrenzt verlängern, sobald ein Kind eine Idee nennt."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Ein angekündigter Übergang respektiert den Tagesablauf. Eine Fortsetzungsmöglichkeit erhält den selbst entwickelten Spielplan.",
+          "materialIds": [
+            "bk2-lf4-5-7-das-freispiel-im-kindergarten"
+          ]
+        },
+        {
+          "id": "schutz-und-forderung",
+          "type": "single",
+          "prompt": "Ein Kind gibt bei einer schwierigen Bauaufgabe schnell auf. Welche Begleitung stärkt seine Bewältigungskompetenz?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Aufgabe mit dem Kind in machbare Schritte teilen und bei Bedarf Hilfe anbieten."
+            },
+            {
+              "id": "a2",
+              "text": "Die Aufgabe künftig vollständig für das Kind übernehmen."
+            },
+            {
+              "id": "a3",
+              "text": "Die Aufgabe erschweren, damit das Kind schneller selbstständig wird."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Passende Herausforderungen und verfügbare Hilfe ermöglichen eigene Handlungserfolge und unterstützen das Bewältigen von Belastungen.",
+          "materialIds": [
+            "bk2-lf4-5-30-resilienz-und-spiel"
+          ]
+        },
+        {
+          "id": "funktionswechsel",
+          "type": "single",
+          "prompt": "Ein Kind probiert zunächst aus, wie sich Klötze stapeln lassen. Später baut es gezielt einen Stall für ein Rollenspiel. Was zeigt der Verlauf?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die vorherrschende Spielform kann sich während derselben Spielsituation verändern."
+            },
+            {
+              "id": "a2",
+              "text": "Die zu Beginn erkennbare Spielform bleibt für das gesamte Spiel maßgeblich."
+            },
+            {
+              "id": "a3",
+              "text": "Eine Rolle im späteren Spiel macht auch das vorherige Erkunden zum Rollenspiel."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Das Erkunden der Wirkung, das gezielte Bauen und das mögliche Rollenspiel haben unterschiedliche Schwerpunkte. Sie können aufeinander folgen.",
+          "materialIds": [
+            "bk2-lf4-5-5-spielformen"
+          ]
+        },
+        {
+          "id": "angebot-auswerten",
+          "type": "single",
+          "prompt": "Mit einem Gruppenspiel sollen Kinder häufiger miteinander sprechen. Welches Beobachtungskriterium passt am direktesten zum Ziel?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Ob mehrere Kinder eigene Vorschläge machen und aufeinander eingehen."
+            },
+            {
+              "id": "a2",
+              "text": "Ob alle Gruppen das Spiel in derselben Zeit beenden."
+            },
+            {
+              "id": "a3",
+              "text": "Ob einzelne Kinder möglichst viele Punkte gewinnen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Beobachtbare Gesprächsbeiträge und Reaktionen passen zum Kommunikationsziel. Spieltempo und Punkte messen andere Aspekte.",
+          "materialIds": [
+            "bk2-lf4-5-15-ein-spiel-entwerfen"
+          ]
+        },
+        {
+          "id": "material-entscheidung",
+          "type": "single",
+          "prompt": "In einer gemischten Gruppe sollen wenige Materialien viele Spielideen ermöglichen. Welche Auswahl begründet diese Ziele am besten?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Große, vielseitige und für die Gruppe sichere Teile an erreichbaren Ablagen bereitstellen."
+            },
+            {
+              "id": "a2",
+              "text": "Ein detailliertes Themen-Set wählen und die Verwendung jedes Teils fest vorgeben."
+            },
+            {
+              "id": "a3",
+              "text": "Kleine Spezialteile für viele Bauweisen sichtbar, aber unerreichbar lagern."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Vielseitigkeit unterstützt eigene Ideen. Sicherheit und selbstständiger Zugang müssen gleichzeitig berücksichtigt werden.",
+          "materialIds": [
+            "bk2-lf4-5-11-kriterien-zur-beurteilung-von-spielzeug"
+          ]
+        },
+        {
+          "id": "kooperation-ziel",
+          "type": "single",
+          "prompt": "Drei Kinder spielen mit denselben Schienen. Erst bauen sie getrennt, dann verbinden sie die Strecken nach einem gemeinsamen Plan. Welcher Beobachtungsbefund zeigt die Veränderung am deutlichsten?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Kinder stimmen Teile und Handlungen auf ein gemeinsames Ergebnis ab."
+            },
+            {
+              "id": "a2",
+              "text": "Die Kinder benutzen dieselbe Sorte von Material."
+            },
+            {
+              "id": "a3",
+              "text": "Die Kinder bewegen sich während des Bauens im selben Raum."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Entscheidend ist die Abstimmung auf ein gemeinsames Ziel. Gleiches Material und räumliche Nähe können auch beim Parallelspiel vorkommen.",
+          "materialIds": [
+            "bk2-lf4-5-4-funktionen-des-spiels"
+          ]
+        }
+      ],
+      "materialIds": [
+        "bk2-lf4-5-10-rolle-der-padagogischen-fachkraft",
+        "bk2-lf4-5-8-spielschemata",
+        "bk2-lf4-5-30-resilienz-und-spiel",
+        "bk2-lf4-5-21-kriterien-der-raum-und-materialgestaltung",
+        "bk2-lf4-5-16-wettbewerb",
+        "bk2-lf4-5-20-digitale-spiele",
+        "bk2-lf4-5-7-das-freispiel-im-kindergarten",
+        "bk2-lf4-5-5-spielformen",
+        "bk2-lf4-5-15-ein-spiel-entwerfen",
+        "bk2-lf4-5-11-kriterien-zur-beurteilung-von-spielzeug",
+        "bk2-lf4-5-4-funktionen-des-spiels"
+      ]
+    },
+    {
       "id": "bk1-lf1-gesamtquiz",
       "subjectId": "bk1",
       "learningFieldId": "bk1-lf1",
