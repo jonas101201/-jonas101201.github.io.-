@@ -3596,6 +3596,198 @@
     }
   },
   {
+    "id": "bk2-lf4-raumgestaltung",
+    "subjectId": "bk2",
+    "learningFieldId": "bk2-lf4",
+    "title": "Raumgestaltung in der Kita",
+    "description": "Raum und Material fachlich beurteilen, Bildungsgelegenheiten erkennen, Kinder an der Planung beteiligen und Raumkonzepte vergleichen.",
+    "updatedAt": "2026-12-01",
+    "sections": [
+      {
+        "id": "kriterien",
+        "title": "1. Kriterien der Raum- und Materialgestaltung",
+        "materialIds": [
+          "bk2-lf4-5-21-kriterien-der-raum-und-materialgestaltung"
+        ],
+        "intro": "Räume beeinflussen, was Kinder selbstständig tun können, wo sie sich begegnen und ob sie ungestört spielen können. Die Kriterien gelten drinnen und draußen. Beurteile einen Raum danach, wie die Kinder ihn tatsächlich nutzen können.",
+        "takeaway": "Orientierung heißt: Ich weiß, wo etwas ist. Zugänglichkeit heißt: Ich komme selbst heran und kann es benutzen.",
+        "table": {
+          "headers": [
+            "Kriterium",
+            "Bedeutung und Beispiel"
+          ],
+          "rows": [
+            [
+              "Funktionalität",
+              "Die Ausstattung passt zur Tätigkeit. In der Bauecke gibt es genug freie Fläche und einen Platz, an dem Bauwerke stehen bleiben können."
+            ],
+            [
+              "Orientierung",
+              "Die Aufteilung ist verständlich. Fotos an Kisten und feste Materialplätze helfen beim Finden und Aufräumen."
+            ],
+            [
+              "Zugänglichkeit",
+              "Geeignetes Material ist sichtbar, erreichbar und handhabbar. Niedrige Regale, leichte Kisten und freie Wege helfen dabei."
+            ],
+            [
+              "Veränderbarkeit",
+              "Die Einrichtung lässt sich an Interessen und Projekte anpassen. Tücher, Matten und bewegliche Elemente machen aus einer freien Fläche zeitweise eine Höhle oder eine Bewegungslandschaft."
+            ],
+            [
+              "Sicherheit",
+              "Stabile Möbel, altersgerechtes Material und freie Wege schaffen Schutz. Überschaubare Herausforderungen wie ein niedriges Balancierpodest bleiben möglich."
+            ],
+            [
+              "Licht",
+              "Die Beleuchtung passt zur Tätigkeit. Am Maltisch hilft helles, blendarmes Licht, in der Ruheecke kann gedämpftes Licht angenehm sein."
+            ],
+            [
+              "Farbe",
+              "Farben können Bereiche erkennbar machen und die Atmosphäre beeinflussen. Ihre Wirkung hängt auch von Licht, Einrichtung und Nutzung ab."
+            ],
+            [
+              "Akustik",
+              "Lautstärke und Nachhall beeinflussen Gespräche und Konzentration. Abstand zwischen lauten und ruhigen Zonen sowie schallabsorbierende Materialien helfen."
+            ]
+          ]
+        },
+        "points": [
+          "Eine inklusive Lernumgebung ermöglicht allen Kindern Teilhabe und Zugehörigkeit. Barrierearm bedeutet, körperliche, sprachliche, sensorische und organisatorische Hindernisse möglichst zu verringern. Beispiele sind breite Wege, Bildsymbole, verschiedene Greifmöglichkeiten und ein ruhiger Rückzugsort.",
+          "Entwicklungsorientiert heißt, dass ein Angebot zum Entwicklungsstand passt und eine erreichbare Herausforderung bietet. Bedürfnisorientiert heißt, dass der Raum etwa Bewegung, Ruhe, Nähe und selbstständiges Handeln ermöglicht.",
+          "Material nach Interesse, Entwicklungsstand und Handhabung auswählen. Übersichtlich anbieten und austauschen, wenn sich die Spielideen verändern. Material mit höherem Risiko kann unter Begleitung eingesetzt werden."
+        ],
+        "caseStudy": {
+          "scenario": "Die Bausteine stehen in einem hohen, geschlossenen Schrank. Die Kinder müssen jedes Mal eine Fachkraft fragen, wenn sie bauen möchten.",
+          "analysis": "Die Zugänglichkeit ist eingeschränkt, weil die Kinder das Material nicht selbst holen können. Die fehlende Sichtbarkeit erschwert zusätzlich die Orientierung.",
+          "action": "Geeignete Bausteine in leichten, mit Fotos beschrifteten Kisten auf Kinderhöhe anbieten. Anschließend beobachten, ob die Kinder die Bauecke selbstständiger nutzen und das Material wiederfinden."
+        }
+      },
+      {
+        "id": "bildungsgelegenheiten",
+        "title": "2. Was Räume Kindern ermöglichen",
+        "materialIds": [
+          "bk2-lf4-5-22-merkmale-von-raumen-gruppenarbeit",
+          "bk2-lf4-5-21-kriterien-der-raum-und-materialgestaltung"
+        ],
+        "intro": "Die Einrichtung eines Raums eröffnet bestimmte Erfahrungen. Eine flache, freie Fläche ermöglicht Bewegung. Rampen, Tunnel und verschiedene Untergründe schaffen zusätzliche Gelegenheiten für Gleichgewicht und Körperwahrnehmung.",
+        "takeaway": "Eine Gestaltungsidee fachlich begründen heißt, die mögliche Tätigkeit des Kindes und die Erfahrung dahinter zu benennen.",
+        "table": {
+          "headers": [
+            "Bildungsbereich",
+            "Gestaltungsidee",
+            "Mögliche Erfahrung"
+          ],
+          "rows": [
+            [
+              "Körper und Gesundheit",
+              "Niedrige Podeste, Rampen und verschiedene Untergründe",
+              "Kinder balancieren, wechseln ihre Körperposition und schätzen ein, was sie sich zutrauen."
+            ],
+            [
+              "Kognition und Sprache",
+              "Bilderbücher, Alltagsgegenstände und eine ruhige Gesprächsecke",
+              "Kinder benennen Dinge, erzählen von Erfahrungen und erklären einander ihre Ideen."
+            ],
+            [
+              "Wahrnehmen, Entdecken und Forschen",
+              "Eine Wasserstation mit verschieden geformten Gefäßen und Trichtern",
+              "Kinder füllen um, vergleichen, stellen Vermutungen auf und probieren sie aus."
+            ],
+            [
+              "Soziale Erfahrungen",
+              "Ein Treffpunkt für kleine Gruppen und ein separater Rückzugsort",
+              "Kinder suchen sich Gesellschaft, handeln Spielideen aus oder entscheiden sich für Ruhe."
+            ]
+          ]
+        },
+        "points": [
+          "Die Fachkraft prüft, wann und unter welchen Bedingungen ein Raum tatsächlich zugänglich ist. Ein eingerichtetes Atelier eröffnet wenig selbstständiges Handeln, wenn Material oder Raum die meiste Zeit verschlossen bleiben.",
+          "An den Spielideen anknüpfen. Wenn Kinder draußen ständig Wasser umleiten, können Rinnen und unterschiedlich hohe Ablagen zum Forschen anregen."
+        ],
+        "caseStudy": {
+          "scenario": "Neben der Leseecke wird viel getobt. Kinder beginnen dort ein Buch anzuschauen und gehen nach kurzer Zeit wieder.",
+          "analysis": "Beide Bereiche haben eine pädagogische Funktion. Die Lage und die Akustik erschweren jedoch ruhiges Lesen und Gespräche.",
+          "action": "Mit den Kindern einen ruhigeren, gut beleuchteten Standort auswählen. Danach prüfen, ob sie länger bei Büchern bleiben und sich dort leichter unterhalten können."
+        }
+      },
+      {
+        "id": "partizipation",
+        "title": "3. Kinder an der Raumplanung beteiligen",
+        "materialIds": [
+          "bk2-lf4-5-23-raum-und-partizipation",
+          "bk2-lf4-5-24-interessenfragebogen"
+        ],
+        "intro": "Partizipation bedeutet, dass Kinder durch ihre Ideen und Entscheidungen Einfluss auf den Raum nehmen, den sie später nutzen. Sie können bei Bedarfsermittlung, Ideenfindung, Planung, Umsetzung und Auswertung beteiligt werden.",
+        "takeaway": "Kinder können zeigen, was sie brauchen, Vorschläge entwickeln und über umsetzbare Möglichkeiten mitentscheiden. Das Team erklärt den Rahmen und meldet zurück, was daraus wird.",
+        "points": [
+          "Bedarf erkunden. Kinder zeigen Lieblingsorte und störende Stellen bei einem Rundgang. Ein Interessenfragebogen, Gespräche und Beobachtungen ergänzen einander.",
+          "Ideen sichtbar machen. Vorschläge sammeln und mit Fotos auf einem Grundriss oder mit einem Schuhkartonmodell darstellen. So können auch Kinder mitentscheiden, die ihre Ideen eher zeigen als erklären.",
+          "Entscheiden und erproben. Machbare Vorschläge mit den Kindern besprechen, etwa mit Klebepunkten abstimmen und die Veränderung testen. Danach beobachten und gemeinsam fragen, wer den Raum wie nutzt.",
+          "Schutz, Aufsicht, verfügbare Fläche und Budget bestimmen, was umsetzbar ist. Wünsche nach Rückzug oder barrierearmem Zugang im Gespräch berücksichtigen, auch wenn sie von wenigen Kindern geäußert werden."
+        ],
+        "caseStudy": {
+          "scenario": "Im Unterrichtsbeispiel plante eine Kita mit den Kindern die Nutzung ihrer Räume neu. Die Kinder entwickelten Ideen, besichtigten das Haus, arbeiteten mit Fotos am Grundriss, stimmten mit Klebepunkten ab und bauten Modelle.",
+          "analysis": "Die Kinder konnten vom ersten Vorschlag bis zur konkreten Einrichtung mitwirken. Begehung, Fotos und Modelle machten räumliche Entscheidungen verständlich.",
+          "action": "Für einen eigenen Gruppenraum zuerst klären, was zur Wahl steht. Kinder Ideen zeigen und ausprobieren lassen, die Entscheidung sichtbar machen und nach der Umgestaltung gemeinsam prüfen, was sich verbessert hat.",
+          "sourceBased": true
+        }
+      },
+      {
+        "id": "raumkonzepte",
+        "title": "4. Geschlossen, teiloffen und offen",
+        "materialIds": [
+          "bk2-lf4-5-25-raumkonzepte-offen-teiloffen-und-geschlossen",
+          "bk2-lf4-5-26-raumkonzepte-vergleichstabelle"
+        ],
+        "intro": "Die drei Unterrichtsmodelle unterscheiden sich vor allem darin, wie fest die Gruppenzugehörigkeit den Alltag bestimmt und wann Kinder Funktionsräume frei wählen. Ein Funktionsraum ist auf bestimmte Tätigkeiten ausgerichtet, etwa ein Atelier oder ein Bewegungsraum.",
+        "takeaway": "Geschlossen bedeutet Alltag in der festen Gruppe. Teiloffen verbindet Stammgruppen mit Öffnungszeiten. Offen organisiert den Alltag überwiegend über frei wählbare Funktionsräume.",
+        "table": {
+          "headers": [
+            "Aspekt",
+            "Geschlossen",
+            "Teiloffen",
+            "Offen"
+          ],
+          "rows": [
+            [
+              "Organisation und Tag",
+              "Feste Gruppe, vertraute Bezugspersonen und eigener Raum mit mehreren Spielbereichen. Vieles findet in der Gruppe statt.",
+              "Die Stammgruppe bleibt. In Öffnungsphasen wählen Kinder gruppenübergreifend Räume und Angebote. Gemeinsamer Beginn und Abschluss sind möglich.",
+              "Die Kinder wählen im Unterrichtsmodell im Alltag überwiegend Funktionsräume. Das Team regelt Zuständigkeiten und Aufsicht."
+            ],
+            [
+              "Pädagogischer Schwerpunkt",
+              "Zugehörigkeit, Verlässlichkeit und ein überschaubarer Ablauf.",
+              "Verlässliche Beziehungen und zunehmende Wahlmöglichkeiten.",
+              "Eigeninitiative, freie Wahl und Lernen nach Interessen."
+            ],
+            [
+              "Vorteile",
+              "Vertraute Beziehungen und Rituale können Orientierung und emotionale Sicherheit geben.",
+              "Kinder können von ihrer vertrauten Gruppe aus weitere Räume, Fachkräfte und Spielpartner kennenlernen.",
+              "Spezialisierte Räume ermöglichen vielfältige Tätigkeiten und Kontakte. Fachkräfte erleben Kinder in unterschiedlichen Situationen."
+            ],
+            [
+              "Anforderungen",
+              "Die Auswahl an Tätigkeiten und Kontakten kann innerhalb eines Gruppenraums begrenzt sein.",
+              "Wechsel zwischen Gruppen- und Öffnungszeiten brauchen erkennbare Regeln und Absprachen.",
+              "Viele Wahlmöglichkeiten können manche Kinder überfordern. Orientierung, Eingewöhnung, Rückzug und verlässliche Ansprechpersonen müssen organisiert sein."
+            ]
+          ]
+        },
+        "points": [
+          "Bei der Zielgruppe auf die Bedürfnisse achten. Jüngeren oder neu eingewöhnten Kindern helfen oft vertraute Personen und klare Übergänge. Auch in einer offenen Kita lassen sich dafür feste Anlaufpunkte einrichten.",
+          "Raumangebot, Teamabsprachen, Aufsicht und verfügbarer Personaleinsatz beeinflussen, welche Öffnung möglich ist. Aus der Bezeichnung allein lassen sich die Kosten einer Einrichtung nicht ableiten."
+        ],
+        "caseStudy": {
+          "scenario": "Alle Kinder starten in ihrer Stammgruppe. Nach dem Morgenkreis können sie zwischen Bauraum, Atelier und Garten wählen. Vor dem Mittagessen treffen sie sich wieder in ihrer Gruppe.",
+          "analysis": "Das ist teiloffene Arbeit. Die Stammgruppe bleibt als fester Bezug erhalten und die Funktionsbereiche werden zeitweise für alle geöffnet.",
+          "action": "Die Öffnungsphasen und verfügbaren Räume sichtbar machen, etwa mit Symbolen und einer Fototafel. Kindern bei Bedarf anbieten, gemeinsam einen neuen Bereich zu erkunden."
+        }
+      }
+    ]
+  },
+  {
     "id": "bk1-lf3",
     "subjectId": "bk1",
     "learningFieldId": "bk1-lf3",

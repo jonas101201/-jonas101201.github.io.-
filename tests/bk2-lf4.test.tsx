@@ -4,11 +4,24 @@ import { cleanup, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { LanguageProvider } from '../src/i18n/LanguageProvider';
-import { StudySheetPage } from '../src/features/study-sheets/StudySheetPages';
+import { StudySheetList, StudySheetPage } from '../src/features/study-sheets/StudySheetPages';
 import { studySheets, validateStudySheets } from '../src/features/study-sheets/data';
 
 const sheet = studySheets.find(s => s.id === 'bk2-lf4')!;
 afterEach(cleanup);
+
+it('zeigt den eigenständigen Raumgestaltungs-Lernzettel unter BK2 LF4 und öffnet ihn', async () => {
+  render(<LanguageProvider><MemoryRouter initialEntries={['/lernzettel']}><Routes>
+    <Route path="/lernzettel" element={<StudySheetList subjectId="bk2" learningFieldId="bk2-lf4" embedded/>}/>
+    <Route path="/lernzettel/:id" element={<StudySheetPage/>}/>
+  </Routes></MemoryRouter></LanguageProvider>);
+
+  expect(screen.getByRole('link', { name: sheet.title })).toBeTruthy();
+  await userEvent.setup().click(screen.getByRole('link', { name: 'Raumgestaltung in der Kita' }));
+  expect(screen.getByRole('heading', { level: 1, name: 'Raumgestaltung in der Kita' })).toBeTruthy();
+  expect(screen.getByRole('link', { name: /4\. Geschlossen, teiloffen und offen/ })).toBeTruthy();
+});
+
 describe('BK2 LF4 nach den Ich-kann-Kriterien', () => {
   it('ordnet alle 13 Kriterien passenden, belegten Kapiteln zu und erhält alte Themenlinks', () => {
     expect(sheet.objectives).toHaveLength(13);

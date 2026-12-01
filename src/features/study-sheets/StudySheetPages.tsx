@@ -26,8 +26,11 @@ export function StudySheetList({ subjectId, learningFieldId, embedded = false }:
     const subjects = availableSubjects.filter(s => (!subjectId || s.id === subjectId) && (subject === 'alle' || s.id === subject));
     const fields = catalog.learningFields.filter(f => subjects.some(s => s.id === f.subjectId) && (!filters.field || f.id === filters.field));
     const scopes = [
-        ...fields.map(field => ({ id: field.id, subjectId: field.subjectId, field, sheet: studySheets.find(s => s.learningFieldId === field.id) })),
-        ...studySheets.filter(sheet => !sheet.learningFieldId && !learningFieldId && subjects.some(s => s.id === sheet.subjectId)).map(sheet => ({ id: sheet.id, subjectId: sheet.subjectId, field: undefined, sheet })),
+        ...fields.flatMap(field => {
+            const sheets = studySheets.filter(sheet => sheet.learningFieldId === field.id);
+            return (sheets.length ? sheets : [undefined]).map(sheet => ({ subjectId: field.subjectId, field, sheet }));
+        }),
+        ...studySheets.filter(sheet => !sheet.learningFieldId && !learningFieldId && subjects.some(s => s.id === sheet.subjectId)).map(sheet => ({ subjectId: sheet.subjectId, field: undefined, sheet })),
     ];
     const matches = scopes.filter(({ subjectId: scopeSubject, field, sheet }) =>
         !term || `${tr(subjectName(scopeSubject))} ${field ? `LF ${field.number}` : ''} ${sheet ? `${sheetSearchText(sheet)} ${sheetSearchText(translateTree(sheet, language))}` : 'Noch keine Unterlagen'}`.toLocaleLowerCase('de').includes(term)

@@ -42,7 +42,7 @@ export type StudyTopic = z.infer<typeof SectionSchema>;
 
 export function validateStudySheets(input: unknown): StudySheet[] {
   const sheets = z.array(SheetSchema).parse(input);
-  if (new Set(sheets.map(s => s.id)).size !== sheets.length || new Set(sheets.map(s => `${s.subjectId}:${s.learningFieldId ?? ''}`)).size !== sheets.length) throw new Error('Doppelter Lernzettel');
+  if (new Set(sheets.map(s => s.id)).size !== sheets.length) throw new Error('Doppelter Lernzettel');
   for (const sheet of sheets) {
     if (!catalog.subjects.some(s => s.id === sheet.subjectId)) throw new Error(`Unbekanntes Fach: ${sheet.id}`);
     if ((sheet.learningFieldId || ['bk1', 'bk2'].includes(sheet.subjectId)) && !catalog.learningFields.some(f => f.id === sheet.learningFieldId && f.subjectId === sheet.subjectId)) throw new Error(`Ungültiges Lernfeld: ${sheet.id}`);

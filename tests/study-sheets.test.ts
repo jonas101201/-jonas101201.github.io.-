@@ -5,7 +5,7 @@ import { sheetSearchText, studySheets, studyTopics, topicPath, validateStudyShee
 describe('Lernzettel aus den Unterrichtsunterlagen', () => {
   it('verknüpft Lernzettel nur mit belegten Fächern und Lernfeldern', () => {
     const available = new Set(catalog.materials.filter(m => !m.example).map(m => `${m.subjectId}:${m.learningFieldId ?? ''}`));
-    expect(studySheets).toHaveLength(8);
+    expect(studySheets).toHaveLength(9);
     for (const sheet of studySheets) expect(available.has(`${sheet.subjectId}:${sheet.learningFieldId ?? ''}`)).toBe(true);
     expect(studySheets.every(s => s.sections.length >= 4)).toBe(true);
   });
@@ -16,7 +16,7 @@ describe('Lernzettel aus den Unterrichtsunterlagen', () => {
       expect(() => validateStudySheets(changed)).toThrow('Ungültige Lernzettelquelle');
     }
   });
-  it('weist doppelte Lernfelder und beschädigte Tabellen zurück', () => {
+  it('weist doppelte Lernzettel-IDs und beschädigte Tabellen zurück', () => {
     expect(() => validateStudySheets([...studySheets, studySheets[0]])).toThrow('Doppelter Lernzettel');
     const changed = structuredClone(studySheets);
     const table = changed.flatMap(s => s.sections).find(s => s.table)!.table!;
