@@ -69,6 +69,30 @@ for character,(celebrate,greet) in CHARACTERS.items():
             elif n.startswith("Lens_"):obj.hide_render=accessory!="Lens_"
             elif n.startswith("Eye_"):obj.hide_render=accessory=="Lens_"
             elif n.startswith("Face_"):obj.hide_render=n!="Face_"+expression
+    if environ.get("COMPANION_HD_POSTERS") == "1":
+        scene.render.resolution_x = scene.render.resolution_y = 352
+        core_only = environ.get("COMPANION_HD_CORE_ONLY") == "1"
+        for stage in range(4):
+            prefix = f"{character}-stage-{stage}" if stage else character + "-poster"
+            style(stage, "neutral")
+            scene.cycles.samples = 24
+            render(scene, prefix + "-hd")
+            if core_only:
+                continue
+            scene.cycles.samples = 8
+            for suffix, expression, lens in (("dual", "neutral", True), ("smile", "happy", False), ("dual-smile", "happy", True)):
+                style(stage, expression, "Lens_" if lens else None)
+                render(scene, f"{character}-stage-{stage}-{suffix}-hd")
+        if core_only:
+            continue
+        overlays = {"rings-holo": "Accessory_ring", "crystals-satellite": "Accessory_crystals",
+                    "particles-stardust": "Accessory_particles", "crown-stellar": "Accessory_stellar",
+                    "garden-flower-crown": "Accessory_garden"}
+        for item, prefix in overlays.items():
+            for obj in geometry: obj.hide_render = not obj.name.startswith(prefix)
+            render(scene, f"{character}-{item}-hd")
+        continue
+
     if environ.get("COMPANION_EXTRA_EXPRESSIONS") == "1":
         for stage in range(4):
             for expression in ("excited","curious","focused","surprised","proud","thoughtful"):

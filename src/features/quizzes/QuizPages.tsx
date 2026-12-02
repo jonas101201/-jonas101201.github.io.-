@@ -48,7 +48,8 @@ function QuizSession({ quiz, mode }: {
     const [answers, setAnswers] = useState<Record<string, Answer>>({});
     const [index, setIndex] = useState(0);
     const [checked, setChecked] = useState(false);
-    const [finished, setFinished] = useState(false);
+    const [result, setResult] = useState<ReturnType<typeof evaluate> | null>(null);
+    const finished = result !== null;
     const saved = useRef(false);
     const startedAt = useRef(Date.now());
     const [reward, setReward] = useState<{ xp: number; credits: number } | null>(null);
@@ -58,40 +59,39 @@ function QuizSession({ quiz, mode }: {
     const { saveQuiz, persistenceEnabled, warning } = useProgress();
     const question = questions[index];
     useEffect(() => { focus.current?.focus({ preventScroll: true }); }, [index, finished]);
-    const result = evaluate(questions, answers);
     function finish() {
-        if (!saved.current) {
-            const id = crypto.randomUUID();
-            const date = new Date().toISOString();
-            saveQuiz({ id, quizId: quiz.id, mode, date, ...result });
-            if (questions.length === quiz.questions.length) {
-                const version = roundVersion.current;
-                void recordLearningCompletion({
-                    id, at: date, kind: mode === 'exam' ? 'exam' : 'quiz', contentId: quiz.id,
-                    subjectId: quiz.subjectId, learningFieldId: quiz.learningFieldId,
-                    attempted: questions.length, total: quiz.questions.length, correct: result.score,
-                    elapsedMs: Date.now() - startedAt.current,
-                }).then(result => { if (roundVersion.current === version) setReward(result); });
-            }
-            saved.current = true;
+        if (saved.current) return;
+        saved.current = true;
+        const result = evaluate(questions, answers);
+        setResult(result);
+        const id = crypto.randomUUID();
+        const date = new Date().toISOString();
+        saveQuiz({ id, quizId: quiz.id, mode, date, ...result });
+        if (questions.length === quiz.questions.length) {
+            const version = roundVersion.current;
+            void recordLearningCompletion({
+                id, at: date, kind: mode === 'exam' ? 'exam' : 'quiz', contentId: quiz.id,
+                subjectId: quiz.subjectId, learningFieldId: quiz.learningFieldId,
+                attempted: questions.length, total: quiz.questions.length, correct: result.score,
+                elapsedMs: Date.now() - startedAt.current,
+            }).then(reward => { if (roundVersion.current === version) setReward(reward); });
         }
-        setFinished(true);
     }
-    function restart(wrongOnly = false) {
-        const next = wrongOnly ? questions.filter(q => result.wrongQuestionIds.includes(q.id)) : quiz.questions;
+    function restart(wrongQuestionIds?: string[]) {
+        const next = wrongQuestionIds ? questions.filter(q => wrongQuestionIds.includes(q.id)) : quiz.questions;
         setQuestions(prepareQuestions(next));
         setAnswers({});
         setIndex(0);
         setChecked(false);
-        setFinished(false);
+        setResult(null);
         saved.current = false;
         startedAt.current = Date.now();
         roundVersion.current++;
         setReward(null);
     }
     const sessionHeader = <LearningSessionHeader title={tr(quiz.title)} context={`${tr(subjectName(quiz.subjectId))} / ${tr(fieldName(quiz.learningFieldId))}`} description={mode === 'learn' ? tr('Lernmodus · Direktes Feedback nach jeder Antwort.') : tr('Prüfungsmodus · Die Auswertung erhältst du am Ende.')} backTo={mode === 'exam' ? '/pruefungstraining' : '/quizze'} backLabel={tr(mode === 'exam' ? 'Prüfungstraining' : 'Alle Quizze')} current={finished ? questions.length : index} total={questions.length} positionLabel={finished ? tr('Quiz abgeschlossen') : tr('Frage {0} von {1}', [index + 1, questions.length])} progressLabel={tr('Quizfortschritt')}>{quiz.example && <ExampleBadge/>}</LearningSessionHeader>;
-    if (finished)
-        return <div className="learning-session">{sessionHeader}<div className="quiz-result glass"><span className="feature-icon violet"><Trophy size={30}/></span><CompletionReward reward={reward} encouraging={result.score < result.total}/><p className="eyebrow">{tr("DEIN ERGEBNIS")}</p><h2 className="result-percent" tabIndex={-1} ref={focus}>{Math.round(result.score / result.total * 100)}<span> %</span></h2><h2>{result.score === result.total ? tr('Alle Fragen richtig beantwortet') : tr('Quiz abgeschlossen')}</h2><p className="muted">{result.score}{tr(" von ")}{result.total}{tr(" Fragen richtig \u00B7 ")}{mode === 'exam' ? tr('Prüfungsmodus') : tr('Lernmodus')}</p><p className="muted">{tr(persistenceEnabled && !warning ? 'Das Ergebnis ist in deinem lokalen Lernverlauf erfasst.' : 'Das Ergebnis bleibt bis zum Neuladen oder Schließen in diesem Tab.')}</p><div className="button-row centered"><button className="button primary" onClick={() => restart()}><RotateCcw size={16}/>{tr("Alles wiederholen")}</button>{result.wrongQuestionIds.length > 0 && <button className="button secondary" onClick={() => restart(true)}>{tr("Nur Fehler wiederholen (")}{result.wrongQuestionIds.length})</button>}</div></div>
+    if (result)
+        return <div className="learning-session">{sessionHeader}<div className="quiz-result glass"><span className="feature-icon violet"><Trophy size={30}/></span><CompletionReward reward={reward} encouraging={result.score < result.total}/><p className="eyebrow">{tr("DEIN ERGEBNIS")}</p><h2 className="result-percent" tabIndex={-1} ref={focus}>{Math.round(result.score / result.total * 100)}<span> %</span></h2><h2>{result.score === result.total ? tr('Alle Fragen richtig beantwortet') : tr('Quiz abgeschlossen')}</h2><p className="muted">{result.score}{tr(" von ")}{result.total}{tr(" Fragen richtig \u00B7 ")}{mode === 'exam' ? tr('Prüfungsmodus') : tr('Lernmodus')}</p><p className="muted">{tr(persistenceEnabled && !warning ? 'Das Ergebnis ist in deinem lokalen Lernverlauf erfasst.' : 'Das Ergebnis bleibt bis zum Neuladen oder Schließen in diesem Tab.')}</p><div className="button-row centered"><button className="button primary" onClick={() => restart()}><RotateCcw size={16}/>{tr("Alles wiederholen")}</button>{result.wrongQuestionIds.length > 0 && <button className="button secondary" onClick={() => restart(result.wrongQuestionIds)}>{tr("Nur Fehler wiederholen (")}{result.wrongQuestionIds.length})</button>}</div></div>
       {result.wrongQuestionIds.length > 0 && <><h2 className="review-heading">{tr("Falsch beantwortete Fragen")}</h2><div className="review-list">{questions.filter(q => result.wrongQuestionIds.includes(q.id)).map(q => <article key={q.id} className="glass review-card"><h3>{tr(q.prompt)}</h3><p><strong>{tr("Deine Antwort:")}</strong> {describeAnswer(q, answers[q.id], tr)}</p><p className="correct"><strong>{tr("Richtige Antwort:")}</strong> {solution(q, tr)}</p><p className="muted">{tr(q.explanation)}</p><MaterialSources ids={q.materialIds}/></article>)}</div></>}
       <Sources quiz={quiz}/></div>;
     if (!question)

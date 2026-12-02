@@ -15,6 +15,11 @@ import { studySheets } from '../features/study-sheets/data';
 
 const ProgressHomeStats = lazy(() => import('../features/progression/ProgressHomeStats').then(module => ({ default: module.ProgressHomeStats })));
 
+const starter = studySheets.find(s => s.id === 'bk1-lf3') ?? studySheets[0]!;
+const bkSubjects = catalog.subjects.filter(subject => ['bk1', 'bk2'].includes(subject.id));
+const cards = catalog.flashcardSets.flatMap(set => set.cards.map(card => `${set.id}:${card.id}`));
+const latest = [...catalog.materials].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 3);
+
 export function Dashboard() {
   const { tr, count, language } = useI18n();
   const progressionActive = useProgressionConsent();
@@ -27,13 +32,9 @@ export function Dashboard() {
   const assessed = cardSet?.cards.filter(card => progress.cards[`${cardSet.id}:${card.id}`]);
   const resumeProgress = lastQuiz ? tr('Letztes Ergebnis: {0} %', [Math.round(lastQuiz.score / lastQuiz.total * 100)])
     : assessed?.length ? tr('{0} von {1} Karten gewusst', [assessed.filter(card => progress.cards[`${cardSet!.id}:${card.id}`]?.status === 'known').length, cardSet!.cards.length]) : undefined;
-  const starter = studySheets.find(s => s.id === 'bk1-lf3') ?? studySheets[0]!;
-  const bkSubjects = catalog.subjects.filter(subject => ['bk1', 'bk2'].includes(subject.id));
-  const cards = catalog.flashcardSets.flatMap(set => set.cards.map(card => `${set.id}:${card.id}`));
   const known = cards.filter(key => progress.cards[key]?.status === 'known').length;
   const difficult = cards.filter(key => progress.cards[key]?.status === 'difficult').length;
   const percent = cards.length ? Math.round(known / cards.length * 100) : 0;
-  const latest = [...catalog.materials].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 3);
 
   return <div className="dashboard home-dashboard">
     <header className="home-heading">

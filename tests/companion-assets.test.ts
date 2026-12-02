@@ -16,12 +16,25 @@ function webp(name: string) {
   return buffer;
 }
 
+function expectHd(name: string) {
+  const image = webp(name + '-hd');
+  expect(image.toString('ascii', 12, 16), name).toBe('VP8X');
+  expect(image.readUIntLE(24, 3) + 1, name).toBe(352);
+  expect(image.readUIntLE(27, 3) + 1, name).toBe(352);
+}
+
 describe('Companion 2D catalogue', () => {
   for (const { id } of companions) it(`${id} has valid sprite strips and equipped art`, () => {
     const poster = webp(id + '-poster');
+    expectHd(id + '-poster');
     for (const motion of motions) expect(webp(id + '-' + motion + '-sprite').length).toBeGreaterThan(poster.length);
-    for (const part of parts) webp(id + '-' + part);
+    for (const part of parts) {
+      webp(id + '-' + part);
+      expectHd(id + '-' + part);
+    }
     for (const stage of [0,1,2,3]) {
+      if (stage) expectHd(id + '-stage-' + stage);
+      for (const suffix of ['-dual', '-smile', '-dual-smile']) expectHd(id + '-stage-' + stage + suffix);
       if (stage) for (const motion of motions) webp(id + '-stage-' + stage + '-' + motion + '-sprite');
       for (const expression of expressions) {
         if (!stage && !expression) continue;

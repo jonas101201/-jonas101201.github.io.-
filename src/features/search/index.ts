@@ -19,21 +19,36 @@ export function buildSearchIndex(tr: (s: string | undefined) => string, language
   const cached = indices.get(tr) ?? new Map<Language, SearchEntry[]>();
   const existing = cached.get(language);
   if (existing) return existing;
-  const entry = (id: string, title: string, kind: string, to: string, text: string, scope?: { subjectId: string; learningFieldId?: string }): SearchEntry => {
+  const entry = (id: string, title: string, kind: string, to: string, getBody?: () => string, scope?: { subjectId: string; learningFieldId?: string }): SearchEntry => {
     const context = scope && [tr(subjectName(scope.subjectId)), tr(fieldName(scope.learningFieldId))].filter(Boolean).join(' · ');
-    return { id, title: tr(title), kind: tr(kind), to, context, subjectId: scope?.subjectId, learningFieldId: scope?.learningFieldId,
-      text: normalize([title, tr(title), kind, tr(kind), context, scope?.learningFieldId?.replace(/^.*-lf/, 'LF '), text].filter(Boolean).join(' ')) };
+    const translatedTitle = tr(title);
+    const translatedKind = tr(kind);
+    // Navigation and recent activity read labels and routes without doing full-text work.
+    let text: string | undefined;
+    return { id, title: translatedTitle, kind: translatedKind, to, context, subjectId: scope?.subjectId, learningFieldId: scope?.learningFieldId,
+      get text() {
+        return text ??= normalize([...new Set([title, translatedTitle, kind, translatedKind]), context,
+          scope?.learningFieldId?.replace(/^.*-lf/, 'LF '), getBody?.()].filter(Boolean).join(' '));
+      },
+    };
   };
+  const searchable = (source: string) => {
+    if (language === 'de') return source;
+    const translated = tr(source);
+    return translated === source ? source : source + ' ' + translated;
+  };
+  const bilingual = <T>(value: T, format: (value: T) => string) =>
+    format(value) + (language === 'de' ? '' : ' ' + format(translateTree(value, language)));
   const result = [
-    ...destinations.map(([to, title]) => entry(`nav:${to}`, title, 'Navigation', to, '')),
-    ...catalog.subjects.map(s => entry(`subject:${s.id}`, s.title, 'Fächer', `/faecher/${s.id}`, tr(s.subtitle), { subjectId: s.id })),
-    ...catalog.learningFields.map(f => entry(`field:${f.id}`, `${subjectName(f.subjectId)} · ${f.title}`, 'Lernfeld', `/faecher/${f.subjectId}/lernfelder/${f.id}`, `LF ${f.number}`, { subjectId: f.subjectId, learningFieldId: f.id })),
-    ...catalog.materials.map(m => entry(`material:${m.id}`, m.title, 'Materialien', `/materialien/${m.id}`, `${m.description} ${tr(m.description)} ${m.tags.join(' ')} ${m.originalFilename ?? ''}`, m)),
-    ...catalog.quizzes.map(m => entry(`quiz:${m.id}`, m.title, 'Quizze', `/quizze/${m.id}`, `${m.description} ${tr(m.description)} ${m.questions.map(q => q.prompt + ' ' + tr(q.prompt)).join(' ')}`, m)),
-    ...catalog.flashcardSets.map(m => entry(`cards:${m.id}`, m.title, 'Karteikarten', `/karteikarten/${m.id}`, `${m.description} ${tr(m.description)} ${m.cards.map(c => `${c.front} ${c.back} ${tr(c.front)} ${tr(c.back)}`).join(' ')}`, m)),
-    ...tasks.map(task => entry(`blurting:${task.id}`, task.title, 'Freier Wissensabruf', `/blurting/${task.id}`, `${task.prompt} ${tr(task.prompt)}`, task)),
-    ...studyTopics.map(s => entry(`sheet:${s.id}`, s.title, 'Lernzettel', s.to, `${tr(s.parentTitle)} ${topicSearchText(s.topic)} ${topicSearchText(translateTree(s.topic, language))}`, s)),
-    ...studySheets.map(s => entry(`sheet:${s.id}`, s.title, 'Lernzettel', `/lernzettel/${s.id}`, `${sheetSearchText(s)} ${sheetSearchText(translateTree(s, language))}`, s)),
+    ...destinations.map(([to, title]) => entry(`nav:${to}`, title, 'Navigation', to)),
+    ...catalog.subjects.map(s => entry(`subject:${s.id}`, s.title, 'Fächer', `/faecher/${s.id}`, () => searchable(s.subtitle), { subjectId: s.id })),
+    ...catalog.learningFields.map(f => entry(`field:${f.id}`, `${subjectName(f.subjectId)} · ${f.title}`, 'Lernfeld', `/faecher/${f.subjectId}/lernfelder/${f.id}`, () => `LF ${f.number}`, { subjectId: f.subjectId, learningFieldId: f.id })),
+    ...catalog.materials.map(m => entry(`material:${m.id}`, m.title, 'Materialien', `/materialien/${m.id}`, () => `${searchable(m.description)} ${m.tags.join(' ')} ${m.originalFilename ?? ''}`, m)),
+    ...catalog.quizzes.map(m => entry(`quiz:${m.id}`, m.title, 'Quizze', `/quizze/${m.id}`, () => `${searchable(m.description)} ${m.questions.map(q => searchable(q.prompt)).join(' ')}`, m)),
+    ...catalog.flashcardSets.map(m => entry(`cards:${m.id}`, m.title, 'Karteikarten', `/karteikarten/${m.id}`, () => `${searchable(m.description)} ${m.cards.map(c => `${searchable(c.front)} ${searchable(c.back)}`).join(' ')}`, m)),
+    ...tasks.map(task => entry(`blurting:${task.id}`, task.title, 'Freier Wissensabruf', `/blurting/${task.id}`, () => searchable(task.prompt), task)),
+    ...studyTopics.map(s => entry(`sheet:${s.id}`, s.title, 'Lernzettel', s.to, () => `${searchable(s.parentTitle)} ${bilingual(s.topic, topicSearchText)}`, s)),
+    ...studySheets.map(s => entry(`sheet:${s.id}`, s.title, 'Lernzettel', `/lernzettel/${s.id}`, () => bilingual(s, sheetSearchText), s)),
   ];
   cached.set(language, result);
   indices.set(tr, cached);

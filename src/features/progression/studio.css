@@ -259,13 +259,14 @@
   .companion-figure { position: relative; width: min(100%, 145px); aspect-ratio: 1; margin-inline: auto; }
   .companion-figure-art { position: absolute; inset: 0; }
   .companion-figure img { display: block; width: 100%; height: 100%; }
-  .companion-accessory, .companion-sprite { position: absolute; inset: 0; pointer-events: none; }
-  .companion-sprite { display: block; background-repeat: no-repeat; background-size: 1200% 100%; }
+  .companion-accessory, .companion-sprite-viewport { position: absolute; inset: 0; pointer-events: none; }
+  .companion-sprite-viewport { overflow: hidden; }
+  .companion-figure img.companion-sprite { width: 1200%; max-width: none; }
   .companion-figure[data-body="body-mercury"] :is(.companion-poster,.companion-sprite) { filter: grayscale(.85) brightness(1.1); }
   .companion-figure[data-companion-color="companion-indigo"] :is(.companion-poster,.companion-sprite) { filter: sepia(.3) hue-rotate(174deg) saturate(1.35); }
 }
 @media screen and (prefers-reduced-motion: no-preference) {
-  .companion-sprite { animation: companion-sprite-frames var(--companion-duration) steps(11,end) both; }
+  .companion-figure[data-sprite] .companion-sprite { animation: companion-sprite-frames var(--companion-duration) steps(11,end) both; }
   .companion-figure[data-sprite] .companion-poster { visibility: hidden; }
   .companion-figure[data-character="orbit"] { --companion-reaction: companion-layer-orbit; }
   .companion-figure[data-character="ember"] { --companion-reaction: companion-layer-ember; }
@@ -278,7 +279,7 @@
     transform-origin: 50% 80%;
     animation: var(--companion-reaction) 1s ease-in-out both;
   }
-  @keyframes companion-sprite-frames { to { background-position: 100% 0; } }
+  @keyframes companion-sprite-frames { to { transform: translateX(-91.6666667%); } }
   @keyframes companion-layer-orbit { 35% { transform: translateY(-4px) rotate(-6deg); } 68% { transform: rotate(3deg); } }
   @keyframes companion-layer-ember { 28% { transform: scale(.97,1.12); } 65% { transform: translateY(-5px); } }
   @keyframes companion-layer-spectre { 45% { transform: translate(5px,-6px) skewX(-5deg); } }
@@ -401,7 +402,6 @@
 }
 
 @media screen and (prefers-reduced-motion: no-preference) {
-  .companion-figure[data-motion="idle"] .companion-sprite { animation-iteration-count: infinite; }
   .companion-figure[data-visible="true"]:not([data-sprite])[data-motion="idle"] .companion-figure-art {
     transform-origin: 50% 77%;
     animation: var(--companion-idle) var(--companion-idle-duration) ease-in-out infinite;

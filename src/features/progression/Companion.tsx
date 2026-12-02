@@ -21,6 +21,11 @@ const spriteDurations: Record<CompanionId, Record<Exclude<CompanionMotion, 'stil
   cosmo: { idle: '3.5s', greet: '1.17s', celebrate: '1.49s' },
   pflanziska: { idle: '3.6s', greet: '1.16s', celebrate: '1.4s' },
 };
+const posterSizes = 'auto, 224px';
+
+function hdImage(filename: string) {
+  return `${modelRoot}${filename}.webp 176w, ${modelRoot}${filename}-hd.webp 352w`;
+}
 
 export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', expression, interactive = false, accessoryPreview, onVisible }: {
   id: CompanionId; stage?: number; look?: Look; motion?: CompanionMotion; expression?: CompanionExpression; interactive?: boolean; accessoryPreview?: string; onVisible?: () => void;
@@ -35,8 +40,11 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
   const expressionSuffix = (eyes ? '-dual' : '') + (face === 'neutral' ? '' : face === 'happy' ? '-smile' : '-' + face);
   const poster = accessoryPreview && id === 'orbit' ? accessoryPreview + '-accessory.webp'
     : stage || expressionSuffix ? id + '-stage-' + stage + expressionSuffix + '.webp' : id + '-poster.webp';
-  const canAnimate = !accessoryPreview && !expressionSuffix && !layers.length;
-  const sprite = interactive && visible && !paused && canAnimate && motion !== 'still' ? modelRoot + id + (stage ? '-stage-' + stage : '') + '-' + motion + '-sprite.webp' : '';
+  const layered = Boolean(accessoryPreview || expressionSuffix || layers.length || look.body || look['companion-color']);
+  // Idle uses the sharp portrait and the character-specific transform in CSS.
+  const sprite = interactive && visible && !paused && !layered && (motion === 'greet' || motion === 'celebrate')
+    ? modelRoot + id + (stage ? '-stage-' + stage : '') + '-' + motion + '-sprite.webp' : '';
+  const hasHdPoster = !accessoryPreview && ['neutral', 'happy'].includes(face);
   useEffect(() => {
     if (!interactive) return;
     if (typeof IntersectionObserver !== 'function') { setVisible(true); return; }
@@ -47,23 +55,21 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
   useEffect(() => {
     if (visible && !paused) onVisible?.();
   }, [visible, paused, onVisible]);
-  useEffect(() => {
-    if (!sprite) return;
-    const image = new Image();
-    image.onload = () => setLoaded(sprite);
-    image.src = sprite;
-    return () => { image.onload = null; };
-  }, [sprite]);
   const animated = Boolean(sprite && loaded === sprite);
   const duration = motion === 'still' ? '.8s' : spriteDurations[id][motion];
   return <div ref={node} className="companion-model companion-figure" data-character={id} data-motion={motion} data-visible={interactive && visible && !paused}
       data-sprite={animated || undefined} data-body={look.body} data-companion-color={look['companion-color']}>
     <div className="companion-figure-art">
-      <img className="companion-poster" src={modelRoot + poster} width="400" height="400" decoding="async" loading="lazy" alt=""/>
+      <img className="companion-poster" src={modelRoot + poster}
+        srcSet={hasHdPoster ? hdImage(poster.slice(0, -5)) : undefined} sizes={hasHdPoster ? posterSizes : undefined}
+        width="176" height="176" decoding="async" loading="lazy" alt=""/>
       {!accessoryPreview && layers.map(layer =>
         <img key={layer} className="companion-accessory" src={modelRoot + id + '-' + layer + '.webp'}
-          width="176" height="176" decoding="async" loading="lazy" alt=""/>)}
-      {animated && <span key={sprite} className="companion-sprite" aria-hidden="true" style={{ backgroundImage: `url("${sprite}")`, '--companion-duration': duration } as CSSProperties}/>}
+          srcSet={hdImage(id + '-' + layer)} sizes={posterSizes} width="176" height="176" decoding="async" loading="lazy" alt=""/>)}
+      {sprite && <span className="companion-sprite-viewport" hidden={!animated} aria-hidden="true">
+        <img key={sprite} className="companion-sprite" src={sprite} onLoad={() => setLoaded(sprite)} alt="" decoding="async"
+          style={{ '--companion-duration': duration } as CSSProperties}/>
+      </span>}
     </div>
   </div>;
 }

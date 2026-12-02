@@ -1,4 +1,5 @@
 """Pack Blender's transparent PNG frames as WebP layers and horizontal strips."""
+from os import environ
 from pathlib import Path
 import re
 from PIL import Image
@@ -13,6 +14,18 @@ THUMBNAILS = (*ACCESSORIES,"body-mercury","eyes-dual","expression-smile","compan
 def save(source, name, quality=88):
     with Image.open(source) as image:
         image.save(OUT / (name + ".webp"), quality=quality, method=5)
+
+if environ.get("COMPANION_HD_POSTERS") == "1":
+    files = sorted(FRAMES.glob("*-hd.png"))
+    expected = len(CHARACTERS) * (4 * 4 + len(ACCESSORIES))
+    if len(files) != expected:
+        raise RuntimeError(f"Expected {expected} HD layers, got {len(files)}")
+    for file in files:
+        with Image.open(file) as image:
+            if image.size != (352, 352):
+                raise RuntimeError(f"Invalid HD layer size: {file.name}")
+        save(file, file.stem, quality=89)
+    raise SystemExit(0)
 
 for name in CHARACTERS:
     save(FRAMES / f"{name}-idle-0.png", name+"-poster")
