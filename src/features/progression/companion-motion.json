@@ -1,0 +1,9 @@
+{
+  "orbit": {"idle": 3000, "greet": 950, "celebrate": 1200},
+  "ember": {"idle": 1900, "greet": 680, "celebrate": 1180},
+  "spectre": {"idle": 3800, "greet": 1220, "celebrate": 1480},
+  "bloom": {"idle": 3200, "greet": 1080, "celebrate": 1430},
+  "glitch": {"idle": 2100, "greet": 750, "celebrate": 1000},
+  "cosmo": {"idle": 3500, "greet": 1170, "celebrate": 1490},
+  "pflanziska": {"idle": 3600, "greet": 1160, "celebrate": 1400}
+}

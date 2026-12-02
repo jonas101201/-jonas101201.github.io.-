@@ -1,6 +1,7 @@
 """Rasterize companion models for the 2D runtime. Run in Blender from repo root."""
 from os import environ
 from pathlib import Path
+from json import loads
 import sys
 import bpy
 from mathutils import Vector
@@ -47,7 +48,16 @@ def render(scene,path):
     scene.render.filepath=str(OUTPUT/(path+".png"))
     bpy.ops.render.render(write_still=True)
 
+MOTION_MS = loads((Path(__file__).resolve().parents[1] / "src/features/progression/companion-motion.json").read_text())
+hd_motion = environ.get("COMPANION_HD_MOTION") == "1"
+if hd_motion:
+    from math import ceil
+    OUTPUT = OUTPUT / "hd-motion"
+    OUTPUT.mkdir(exist_ok=True)
+
 for character,(celebrate,greet) in CHARACTERS.items():
+    if hd_motion and environ.get("COMPANION_ONLY", character) != character:
+        continue
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete(use_global=False)
     bpy.ops.import_scene.gltf(filepath=str(SOURCE/(character+".glb")))
@@ -69,6 +79,20 @@ for character,(celebrate,greet) in CHARACTERS.items():
             elif n.startswith("Lens_"):obj.hide_render=accessory!="Lens_"
             elif n.startswith("Eye_"):obj.hide_render=accessory=="Lens_"
             elif n.startswith("Face_"):obj.hide_render=n!="Face_"+expression
+    if hd_motion:
+        scene.render.resolution_x = scene.render.resolution_y = 352
+        scene.cycles.samples = 8
+        scene.render.use_persistent_data = True
+        stage = int(environ.get("COMPANION_STAGE", "0"))
+        prefix = f"{character}-stage-{stage}" if stage else character
+        for action, expression in (("idle", "neutral"), ("greet", greet), ("celebrate", celebrate)):
+            style(stage, expression)
+            frames = ceil(MOTION_MS[character][action] * 24 / 1000)
+            for i in range(frames):
+                perform(action, i / (frames if action == "idle" else frames - 1))
+                render(scene, f"{prefix}-{action}-{i:03d}")
+        continue
+
     if environ.get("COMPANION_HD_POSTERS") == "1":
         scene.render.resolution_x = scene.render.resolution_y = 352
         core_only = environ.get("COMPANION_HD_CORE_ONLY") == "1"

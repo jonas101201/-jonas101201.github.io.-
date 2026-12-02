@@ -7,20 +7,12 @@ import type { Look } from './cosmetics';
 import { useMissionRecommendations } from './useMissionRecommendations';
 import { useProgression } from './store';
 import { CompanionSpeech } from './CompanionSpeech';
+import motionDuration from './companion-motion.json';
 import './studio.css';
 
 export type CompanionMotion = 'idle' | 'greet' | 'celebrate' | 'still';
 export type CompanionExpression = 'neutral' | 'happy' | 'excited' | 'curious' | 'focused' | 'surprised' | 'proud' | 'thoughtful';
 const modelRoot = import.meta.env.BASE_URL + 'worlds/models/';
-const spriteDurations: Record<CompanionId, Record<Exclude<CompanionMotion, 'still'>, string>> = {
-  orbit: { idle: '3s', greet: '.95s', celebrate: '1.2s' },
-  ember: { idle: '1.9s', greet: '.68s', celebrate: '1.18s' },
-  spectre: { idle: '3.8s', greet: '1.22s', celebrate: '1.48s' },
-  bloom: { idle: '3.2s', greet: '1.08s', celebrate: '1.43s' },
-  glitch: { idle: '2.1s', greet: '.75s', celebrate: '1s' },
-  cosmo: { idle: '3.5s', greet: '1.17s', celebrate: '1.49s' },
-  pflanziska: { idle: '3.6s', greet: '1.16s', celebrate: '1.4s' },
-};
 const posterSizes = 'auto, 224px';
 
 function hdImage(filename: string) {
@@ -41,8 +33,12 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
   const poster = accessoryPreview && id === 'orbit' ? accessoryPreview + '-accessory.webp'
     : stage || expressionSuffix ? id + '-stage-' + stage + expressionSuffix + '.webp' : id + '-poster.webp';
   const layered = Boolean(accessoryPreview || expressionSuffix || layers.length);
-  const sprite = interactive && visible && !paused && !layered && motion !== 'still'
-    ? modelRoot + id + (stage ? '-stage-' + stage : '') + '-' + motion + '-sprite.webp' : '';
+  const canPlay = interactive && visible && !paused && !layered && motion !== 'still';
+  // The HD set covers every base character and all four Orbit stages.
+  const hdMotion = canPlay && (stage === 0 || id === 'orbit');
+  const sprite = canPlay
+    ? modelRoot + id + (stage ? '-stage-' + stage : '') + '-' + motion + (hdMotion ? '-motion-hd.webp' : '-sprite.webp')
+    : '';
   const hasHdPoster = !accessoryPreview && ['neutral', 'happy'].includes(face);
   useEffect(() => {
     if (!interactive) return;
@@ -55,7 +51,7 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
     if (visible && !paused) onVisible?.();
   }, [visible, paused, onVisible]);
   const animated = Boolean(sprite && loaded === sprite);
-  const duration = motion === 'still' ? '.8s' : spriteDurations[id][motion];
+  const duration = motion === 'still' ? undefined : `${motionDuration[id][motion]}ms`;
   return <div ref={node} className="companion-model companion-figure" data-character={id} data-motion={motion} data-visible={interactive && visible && !paused}
       data-sprite={animated || undefined} data-body={look.body} data-companion-color={look['companion-color']}>
     <div className="companion-figure-art">
@@ -66,7 +62,7 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
         <img key={layer} className="companion-accessory" src={modelRoot + id + '-' + layer + '.webp'}
           srcSet={hdImage(id + '-' + layer)} sizes={posterSizes} width="176" height="176" decoding="async" loading="lazy" alt=""/>)}
       {sprite && <span className="companion-sprite-viewport" hidden={!animated} aria-hidden="true">
-        <img key={sprite} className="companion-sprite" src={sprite} onLoad={() => setLoaded(sprite)} alt="" decoding="async"
+        <img key={sprite} className={hdMotion ? "companion-motion-clip" : "companion-sprite"} src={sprite} onLoad={() => setLoaded(sprite)} alt="" decoding="async"
           style={{ '--companion-duration': duration } as CSSProperties}/>
       </span>}
     </div>
@@ -82,7 +78,7 @@ export function Companion() {
   const [previewExpression, setPreviewExpression] = useState<CompanionExpression | undefined>();
   useEffect(() => {
     if (!replay) return;
-    const duration = Number.parseFloat(spriteDurations[replay.id][replay.motion]) * 1000;
+    const duration = motionDuration[replay.id][replay.motion];
     const timer = window.setTimeout(() => setReplay(undefined), duration + 450);
     return () => window.clearTimeout(timer);
   }, [replay]);

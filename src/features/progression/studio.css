@@ -262,8 +262,8 @@
   .companion-accessory, .companion-sprite-viewport { position: absolute; inset: 0; pointer-events: none; }
   .companion-sprite-viewport { overflow: hidden; }
   .companion-figure img.companion-sprite { width: 1200%; max-width: none; }
-  .companion-figure[data-body="body-mercury"] :is(.companion-poster,.companion-sprite) { filter: grayscale(.85) brightness(1.1); }
-  .companion-figure[data-companion-color="companion-indigo"] :is(.companion-poster,.companion-sprite) { filter: sepia(.3) hue-rotate(174deg) saturate(1.35); }
+  .companion-figure[data-body="body-mercury"] :is(.companion-poster,.companion-sprite,.companion-motion-clip) { filter: grayscale(.85) brightness(1.1); }
+  .companion-figure[data-companion-color="companion-indigo"] :is(.companion-poster,.companion-sprite,.companion-motion-clip) { filter: sepia(.3) hue-rotate(174deg) saturate(1.35); }
 }
 @media screen and (prefers-reduced-motion: no-preference) {
   .companion-figure[data-sprite] .companion-sprite { animation: companion-sprite-frames var(--companion-duration) steps(11,end) both; }
@@ -293,7 +293,7 @@
   @keyframes companion-layer-plant { 35% { transform: rotate(-4deg); } 69% { transform: rotate(3deg); } }
 }
 @media (prefers-reduced-motion: reduce) {
-  .companion-sprite { display: none; }
+  .companion-sprite, .companion-motion-clip { display: none; }
 }
 
 @media screen {
