@@ -267,6 +267,10 @@
 }
 @media screen and (prefers-reduced-motion: no-preference) {
   .companion-figure[data-sprite] .companion-sprite { animation: companion-sprite-frames var(--companion-duration) steps(11,end) both; }
+  .companion-figure[data-sprite][data-motion="idle"] .companion-sprite {
+    animation: companion-sprite-loop var(--companion-duration) steps(12,end) infinite;
+  }
+  @keyframes companion-sprite-loop { to { transform: translateX(-100%); } }
   .companion-figure[data-sprite] .companion-poster { visibility: hidden; }
   .companion-figure[data-character="orbit"] { --companion-reaction: companion-layer-orbit; }
   .companion-figure[data-character="ember"] { --companion-reaction: companion-layer-ember; }

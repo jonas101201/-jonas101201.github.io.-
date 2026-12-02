@@ -40,9 +40,8 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
   const expressionSuffix = (eyes ? '-dual' : '') + (face === 'neutral' ? '' : face === 'happy' ? '-smile' : '-' + face);
   const poster = accessoryPreview && id === 'orbit' ? accessoryPreview + '-accessory.webp'
     : stage || expressionSuffix ? id + '-stage-' + stage + expressionSuffix + '.webp' : id + '-poster.webp';
-  const layered = Boolean(accessoryPreview || expressionSuffix || layers.length || look.body || look['companion-color']);
-  // Idle uses the sharp portrait and the character-specific transform in CSS.
-  const sprite = interactive && visible && !paused && !layered && (motion === 'greet' || motion === 'celebrate')
+  const layered = Boolean(accessoryPreview || expressionSuffix || layers.length);
+  const sprite = interactive && visible && !paused && !layered && motion !== 'still'
     ? modelRoot + id + (stage ? '-stage-' + stage : '') + '-' + motion + '-sprite.webp' : '';
   const hasHdPoster = !accessoryPreview && ['neutral', 'happy'].includes(face);
   useEffect(() => {
