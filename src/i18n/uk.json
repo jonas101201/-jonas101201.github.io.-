@@ -5211,5 +5211,12 @@
   "Raumangebot, Teamabsprachen, Aufsicht und verfügbarer Personaleinsatz beeinflussen, welche Öffnung möglich ist. Aus der Bezeichnung allein lassen sich die Kosten einer Einrichtung nicht ableiten.": "Кількість і облаштування приміщень, домовленості в команді, нагляд і кадрові можливості впливають на те, який рівень відкритості можливий. За самою назвою моделі визначити витрати дитсадка неможливо.",
   "Alle Kinder starten in ihrer Stammgruppe. Nach dem Morgenkreis können sie zwischen Bauraum, Atelier und Garten wählen. Vor dem Mittagessen treffen sie sich wieder in ihrer Gruppe.": "Усі діти починають день у своїй постійній групі. Після ранкового кола вони можуть обрати будівельну кімнату, майстерню або сад. Перед обідом вони знову збираються у своїй групі.",
   "Das ist teiloffene Arbeit. Die Stammgruppe bleibt als fester Bezug erhalten und die Funktionsbereiche werden zeitweise für alle geöffnet.": "Це частково відкрита модель. Постійна група залишається опорою, а функціональні зони на певний час відкриваються для всіх.",
-  "Die Öffnungsphasen und verfügbaren Räume sichtbar machen, etwa mit Symbolen und einer Fototafel. Kindern bei Bedarf anbieten, gemeinsam einen neuen Bereich zu erkunden.": "Наочно показати години відкритого доступу й доступні приміщення, наприклад за допомогою символів і дошки з фотографіями. За потреби запропонувати дітям разом дослідити нову зону."
+  "Die Öffnungsphasen und verfügbaren Räume sichtbar machen, etwa mit Symbolen und einer Fototafel. Kindern bei Bedarf anbieten, gemeinsam einen neuen Bereich zu erkunden.": "Наочно показати години відкритого доступу й доступні приміщення, наприклад за допомогою символів і дошки з фотографіями. За потреби запропонувати дітям разом дослідити нову зону.",
+  "Markierungen zeigen mögliche Bezüge zum Erwartungshorizont. Auch falsche Aussagen können passende Begriffe enthalten. Eine fehlende Markierung kann eine andere Formulierung bedeuten.": "Виділені місця можуть стосуватися критеріїв відповіді. Навіть помилкові твердження можуть містити відповідні терміни. Відсутність виділення може означати, що ти сформулював думку інакше.",
+  "Vergleiche jeden Aspekt mit deiner Antwort und bewerte ihn selbst.": "Зістав кожен аспект зі своєю відповіддю та оціни його самостійно.",
+  "Verneinung oder Abgrenzung im Text prüfen": "Перевір заперечення або розмежування в тексті",
+  "Kurze Nennung · Erklärung bei Bedarf ergänzen": "Коротка згадка · за потреби додай пояснення",
+  "Mögliche Textstelle prüfen": "Перевір можливий відповідний уривок",
+  "{0} weitere markierte Textstellen": "Інші виділені уривки: {0}",
+  "Keine passende Formulierung erkannt.": "Відповідного формулювання не знайдено."
 }

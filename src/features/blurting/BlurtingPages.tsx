@@ -1,5 +1,5 @@
 import { ActiveCompanion } from '../progression/ActiveCompanion';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Brain, Clock3 } from 'lucide-react';
 import { ContextBackLink, ContentRouteLink } from '../../components/ContextLinks';
@@ -9,7 +9,8 @@ import { useListFilters } from '../../hooks/useListFilters';
 import { useI18n } from '../../i18n/context';
 import { reviewFor } from '../progression/engine';
 import { useProgression } from '../progression/store';
-import { matchedKeywords, maxAnswerLength, parseDraft, ratings, summarizeRatings, words, type Draft, type Rating } from './analysis';
+import { localRubrics } from './local-rubric';
+import { localFeedback, maxAnswerLength, parseDraft, ratings, summarizeRatings, words, type Draft, type Rating } from './analysis';
 import { blurtingPath, blurtingTaskById, tasks, type BlurtingTask } from './tasks';
 import { SmartRecall } from './SmartRecall';
 import { isSmartRecallTaskEnabled } from './smartRecall';
@@ -99,6 +100,10 @@ function BlurtingSession({ task }: { task: BlurtingTask }) {
   const editor = useRef<HTMLTextAreaElement>(null);
   const phase = outcome ? 'complete' : draft?.phase ?? 'prepare';
   const tokens = useMemo(() => words(draft?.answer ?? ''), [draft?.answer]);
+
+  const answer = draft?.answer ?? '';
+  const feedback = useMemo(() => phase === 'compare' ? localFeedback(answer, task.concepts, localRubrics[task.id] ?? {}) : null,
+    [phase, answer, task.concepts, task.id]);
 
   function update(next: Draft | null) {
     dirty.current++;
@@ -283,11 +288,18 @@ function BlurtingSession({ task }: { task: BlurtingTask }) {
       }}
       edit={() => { setManual(false); setHasEvaluation(false); update({ ...draft, phase: 'write', ratings: {} }); }}
     />}
-    {phase === 'compare' && draft && (!smartRecallEnabled || manual) && <>
+    {phase === 'compare' && draft && feedback && <>
       <div className="blurting-comparison">
         <section className="glass dashboard-panel blurting-panel">
           <h2 ref={title} tabIndex={-1}>{tr('Deine Antwort')}</h2>
-          <p className="blurting-answer">{draft.answer}</p>
+          <p className="muted">{tr('Markierungen zeigen mögliche Bezüge zum Erwartungshorizont. Auch falsche Aussagen können passende Begriffe enthalten. Eine fehlende Markierung kann eine andere Formulierung bedeuten.')}</p>
+          <p className="blurting-answer">
+            {feedback.highlights.map(({ start, end }, index) => <Fragment key={start}>
+              {answer.slice(feedback.highlights[index - 1]?.end ?? 0, start)}<mark>{answer.slice(start, end)}</mark>
+            </Fragment>)}
+            {answer.slice(feedback.highlights.at(-1)?.end ?? 0)}
+          </p>
+          {!smartRecallEnabled && <button className="button secondary" onClick={() => update({ ...draft, phase: 'write', ratings: {} })}>{tr('Antwort bearbeiten')}</button>}
           {allowTexts && previousText && <details>
             <summary>{tr('Letzte gespeicherte Antwort ansehen')}</summary>
             <p className="blurting-answer">{previousText}</p>
@@ -295,13 +307,27 @@ function BlurtingSession({ task }: { task: BlurtingTask }) {
         </section>
         <section className="glass dashboard-panel blurting-panel">
           <h2 ref={manualHeading} tabIndex={-1}>{tr('Erwartungshorizont und Selbsteinschätzung')}</h2>
-          <p className="muted">{tr('Schlagworttreffer sind Hinweise im Text. Ob deine Erklärung fachlich stimmt, beurteilst du anhand des Lernzettels selbst.')}</p>
+          <p className="muted">{tr('Vergleiche jeden Aspekt mit deiner Antwort und bewerte ihn selbst.')} <Link className="text-link" to={task.sourcePath}>{tr('Zum Lernzettel')}</Link></p>
           {task.concepts.map(concept => {
-            const hints = matchedKeywords(tokens, concept);
+            const checks = feedback.criteria.get(concept.id) ?? [];
             return <fieldset key={concept.id} className="blurting-concept">
               <legend>{tr(concept.title)}</legend>
               <p>{tr(concept.explanation)}</p>
-              {hints.length > 0 && <p className="muted">{tr('Erkannte Begriffe: {0}', [hints.join(', ')])}</p>}
+              <ul className="blurting-feedback-checks">
+                {checks.map(check => <li key={check.label}>
+                  <strong>{tr(check.label)}</strong>
+                  {check.examples.length
+                    ? <ul>
+                      {check.examples.map(example => <li key={example.text}>
+                        <span className="muted">{tr(example.caution ? 'Verneinung oder Abgrenzung im Text prüfen'
+                          : example.short ? 'Kurze Nennung · Erklärung bei Bedarf ergänzen' : 'Mögliche Textstelle prüfen')}</span>
+                        <q>{example.text}</q>
+                      </li>)}
+                      {check.additional > 0 && <li className="muted">{tr('{0} weitere markierte Textstellen', [check.additional])}</li>}
+                    </ul>
+                    : <span className="muted">{tr('Keine passende Formulierung erkannt.')}</span>}
+                </li>)}
+              </ul>
               {ratings.map(rating => <label key={rating} className="blurting-check">
                 <input type="radio" name={'rating-' + concept.id} checked={draft.ratings[concept.id] === rating}
                   onChange={() => update({ ...draft, ratings: { ...draft.ratings, [concept.id]: rating } })}/>
