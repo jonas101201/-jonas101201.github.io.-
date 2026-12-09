@@ -1,0 +1,31 @@
+/* Compact reading layout for the Sozialkunde LG 1 sheet only. */
+.sheet-compact .sheet-compact-topic { margin: 0 0 30px; padding: 0 0 24px; border-bottom: 1px solid var(--border); }
+.sheet-compact .sheet-compact-topic .sheet-topic-title { margin: 0 0 12px; font-size: clamp(18px, 2.2vw, 23px); line-height: 1.4; }
+.sheet-compact .sheet-compact-intro { margin: 0 0 15px; line-height: 1.8; font-size: 15px; color: var(--color-text); overflow-wrap: anywhere; }
+.sheet-compact .sheet-compact-table { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+.sheet-compact .sheet-compact-table:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.sheet-compact .sheet-compact-table table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left; font-size: 14px; line-height: 1.65; color: var(--color-text); }
+.sheet-compact .sheet-compact-table th, .sheet-compact .sheet-compact-table td { vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; hyphens: auto; }
+.sheet-compact .sheet-compact-table th:first-child { width: 31%; }
+.sheet-compact .sheet-compact-table th { font-weight: 620; }
+.sheet-compact .sheet-compact-table thead { background: color-mix(in srgb, var(--color-text) 7%, transparent); }
+.sheet-compact .sheet-compact-table tbody tr:last-child > * { border-bottom: 0; }
+.sheet-compact .sheet-compact-sources { margin-top: 20px; }
+@media (max-width: 600px) {
+  .sheet-compact .sheet-compact-topic { margin-bottom: 23px; padding-bottom: 20px; }
+  .sheet-compact .sheet-compact-intro { font-size: 14px; line-height: 1.7; }
+  .sheet-compact .sheet-compact-table table { font-size: 13px; line-height: 1.55; }
+  .sheet-compact .sheet-compact-table th, .sheet-compact .sheet-compact-table td { padding: 9px 10px; }
+  .sheet-compact .sheet-compact-table th:first-child { width: 36%; }
+}
+@media print {
+  .sheet-collection.sheet-compact .sheet-topic { break-before: auto; }
+  .sheet-compact .sheet-compact-topic { padding-bottom: 12px; margin-bottom: 15px; border-color: #d5dae3; }
+  .sheet-compact .sheet-compact-topic .sheet-topic-title { font-size: 14pt; break-after: avoid; }
+  .sheet-compact .sheet-compact-intro { font-size: 10pt; color: #273348 !important; }
+  .sheet-compact .sheet-compact-table { overflow: visible; border-color: #d5dae3; }
+  .sheet-compact .sheet-compact-table table { font-size: 9pt; color: #273348 !important; }
+  .sheet-compact .sheet-compact-table th, .sheet-compact .sheet-compact-table td { padding: 6px 8px; border-color: #d5dae3; }
+  .sheet-compact .sheet-compact-table tr { break-inside: avoid; }
+  .sheet-compact .sheet-compact-sources .material-sources { display: none !important; }
+}

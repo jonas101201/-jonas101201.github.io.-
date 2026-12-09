@@ -5564,18 +5564,17 @@
       {
         "id": "gesellschaftlicher-wandel",
         "title": "1. Gesellschaft und gesellschaftlicher Wandel",
-        "intro": "Gesellschaft bezeichnet eine Gemeinschaft von Menschen, die durch soziale, kulturelle und wirtschaftliche Beziehungen verbunden sind. Gemeinsame Werte, Normen, Konventionen und Gesetze prägen ihr Zusammenleben.",
-        "points": [
-          "Gesellschaftlicher Wandel bedeutet langfristige Veränderungen von Strukturen, Werten, Normen und Lebensweisen.",
-          "Ursachen: technologischer Fortschritt und Digitalisierung, demografischer Wandel (z. B. Lebenserwartung und Migration), kulturelle Veränderungen und Geschlechterrollen, Bildung und berufliche Anforderungen, Umweltveränderungen und Nachhaltigkeit sowie Krisen und gesellschaftliche Konflikte.",
-          "Der Wandel betrifft Arbeitswelt, Familienleben, Bildung und das Zusammenleben der Menschen."
-        ],
+        "intro": "Eine Gesellschaft ist eine Gemeinschaft von Menschen, die durch soziale, kulturelle und wirtschaftliche Beziehungen verbunden sind. Gemeinsame Werte, Normen, Konventionen und Gesetze prägen ihr Zusammenleben. Da sich Gesellschaften ständig weiterentwickeln, verändern sich auch das Familienleben, die Arbeitswelt, die Bildung und das soziale Zusammenleben.",
         "table": {
           "headers": [
-            "Begriff",
-            "Bedeutung"
+            "Begriff / Aspekt",
+            "Erklärung"
           ],
           "rows": [
+            [
+              "Gesellschaftlicher Wandel",
+              "Langfristige Veränderungen gesellschaftlicher Strukturen, Werte, Normen und Lebensweisen."
+            ],
             [
               "Normen",
               "Allgemein anerkannte Verhaltensregeln und Erwartungen, z. B. Pünktlichkeit, Höflichkeit, Respekt und Toleranz."
@@ -5583,6 +5582,10 @@
             [
               "Konventionen",
               "Gesellschaftlich übliche Verhaltensweisen und Umgangsformen, z. B. Begrüßungsformen."
+            ],
+            [
+              "Ursachen",
+              "Technologische Entwicklungen und Digitalisierung, demografischer Wandel (z. B. Lebenserwartung und Migration), kulturelle Veränderungen und Geschlechterrollen, Bildung und berufliche Anforderungen, Umweltveränderungen und Nachhaltigkeit sowie Krisen und gesellschaftliche Konflikte."
             ]
           ]
         },
@@ -5600,17 +5603,11 @@
       {
         "id": "industrialisierung",
         "title": "2. Industrialisierung und Entstehung der Kinderbetreuung",
-        "intro": "Die Industrialisierung begann im späten 18. Jahrhundert in Europa. Maschinen und Dampfkraft veränderten Produktion, Arbeit und Lebensbedingungen grundlegend.",
-        "points": [
-          "Handwerkliche Produktion wurde zunehmend durch mechanisierte Massenproduktion ersetzt. Fabriken entstanden und viele Menschen zogen vom Land in die Städte (Urbanisierung).",
-          "Wirtschaftlicher Fortschritt und neue Beschäftigungsmöglichkeiten standen langen Arbeitszeiten, schlechten Arbeitsbedingungen, Kinderarbeit, Wohnungsnot und Armut gegenüber.",
-          "Da zunehmend beide Elternteile außer Haus arbeiteten, stieg der Bedarf an Kinderbetreuung. Friedrich Fröbel entwickelte das Konzept des Kindergartens.",
-          "Frauen erhielten durch den Beruf der Kindergärtnerin neue berufliche Möglichkeiten und gesellschaftliche Anerkennung. Zugeschriebene Eigenschaften wie Fürsorge, Mütterlichkeit, Verstehen, Dulden, Helfen, Selbstaufopferung und Selbstlosigkeit prägten zugleich die historische Bewertung der Tätigkeit."
-        ],
+        "intro": "Die Industrialisierung begann im späten 18. Jahrhundert in Europa. Durch Maschinen und Dampfkraft wurde die handwerkliche Produktion zunehmend durch mechanisierte Massenproduktion ersetzt. Es entstanden Fabriken, und viele Menschen zogen vom Land in die Städte, um dort Arbeit zu finden. Der wirtschaftliche Fortschritt brachte neue Beschäftigungsmöglichkeiten, aber auch soziale Probleme mit sich.",
         "table": {
           "headers": [
-            "Begriff",
-            "Bedeutung"
+            "Begriff / Aspekt",
+            "Erklärung"
           ],
           "rows": [
             [
@@ -5618,8 +5615,16 @@
               "Zuzug vom Land in die Städte, unter anderem auf der Suche nach Arbeit."
             ],
             [
+              "Soziale Folgen",
+              "Lange Arbeitszeiten, schlechte Arbeitsbedingungen, Kinderarbeit, Wohnungsnot und Armut."
+            ],
+            [
+              "Entstehung des Kindergartens",
+              "Da zunehmend beide Elternteile außer Haus arbeiteten, stieg der Bedarf an Kinderbetreuung. Friedrich Fröbel entwickelte das Konzept des Kindergartens. Der Beruf der Kindergärtnerin eröffnete Frauen berufliche Möglichkeiten und gesellschaftliche Anerkennung."
+            ],
+            [
               "Historische Geschlechterrollen",
-              "Erziehungsaufgaben galten aufgrund gesellschaftlicher Zuschreibungen lange als weibliche Tätigkeit, nicht aufgrund nachgewiesener natürlicher Eignung."
+              "Frauen wurden Fürsorge, Mütterlichkeit, Verstehen, Dulden, Helfen, Selbstaufopferung und Selbstlosigkeit zugeschrieben. Deshalb galt der Beruf lange als weibliche Tätigkeit. Diese historische Zuschreibung prägt die teilweise geringere finanzielle und gesellschaftliche Anerkennung sozialpädagogischer Berufe bis heute."
             ]
           ]
         },
@@ -5637,16 +5642,11 @@
       {
         "id": "wissensgesellschaft",
         "title": "3. Von der Industriegesellschaft zur Wissens- und Informationsgesellschaft",
-        "intro": "Seit dem 20. Jahrhundert verändern technische, wirtschaftliche und kulturelle Entwicklungen die Gesellschaft erneut. Wissen, Informationen, digitale Technologien und Dienstleistungen gewinnen an Bedeutung.",
-        "points": [
-          "Informationen können digital schnell gesammelt, verarbeitet, gespeichert und weltweit verbreitet werden.",
-          "Wissen entsteht, wenn Menschen Informationen verstehen, bewerten und zur Lösung von Problemen nutzen.",
-          "Bildung, Gesundheit, Beratung, Forschung, Informatik und Kommunikation gewinnen an Bedeutung. Industrie bleibt bestehen, wird aber zunehmend automatisiert, digitalisiert und vernetzt."
-        ],
+        "intro": "Seit dem 20. Jahrhundert gewinnen Wissen, Informationen, digitale Technologien und Dienstleistungen an Bedeutung. Informationen können mithilfe digitaler Technik schnell gesammelt, verarbeitet, gespeichert und weltweit verbreitet werden. Die Industriegesellschaft wird dadurch nicht vollständig abgelöst; die industrielle Produktion wird vielmehr automatisiert, digitalisiert und vernetzt.",
         "table": {
           "headers": [
-            "Begriff",
-            "Bedeutung"
+            "Begriff / Aspekt",
+            "Erklärung"
           ],
           "rows": [
             [
@@ -5655,7 +5655,11 @@
             ],
             [
               "Wissens- und Informationsgesellschaft",
-              "Wissen, Informationsverarbeitung, digitale Technologien und Dienstleistungen gewinnen an Bedeutung."
+              "Bildung, Gesundheit, Beratung, Forschung, Informatik und Kommunikation gewinnen an Bedeutung. Wissen und der Umgang mit Informationen werden wichtiger."
+            ],
+            [
+              "Information und Wissen",
+              "Wissen entsteht, wenn Menschen Informationen verstehen, bewerten und zur Lösung von Problemen nutzen. In der Erzieherausbildung bedeutet das beispielsweise, einen Fachtext zu verstehen und auf eine pädagogische Situation anzuwenden."
             ]
           ]
         },
@@ -5673,17 +5677,11 @@
       {
         "id": "industrie-4-0",
         "title": "4. Digitalisierung und Industrie 4.0",
-        "intro": "Digitalisierung verändert durch den zunehmenden Einsatz digitaler Technologien Arbeitsabläufe, Kommunikationsformen und wirtschaftliche Prozesse. In Industrie 4.0 kommunizieren technische Systeme miteinander und reagieren teilweise selbstständig.",
-        "points": [
-          "Automatisierung: Maschinen übernehmen bestimmte Arbeitsabläufe. Robotik: programmierbare Maschinen unterstützen oder ersetzen menschliche Tätigkeiten.",
-          "Künstliche Intelligenz (KI): Computersysteme analysieren Daten, erkennen Muster und unterstützen komplexe Aufgaben.",
-          "Vernetzung: Maschinen, Geräte und Menschen tauschen Informationen aus. Big Data: große Datenmengen sammeln und auswerten, Zusammenhänge erkennen und Entscheidungen unterstützen.",
-          "Die Entwicklungen betreffen nicht nur Fabriken, sondern auch Banken, Gesundheit, Verwaltung und Bildung."
-        ],
+        "intro": "Digitalisierung bezeichnet den zunehmenden Einsatz digitaler Technologien, durch den Arbeitsabläufe, Kommunikationsformen und wirtschaftliche Prozesse verändert werden. In der Industrie 4.0 können technische Systeme miteinander kommunizieren, Informationen austauschen und teilweise selbstständig auf Veränderungen reagieren. Das betrifft auch Banken, Gesundheit, Verwaltung und Bildung.",
         "table": {
           "headers": [
-            "Begriff",
-            "Bedeutung"
+            "Begriff / Aspekt",
+            "Erklärung"
           ],
           "rows": [
             [
@@ -5701,6 +5699,30 @@
             [
               "Industrie 4.0",
               "Intelligente Vernetzung von Maschinen, Anlagen, Produkten und Menschen."
+            ],
+            [
+              "Automatisierung",
+              "Maschinen übernehmen bestimmte Arbeitsabläufe."
+            ],
+            [
+              "Robotik",
+              "Programmierbare Maschinen unterstützen oder ersetzen menschliche Tätigkeiten."
+            ],
+            [
+              "Künstliche Intelligenz (KI)",
+              "Computersysteme analysieren Daten, erkennen Muster und unterstützen bei komplexen Aufgaben."
+            ],
+            [
+              "Vernetzung",
+              "Maschinen, Geräte und Menschen tauschen Informationen miteinander aus."
+            ],
+            [
+              "Big Data",
+              "Große Datenmengen werden gesammelt und ausgewertet, um Zusammenhänge zu erkennen und Entscheidungen zu unterstützen."
+            ],
+            [
+              "Beispiel Kita",
+              "Digitale Anwesenheitslisten, Elternkommunikation und Dienstplanung können die Verwaltung erleichtern. Die Verantwortung für pädagogische Entscheidungen bleibt bei den Fachkräften; sensible Daten und digitale Ergebnisse müssen verantwortungsvoll behandelt werden."
             ]
           ]
         },
@@ -5718,25 +5740,24 @@
       {
         "id": "individualisierung",
         "title": "5. Individualisierung und veränderte Lebensformen",
-        "intro": "Individualisierung bezeichnet die zunehmende Bedeutung individueller Freiheit und Selbstbestimmung gegenüber traditionellen gesellschaftlichen Erwartungen.",
-        "points": [
-          "Menschen entscheiden stärker selbst über Berufswahl, Bildung, Lebensstil, Familienplanung und zwischenmenschliche Beziehungen.",
-          "Kennzeichen: vielfältigere Familien- und Beziehungsformen, größere Wahlmöglichkeiten in Bildung und Beruf, berufliche und räumliche Mobilität sowie stärkere Eigenverantwortung.",
-          "Beschäftigte erwarten zunehmend flexible Arbeitszeiten, individuelle Entwicklungsmöglichkeiten und eine bessere Vereinbarkeit von Beruf und Privatleben. Unternehmen müssen stärker auf unterschiedliche Bedürfnisse eingehen."
-        ],
+        "intro": "Individualisierung beschreibt die zunehmende Bedeutung individueller Freiheit und Selbstbestimmung gegenüber traditionellen gesellschaftlichen Erwartungen. Menschen können heute stärker selbst entscheiden, wie sie ihr Leben gestalten möchten, etwa bei der Berufswahl, Bildung, dem Lebensstil, der Familienplanung und in Beziehungen. Mehr Wahlmöglichkeiten gehen zugleich mit stärkerer Eigenverantwortung einher.",
         "table": {
           "headers": [
-            "Begriff",
-            "Bedeutung"
+            "Begriff / Aspekt",
+            "Erklärung"
           ],
           "rows": [
             [
-              "Selbstbestimmung",
-              "Eigene Lebensentscheidungen stärker nach persönlichen Vorstellungen treffen."
+              "Merkmale",
+              "Mehr Selbstbestimmung, vielfältigere Familien- und Beziehungsformen, größere Wahlmöglichkeiten in Bildung und Beruf, zunehmende berufliche und räumliche Mobilität sowie stärkere Eigenverantwortung."
             ],
             [
-              "Eigenverantwortung",
-              "Für die eigene Lebensgestaltung und Entscheidungen Verantwortung übernehmen."
+              "Auswirkungen auf die Arbeitswelt",
+              "Beschäftigte erwarten flexible Arbeitszeiten, individuelle Entwicklungsmöglichkeiten und eine bessere Vereinbarkeit von Beruf und Privatleben. Unternehmen müssen stärker auf unterschiedliche Bedürfnisse eingehen."
+            ],
+            [
+              "Beispiel",
+              "Eine Person wählt selbst die Erzieherausbildung, obwohl ihre Familie einen anderen Beruf bevorzugt."
             ]
           ]
         },
@@ -5754,16 +5775,11 @@
       {
         "id": "arbeitswelt",
         "title": "6. Transformation der Arbeitswelt",
-        "intro": "Digitalisierung verändert Tätigkeiten, Berufsbilder, Arbeitsorte, Arbeitszeiten und die Zusammenarbeit zwischen Menschen. Diese grundlegende Veränderung heißt Transformation der Arbeitswelt.",
-        "points": [
-          "Wiederkehrende, standardisierte Tätigkeiten können durch Maschinen und digitale Systeme übernommen werden. Gleichzeitig entstehen neue Berufsfelder, etwa Softwareentwicklung, Datenanalyse und IT-Sicherheit.",
-          "Bestehende Berufe verändern sich ebenfalls: Beschäftigte bedienen digitale Anwendungen, überwachen technische Systeme oder überprüfen KI-Ergebnisse.",
-          "Neue Arbeitsformen ermöglichen flexibleres Arbeiten, können aber die Grenzen zwischen Berufs- und Privatleben verwischen."
-        ],
+        "intro": "Die Transformation der Arbeitswelt bezeichnet die grundlegende Veränderung von Tätigkeiten, Berufsbildern, Arbeitsorten, Arbeitszeiten und Zusammenarbeit durch die Digitalisierung. Wiederkehrende, standardisierte Tätigkeiten können von Maschinen übernommen werden. Gleichzeitig entstehen neue Berufsfelder, beispielsweise Softwareentwicklung, Datenanalyse und IT-Sicherheit. In bestehenden Berufen werden digitale Anwendungen, die Überwachung technischer Systeme und die Prüfung von KI-Ergebnissen wichtiger.",
         "table": {
           "headers": [
-            "Begriff",
-            "Bedeutung"
+            "Begriff / Aspekt",
+            "Erklärung"
           ],
           "rows": [
             [
@@ -5781,6 +5797,10 @@
             [
               "Plattformarbeit",
               "Dienstleistungen werden über digitale Plattformen vermittelt."
+            ],
+            [
+              "Chancen und Risiken",
+              "Neue Arbeitsformen ermöglichen mehr Flexibilität. Allerdings können die Grenzen zwischen Berufs- und Privatleben verschwimmen. In einer Kita ist Homeoffice beispielsweise für Vorbereitungen denkbar, nicht aber für die unmittelbare Betreuung der Kinder."
             ]
           ]
         },
@@ -5798,16 +5818,11 @@
       {
         "id": "kompetenzen",
         "title": "7. Neue Anforderungen an Arbeitnehmer",
-        "intro": "Neben fachlichem Wissen werden durch den Wandel der Arbeitswelt neue Kompetenzen immer wichtiger. Lebenslanges Lernen bedeutet, sich auch nach der Ausbildung kontinuierlich weiterzuentwickeln.",
-        "points": [
-          "Unternehmen müssen Beschäftigte mit Fortbildungen und Qualifizierungsangeboten auf neue Aufgaben vorbereiten.",
-          "Digitale Kompetenz betrifft den sicheren Umgang mit Technik; Problemlösefähigkeit das Erkennen und Lösen von Herausforderungen; kritisches Denken das begründete Hinterfragen von Informationen und Ergebnissen.",
-          "KI-Ergebnisse kritisch prüfen: Informationen nicht ungeprüft übernehmen, sondern auf Plausibilität, Fehler und Eignung für die jeweilige Aufgabe untersuchen."
-        ],
+        "intro": "Durch die Veränderungen der Arbeitswelt benötigen Beschäftigte neben fachlichem Wissen zunehmend neue Kompetenzen. Lebenslanges Lernen gewinnt dadurch an Bedeutung: Beschäftigte bilden sich kontinuierlich weiter, während Unternehmen sie durch Fortbildungen und Qualifizierungsangebote auf neue Aufgaben vorbereiten.",
         "table": {
           "headers": [
-            "Begriff",
-            "Bedeutung"
+            "Begriff / Aspekt",
+            "Erklärung"
           ],
           "rows": [
             [
@@ -5833,6 +5848,10 @@
             [
               "Lernbereitschaft",
               "Sich kontinuierlich weiterbilden und auf neue Anforderungen einstellen."
+            ],
+            [
+              "Anwendung: KI in der Kita",
+              "Eine Fachkraft nutzt KI für die Planung eines Angebots. Die Bedienung erfordert digitale Kompetenz, die Anpassung an die Kinder Problemlösefähigkeit und die Prüfung der Antwort auf Fehler und Eignung kritisches Denken. KI-Ergebnisse dürfen nicht ungeprüft übernommen werden."
             ]
           ]
         },

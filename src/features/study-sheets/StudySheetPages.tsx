@@ -10,7 +10,8 @@ import { catalog, subjectName } from '../../data/catalog';
 import { classroom } from '../classroom/config';
 import { EmptyState, PageHeading } from '../../components/ui';
 import { MaterialSources } from '../../components/MaterialSources';
-import { readingMinutes, sheetSearchText, studySheets, topicPath, topicSearchText, type StudyTopic } from './data';
+import { readingMinutes, sheetSearchText, sheetSources, studySheets, topicPath, topicSearchText, type StudyTopic } from './data';
+import './compact-study.css';
 const MathStudyTopic = lazy(() => import('./MathStudyTopic'));
 export function StudySheetList({ subjectId, learningFieldId, embedded = false }: {
     subjectId?: string;
@@ -56,6 +57,20 @@ export function StudySheetList({ subjectId, learningFieldId, embedded = false }:
         })}
   </>;
 }
+function CompactTopic({ topic, collection = false }: { topic: StudyTopic; collection?: boolean }) {
+    const { tr } = useI18n();
+    return <section className="sheet-topic sheet-compact-topic" aria-label={tr(topic.title)}>
+      {collection && <h2 className="sheet-topic-title" id={`sheet-${topic.id}`}>{tr(topic.title)}</h2>}
+      <p className="sheet-compact-intro">{tr(topic.intro)}</p>
+      {topic.table && <div className="sheet-compact-table" role="region" tabIndex={0} aria-label={tr("Tabelle: {0}", [tr(topic.title)])}>
+        <table>
+          <caption className="sr-only">{tr(topic.title)}</caption>
+          <thead><tr>{topic.table.headers.map(header => <th scope="col" key={header}>{tr(header)}</th>)}</tr></thead>
+          <tbody>{topic.table.rows.map((row, i) => <tr key={i}>{row.map((cell, index) => index === 0 ? <th scope="row" key={index}>{tr(cell)}</th> : <td key={index}>{tr(cell)}</td>)}</tr>)}</tbody>
+        </table>
+      </div>}
+    </section>;
+}
 function TopicContent({ topic, collection = false, math = false }: { topic: StudyTopic; collection?: boolean; math?: boolean }) {
     const { tr } = useI18n();
     const Heading = collection ? 'h3' : 'h2';
@@ -96,13 +111,15 @@ export function StudySheetPage() {
         return <EmptyState title={tr("Lernzettel nicht gefunden")}><Link className="text-link" to={sheet ? `/lernzettel/${sheet.id}` : '/lernzettel'}>{tr("Zur Themenübersicht")}</Link></EmptyState>;
     const shortVersion = !topic && params.get('ansicht') === 'kurz' ? sheet.shortVersion : undefined;
     const shortMinutes = shortVersion ? Math.max(1, Math.ceil(shortVersion.sections.flatMap(section => [...section.points, ...(section.tables?.flatMap(table => table.rows.flat()) ?? [])]).join(' ').split(/\s+/).length / 180)) : 0;
-    const collection = !topic && params.get('ansicht') === 'gesamt';
+    const compact = sheet.id === 'sozialkunde-lg1';
+    const collection = !topic && (compact || params.get('ansicht') === 'gesamt');
+    const backToSheet = Boolean(topic || shortVersion || (collection && !compact));
     const field = catalog.learningFields.find(f => f.id === sheet.learningFieldId);
     const current = topic ? sheet.sections.indexOf(topic) : -1;
     const previous = sheet.sections[current - 1];
     const next = sheet.sections[current + 1];
-    return <div className={`study-sheet-page ${collection ? 'sheet-collection' : ''} ${shortVersion ? 'sheet-summary-page' : ''} ${sheet.subjectId === 'mathematik' && !topic && !collection ? 'math-overview-page' : ''}`}>
-      <div className="sheet-toolbar"><ContextBackLink className="back-link" originLabel={tr('Zurück zur vorherigen Übersicht')} to={topic || collection || shortVersion ? `/lernzettel/${sheet.id}` : '/lernzettel'}><ArrowLeft size={16}/>{tr(topic || collection || shortVersion ? "Zur Themenübersicht" : "Alle Lernzettel")}</ContextBackLink>
+    return <div className={`study-sheet-page ${collection ? 'sheet-collection' : ''} ${shortVersion ? 'sheet-summary-page' : ''} ${compact ? 'sheet-compact' : ''} ${sheet.subjectId === 'mathematik' && !topic && !collection ? 'math-overview-page' : ''}`}>
+      <div className="sheet-toolbar"><ContextBackLink className="back-link" originLabel={tr('Zurück zur vorherigen Übersicht')} to={backToSheet ? `/lernzettel/${sheet.id}` : '/lernzettel'}><ArrowLeft size={16}/>{tr(backToSheet ? "Zur Themenübersicht" : "Alle Lernzettel")}</ContextBackLink>
         {topic || collection || shortVersion ? <button className="button secondary" onClick={() => window.print()}><Printer size={17}/>{tr("Drucken / als PDF speichern")}</button> : <Link state={state} className="button secondary" to={`/lernzettel/${sheet.id}?ansicht=gesamt`}><Printer size={17}/>{tr("Alle Unterthemen zusammen öffnen")}</Link>}
       </div>
       <article className="study-sheet">
@@ -111,8 +128,9 @@ export function StudySheetPage() {
         {shortVersion && <StudySheetSummary sheet={sheet}/>}
         {!shortVersion && sheet.objectives && (topic ? sheet.objectives.some(goal => goal.topicId === topic.id) && <aside className="sheet-objectives sheet-section glass"><h2>{tr("Passende Ich-kann-Kriterien")}</h2><ul>{sheet.objectives.filter(goal => goal.topicId === topic.id).map(goal => <li key={goal.label}>{tr(goal.label)}</li>)}</ul></aside> : <section className="sheet-objectives sheet-section glass"><h2>{tr("Ich-kann-Kriterien")}</h2><details open={collection || undefined}><summary>{tr("{0} Kriterien zur Prüfungsvorbereitung", [sheet.objectives.length])}</summary><nav aria-label={tr("Ich-kann-Kriterien")}><ol>{sheet.objectives.map(goal => <li key={goal.label}><Link state={state} to={topicPath(sheet, { id: goal.topicId })}>{tr(goal.label)}</Link></li>)}</ol></nav></details><details><summary>{tr("So beantwortest du die Aufgaben")}</summary><ul>{[tr("Definieren: Den Begriff knapp und fachlich richtig bestimmen."), tr("Beschreiben: Merkmale und Abläufe geordnet wiedergeben."), tr("Erklären: Den Sachverhalt verständlich darstellen und fachliche Zusammenhänge deutlich machen."), tr("Erläutern: Die Erklärung durch passende Beispiele, Belege oder Begründungen veranschaulichen."), tr("Beurteilen oder Stellung nehmen: Kriterien anwenden, Argumente abwägen und ein fachlich begründetes Urteil formulieren.")].map(item => <li key={item}>{item}</li>)}</ul></details></section>)}
         {!topic && !collection && !shortVersion && <nav className={`sheet-topic-directory ${sheet.subjectId === 'mathematik' ? 'math-directory' : ''}`} aria-label={tr("Unterthemen im Überblick")}><h2>{tr("Unterthemen im Überblick")}</h2><p className="muted">{tr("Jedes Unterthema hat einen eigenen Lernzettel mit Erklärung, Beispiel und Zusammenfassung.")}</p><ol>{sheet.sections.map(item => <li key={item.id}><Link state={state} className="sheet-topic-card glass" to={topicPath(sheet, item)}><div><h3>{tr(item.title)}</h3>{sheet.subjectId !== 'mathematik' && <><p>{tr(item.intro)}</p><span className="muted">{readingMinutes(item)}{tr(" Min. Lesezeit")}</span></>}</div><ArrowUpRight size={20}/></Link></li>)}</ol></nav>}
-        {topic && <TopicContent topic={topic} math={sheet.subjectId === 'mathematik'}/>}
-        {collection && sheet.sections.map(item => <TopicContent key={item.id} topic={item} collection math={sheet.subjectId === 'mathematik'}/>)}
+        {topic && (compact ? <CompactTopic topic={topic}/> : <TopicContent topic={topic} math={sheet.subjectId === 'mathematik'}/>)}
+        {collection && sheet.sections.map(item => compact ? <CompactTopic key={item.id} topic={item} collection/> : <TopicContent key={item.id} topic={item} collection math={sheet.subjectId === 'mathematik'}/>)}
+        {compact && <div className="sheet-compact-sources"><MaterialSources ids={topic?.materialIds ?? sheetSources(sheet)} title={tr("Grundlagen dieses Lernzettels")}/><div className="sheet-print-sources"><p><strong>{tr("Grundlagen dieses Lernzettels")}</strong></p><ul>{(topic?.materialIds ?? sheetSources(sheet)).map(id => <li key={id}>{tr(catalog.materials.find(m => m.id === id)!.title)}</li>)}</ul></div></div>}
       </article>
       {topic && <nav className="sheet-topic-pagination glass" aria-label={tr("Zwischen Unterthemen wechseln")}>
         {previous ? <Link state={state} to={topicPath(sheet, previous)}><span>{tr("Vorheriges Unterthema")}</span>{tr(previous.title)}</Link> : <span/>}

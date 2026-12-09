@@ -28,6 +28,13 @@ describe('Lernzettel nach Ober- und Unterthemen', () => {
       expect(document.querySelector('.katex math')).toBeTruthy();
       return;
     }
+    if (entry.parentId === 'sozialkunde-lg1') {
+      expect(screen.getByText(entry.topic.intro)).toBeTruthy();
+      expect(screen.getByRole('table')).toBeTruthy();
+      expect(screen.queryByRole('heading', { name: 'Auf einen Blick' })).toBeNull();
+      expect(screen.getAllByRole('link', { name: 'Zur Themenübersicht' }).every(link => link.getAttribute('href') === '/lernzettel/sozialkunde-lg1')).toBe(true);
+      return;
+    }
     for (const heading of ['Begriff und Bedeutung', 'Praxisbeispiel mit Einordnung', 'Auf einen Blick']) {
       expect(screen.getByRole('heading', { level: 2, name: heading })).toBeTruthy();
     }
@@ -56,6 +63,16 @@ describe('Lernzettel nach Ober- und Unterthemen', () => {
     for (const topic of parent.sections) expect(screen.getByRole('heading', { level: 2, name: topic.title })).toBeTruthy();
     expect(screen.queryByText('Kontrollfragen')).toBeNull();
     expect(screen.queryByRole('navigation', { name: 'Unterthemen im Überblick' })).toBeNull();
+  });
+  it('öffnet Sozialkunde direkt als zusammenhängenden Lernzettel mit sieben Tabellen', () => {
+    const { container } = page('/lernzettel/sozialkunde-lg1');
+    const sheet = studySheets.find(s => s.id === 'sozialkunde-lg1')!;
+    expect(screen.getAllByRole('table')).toHaveLength(7);
+    expect(container.querySelectorAll('.sheet-compact-topic')).toHaveLength(7);
+    for (const section of sheet.sections) expect(screen.getByRole('heading', { name: section.title, level: 2 })).toBeTruthy();
+    expect(screen.queryByRole('heading', { name: 'Auf einen Blick' })).toBeNull();
+    expect(container.querySelectorAll('.sheet-compact-sources .material-sources')).toHaveLength(1);
+    expect(screen.getByRole('link', { name: 'Alle Lernzettel' }).getAttribute('href')).toBe('/lernzettel');
   });
   it('filtert Unterthemen und erhält den Link zum zugehörigen Oberthema', async () => {
     const user = userEvent.setup(); page('/lernzettel');
