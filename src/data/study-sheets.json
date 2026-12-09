@@ -5553,5 +5553,300 @@
         }
       }
     ]
+  },
+  {
+    "id": "sozialkunde-lg1",
+    "subjectId": "sozialkunde",
+    "title": "LG 1 · Gesellschaft im Wandel",
+    "description": "Gesellschaftlicher Wandel, Industrialisierung, Wissensgesellschaft, Industrie 4.0, Individualisierung und Veränderungen der Arbeitswelt mit Kita-Beispielen.",
+    "updatedAt": "2026-12-09",
+    "sections": [
+      {
+        "id": "gesellschaftlicher-wandel",
+        "title": "1. Gesellschaft und gesellschaftlicher Wandel",
+        "intro": "Gesellschaft bezeichnet eine Gemeinschaft von Menschen, die durch soziale, kulturelle und wirtschaftliche Beziehungen verbunden sind. Gemeinsame Werte, Normen, Konventionen und Gesetze prägen ihr Zusammenleben.",
+        "points": [
+          "Gesellschaftlicher Wandel bedeutet langfristige Veränderungen von Strukturen, Werten, Normen und Lebensweisen.",
+          "Ursachen: technologischer Fortschritt und Digitalisierung, demografischer Wandel (z. B. Lebenserwartung und Migration), kulturelle Veränderungen und Geschlechterrollen, Bildung und berufliche Anforderungen, Umweltveränderungen und Nachhaltigkeit sowie Krisen und gesellschaftliche Konflikte.",
+          "Der Wandel betrifft Arbeitswelt, Familienleben, Bildung und das Zusammenleben der Menschen."
+        ],
+        "table": {
+          "headers": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Normen",
+              "Allgemein anerkannte Verhaltensregeln und Erwartungen, z. B. Pünktlichkeit, Höflichkeit, Respekt und Toleranz."
+            ],
+            [
+              "Konventionen",
+              "Gesellschaftlich übliche Verhaltensweisen und Umgangsformen, z. B. Begrüßungsformen."
+            ]
+          ]
+        },
+        "takeaway": "Normen beschreiben erwartetes Verhalten; Konventionen beschreiben gesellschaftlich übliche Umgangsformen.",
+        "materialIds": [
+          "sozialkunde-lg1-textfassung"
+        ],
+        "caseStudy": {
+          "scenario": "In einer Kita wird respektvolles Verhalten erwartet; bei der Begrüßung winken manche Kinder, andere sagen Guten Morgen.",
+          "analysis": "Respekt ist eine Norm; die konkrete Begrüßungsform ist eine Konvention.",
+          "action": "Beide Begriffe am Beispiel unterscheiden und erklären, wie gemeinsame Regeln das Zusammenleben erleichtern.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "industrialisierung",
+        "title": "2. Industrialisierung und Entstehung der Kinderbetreuung",
+        "intro": "Die Industrialisierung begann im späten 18. Jahrhundert in Europa. Maschinen und Dampfkraft veränderten Produktion, Arbeit und Lebensbedingungen grundlegend.",
+        "points": [
+          "Handwerkliche Produktion wurde zunehmend durch mechanisierte Massenproduktion ersetzt. Fabriken entstanden und viele Menschen zogen vom Land in die Städte (Urbanisierung).",
+          "Wirtschaftlicher Fortschritt und neue Beschäftigungsmöglichkeiten standen langen Arbeitszeiten, schlechten Arbeitsbedingungen, Kinderarbeit, Wohnungsnot und Armut gegenüber.",
+          "Da zunehmend beide Elternteile außer Haus arbeiteten, stieg der Bedarf an Kinderbetreuung. Friedrich Fröbel entwickelte das Konzept des Kindergartens.",
+          "Frauen erhielten durch den Beruf der Kindergärtnerin neue berufliche Möglichkeiten und gesellschaftliche Anerkennung. Zugeschriebene Eigenschaften wie Fürsorge, Mütterlichkeit, Verstehen, Dulden, Helfen, Selbstaufopferung und Selbstlosigkeit prägten zugleich die historische Bewertung der Tätigkeit."
+        ],
+        "table": {
+          "headers": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Urbanisierung",
+              "Zuzug vom Land in die Städte, unter anderem auf der Suche nach Arbeit."
+            ],
+            [
+              "Historische Geschlechterrollen",
+              "Erziehungsaufgaben galten aufgrund gesellschaftlicher Zuschreibungen lange als weibliche Tätigkeit, nicht aufgrund nachgewiesener natürlicher Eignung."
+            ]
+          ]
+        },
+        "takeaway": "Technischer und wirtschaftlicher Wandel verändert auch Familienstrukturen, Geschlechterrollen und soziale Berufe.",
+        "materialIds": [
+          "sozialkunde-lg1-textfassung"
+        ],
+        "caseStudy": {
+          "scenario": "Bei einem Gespräch über die Bezahlung von Erzieherinnen und Erziehern wird auf die Geschichte des Berufs verwiesen.",
+          "analysis": "Historisch wurde Fürsorge oft als selbstverständliche weibliche Eigenschaft betrachtet. Das kann erklären, weshalb soziale Berufe teilweise bis heute weniger finanzielle und gesellschaftliche Anerkennung erhalten.",
+          "action": "Die historische Zuschreibung von der tatsächlichen fachlichen Qualifikation unterscheiden und den Bezug zur heutigen Debatte begründen.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "wissensgesellschaft",
+        "title": "3. Von der Industriegesellschaft zur Wissens- und Informationsgesellschaft",
+        "intro": "Seit dem 20. Jahrhundert verändern technische, wirtschaftliche und kulturelle Entwicklungen die Gesellschaft erneut. Wissen, Informationen, digitale Technologien und Dienstleistungen gewinnen an Bedeutung.",
+        "points": [
+          "Informationen können digital schnell gesammelt, verarbeitet, gespeichert und weltweit verbreitet werden.",
+          "Wissen entsteht, wenn Menschen Informationen verstehen, bewerten und zur Lösung von Problemen nutzen.",
+          "Bildung, Gesundheit, Beratung, Forschung, Informatik und Kommunikation gewinnen an Bedeutung. Industrie bleibt bestehen, wird aber zunehmend automatisiert, digitalisiert und vernetzt."
+        ],
+        "table": {
+          "headers": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Industriegesellschaft",
+              "Fabrikarbeit, Massenproduktion, Maschineneinsatz und klar strukturierte, arbeitsteilige Tätigkeiten."
+            ],
+            [
+              "Wissens- und Informationsgesellschaft",
+              "Wissen, Informationsverarbeitung, digitale Technologien und Dienstleistungen gewinnen an Bedeutung."
+            ]
+          ]
+        },
+        "takeaway": "Information ist nicht automatisch Wissen: Erst Verstehen, Bewerten und Anwenden machen sie nutzbar.",
+        "materialIds": [
+          "sozialkunde-lg1-textfassung"
+        ],
+        "caseStudy": {
+          "scenario": "Eine angehende Fachkraft liest einen Text über die Arbeit mit Kindern.",
+          "analysis": "Das Lesen liefert Informationen. Wissen zeigt sich, wenn sie den Inhalt versteht, kritisch bewertet und zur Lösung einer pädagogischen Aufgabe einsetzt.",
+          "action": "Den Inhalt mit eigenen Worten erklären und auf ein Beispiel aus der Ausbildung übertragen.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "industrie-4-0",
+        "title": "4. Digitalisierung und Industrie 4.0",
+        "intro": "Digitalisierung verändert durch den zunehmenden Einsatz digitaler Technologien Arbeitsabläufe, Kommunikationsformen und wirtschaftliche Prozesse. In Industrie 4.0 kommunizieren technische Systeme miteinander und reagieren teilweise selbstständig.",
+        "points": [
+          "Automatisierung: Maschinen übernehmen bestimmte Arbeitsabläufe. Robotik: programmierbare Maschinen unterstützen oder ersetzen menschliche Tätigkeiten.",
+          "Künstliche Intelligenz (KI): Computersysteme analysieren Daten, erkennen Muster und unterstützen komplexe Aufgaben.",
+          "Vernetzung: Maschinen, Geräte und Menschen tauschen Informationen aus. Big Data: große Datenmengen sammeln und auswerten, Zusammenhänge erkennen und Entscheidungen unterstützen.",
+          "Die Entwicklungen betreffen nicht nur Fabriken, sondern auch Banken, Gesundheit, Verwaltung und Bildung."
+        ],
+        "table": {
+          "headers": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Industrie 1.0",
+              "Mechanisierung durch Maschinen und Dampfkraft."
+            ],
+            [
+              "Industrie 2.0",
+              "Massenproduktion durch elektrische Energie und Fließbandarbeit."
+            ],
+            [
+              "Industrie 3.0",
+              "Automatisierung durch Computer und elektronische Steuerungssysteme."
+            ],
+            [
+              "Industrie 4.0",
+              "Intelligente Vernetzung von Maschinen, Anlagen, Produkten und Menschen."
+            ]
+          ]
+        },
+        "takeaway": "1.0 = Dampfkraft; 2.0 = Strom und Fließband; 3.0 = Computer; 4.0 = intelligente Vernetzung.",
+        "materialIds": [
+          "sozialkunde-lg1-textfassung"
+        ],
+        "caseStudy": {
+          "scenario": "Eine Kita führt digitale Anwesenheitslisten, Elternkommunikation und eine digitale Dienstplanung ein.",
+          "analysis": "Digitale Systeme können wiederkehrende Verwaltungsaufgaben erleichtern und Informationen schneller austauschen. Pädagogische Entscheidungen erfordern weiterhin Fachwissen und menschliche Verantwortung.",
+          "action": "Digitale Anwendungen verantwortungsvoll einsetzen, sensible Daten schützen und Ergebnisse prüfen.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "individualisierung",
+        "title": "5. Individualisierung und veränderte Lebensformen",
+        "intro": "Individualisierung bezeichnet die zunehmende Bedeutung individueller Freiheit und Selbstbestimmung gegenüber traditionellen gesellschaftlichen Erwartungen.",
+        "points": [
+          "Menschen entscheiden stärker selbst über Berufswahl, Bildung, Lebensstil, Familienplanung und zwischenmenschliche Beziehungen.",
+          "Kennzeichen: vielfältigere Familien- und Beziehungsformen, größere Wahlmöglichkeiten in Bildung und Beruf, berufliche und räumliche Mobilität sowie stärkere Eigenverantwortung.",
+          "Beschäftigte erwarten zunehmend flexible Arbeitszeiten, individuelle Entwicklungsmöglichkeiten und eine bessere Vereinbarkeit von Beruf und Privatleben. Unternehmen müssen stärker auf unterschiedliche Bedürfnisse eingehen."
+        ],
+        "table": {
+          "headers": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Selbstbestimmung",
+              "Eigene Lebensentscheidungen stärker nach persönlichen Vorstellungen treffen."
+            ],
+            [
+              "Eigenverantwortung",
+              "Für die eigene Lebensgestaltung und Entscheidungen Verantwortung übernehmen."
+            ]
+          ]
+        },
+        "takeaway": "Mehr Wahlfreiheit geht mit mehr Eigenverantwortung einher.",
+        "materialIds": [
+          "sozialkunde-lg1-textfassung"
+        ],
+        "caseStudy": {
+          "scenario": "Eine Person entscheidet sich bewusst für die Erzieherausbildung, obwohl ihre Familie einen anderen Beruf bevorzugt.",
+          "analysis": "Die selbstständige Berufswahl zeigt Individualisierung gegenüber traditionellen Erwartungen.",
+          "action": "Eigene Beispiele aus Bildung, Lebensstil oder Beziehungen nennen und die Entscheidung begründen.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "arbeitswelt",
+        "title": "6. Transformation der Arbeitswelt",
+        "intro": "Digitalisierung verändert Tätigkeiten, Berufsbilder, Arbeitsorte, Arbeitszeiten und die Zusammenarbeit zwischen Menschen. Diese grundlegende Veränderung heißt Transformation der Arbeitswelt.",
+        "points": [
+          "Wiederkehrende, standardisierte Tätigkeiten können durch Maschinen und digitale Systeme übernommen werden. Gleichzeitig entstehen neue Berufsfelder, etwa Softwareentwicklung, Datenanalyse und IT-Sicherheit.",
+          "Bestehende Berufe verändern sich ebenfalls: Beschäftigte bedienen digitale Anwendungen, überwachen technische Systeme oder überprüfen KI-Ergebnisse.",
+          "Neue Arbeitsformen ermöglichen flexibleres Arbeiten, können aber die Grenzen zwischen Berufs- und Privatleben verwischen."
+        ],
+        "table": {
+          "headers": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Homeoffice",
+              "Berufliche Tätigkeiten werden von zu Hause erledigt."
+            ],
+            [
+              "Mobiles Arbeiten",
+              "Arbeiten unabhängig von einem festen Arbeitsplatz."
+            ],
+            [
+              "Flexible Arbeitszeiten",
+              "Arbeitszeiten teilweise selbstständig organisieren."
+            ],
+            [
+              "Plattformarbeit",
+              "Dienstleistungen werden über digitale Plattformen vermittelt."
+            ]
+          ]
+        },
+        "takeaway": "Neue Arbeitsformen bringen Flexibilität, erfordern aber eine bewusste Trennung von Arbeit und Freizeit.",
+        "materialIds": [
+          "sozialkunde-lg1-textfassung"
+        ],
+        "caseStudy": {
+          "scenario": "Eine Kita-Fachkraft möchte die Vorbereitung pädagogischer Angebote gelegentlich zu Hause erledigen.",
+          "analysis": "Homeoffice kann für vorbereitende Tätigkeiten sinnvoll sein. Die unmittelbare Betreuung der Kinder benötigt dagegen persönliche Anwesenheit.",
+          "action": "Mit dem Team vereinbaren, welche Aufgaben flexibel möglich sind, und Arbeitszeit sowie Freizeit klar trennen.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "kompetenzen",
+        "title": "7. Neue Anforderungen an Arbeitnehmer",
+        "intro": "Neben fachlichem Wissen werden durch den Wandel der Arbeitswelt neue Kompetenzen immer wichtiger. Lebenslanges Lernen bedeutet, sich auch nach der Ausbildung kontinuierlich weiterzuentwickeln.",
+        "points": [
+          "Unternehmen müssen Beschäftigte mit Fortbildungen und Qualifizierungsangeboten auf neue Aufgaben vorbereiten.",
+          "Digitale Kompetenz betrifft den sicheren Umgang mit Technik; Problemlösefähigkeit das Erkennen und Lösen von Herausforderungen; kritisches Denken das begründete Hinterfragen von Informationen und Ergebnissen.",
+          "KI-Ergebnisse kritisch prüfen: Informationen nicht ungeprüft übernehmen, sondern auf Plausibilität, Fehler und Eignung für die jeweilige Aufgabe untersuchen."
+        ],
+        "table": {
+          "headers": [
+            "Begriff",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Digitale Kompetenz",
+              "Digitale Technologien sicher und verantwortungsvoll nutzen."
+            ],
+            [
+              "Problemlösefähigkeit",
+              "Herausforderungen erkennen und eigenständig Lösungen entwickeln."
+            ],
+            [
+              "Selbstständigkeit",
+              "Aufgaben eigenverantwortlich planen und Entscheidungen treffen."
+            ],
+            [
+              "Team- und Kommunikationsfähigkeit",
+              "Mit anderen zusammenarbeiten und Informationen verständlich vermitteln."
+            ],
+            [
+              "Kreativität und kritisches Denken",
+              "Neue Ideen entwickeln und Informationen sowie KI-Ergebnisse hinterfragen."
+            ],
+            [
+              "Lernbereitschaft",
+              "Sich kontinuierlich weiterbilden und auf neue Anforderungen einstellen."
+            ]
+          ]
+        },
+        "takeaway": "Technik bedienen, Probleme lösen und Ergebnisse kritisch bewerten sind unterschiedliche, sich ergänzende Kompetenzen.",
+        "materialIds": [
+          "sozialkunde-lg1-textfassung"
+        ],
+        "caseStudy": {
+          "scenario": "Eine KI erstellt einen Vorschlag für ein pädagogisches Angebot.",
+          "analysis": "Die Bedienung der KI verlangt digitale Kompetenz. Das Anpassen an die Gruppe verlangt Problemlösefähigkeit. Das Überprüfen des Vorschlags auf Fehler und Eignung verlangt kritisches Denken.",
+          "action": "Den Vorschlag anhand von Fachwissen überprüfen, bei Bedarf verändern und die Entscheidung selbst verantworten.",
+          "sourceBased": false
+        }
+      }
+    ]
   }
 ]

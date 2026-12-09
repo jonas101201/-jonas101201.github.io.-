@@ -5,7 +5,7 @@ import { sheetSearchText, studySheets, studyTopics, topicPath, validateStudyShee
 describe('Lernzettel aus den Unterrichtsunterlagen', () => {
   it('verknüpft Lernzettel nur mit belegten Fächern und Lernfeldern', () => {
     const available = new Set(catalog.materials.filter(m => !m.example).map(m => `${m.subjectId}:${m.learningFieldId ?? ''}`));
-    expect(studySheets).toHaveLength(9);
+    expect(studySheets).toHaveLength(10);
     for (const sheet of studySheets) expect(available.has(`${sheet.subjectId}:${sheet.learningFieldId ?? ''}`)).toBe(true);
     expect(studySheets.every(s => s.sections.length >= 4)).toBe(true);
   });
@@ -195,4 +195,16 @@ describe('Einzelne Merkmale statt zusammengefasster Sammelbegriffe', () => {
       expect(rows.find(row => row[0] === profile)?.[1], profile).toContain(task);
     }
   });
+});
+
+it('integriert Sozialkunde LG 1 vollständig mit echten Quellen und Quiz', () => {
+  const sheet = studySheets.find(s => s.id === 'sozialkunde-lg1')!;
+  expect(sheet.subjectId).toBe('sozialkunde');
+  expect(sheet.sections).toHaveLength(7);
+  expect(sheet.sections.map(s => s.id)).toEqual(['gesellschaftlicher-wandel', 'industrialisierung', 'wissensgesellschaft', 'industrie-4-0', 'individualisierung', 'arbeitswelt', 'kompetenzen']);
+  const quiz = catalog.quizzes.find(q => q.id === 'sozialkunde-lg1-quiz')!;
+  expect(quiz.questions).toHaveLength(20);
+  expect(quiz.subjectId).toBe(sheet.subjectId);
+  expect(quiz.materialIds).toEqual(['sozialkunde-lg1-textfassung']);
+  expect(sheet.sections.every(section => section.materialIds.includes('sozialkunde-lg1-textfassung'))).toBe(true);
 });

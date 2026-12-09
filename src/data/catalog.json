@@ -319,6 +319,11 @@
       "id": "mathematik-regression-korrelation",
       "subjectId": "mathematik",
       "title": "Lineare Regression und Korrelation"
+    },
+    {
+      "id": "sozialkunde-gesellschaft-im-wandel",
+      "subjectId": "sozialkunde",
+      "title": "LG 1 · Gesellschaft im Wandel"
     }
   ],
   "materials": [
@@ -2510,6 +2515,27 @@
       "originalFilename": "Korrelationskoeffizient – Abschrift.txt",
       "sizeBytes": 1374,
       "sha256": "a131bcddbaa4b98580afd27aa25e2f01274e2d13e2c6d3e1b7b25cd3d6477b71"
+    },
+    {
+      "id": "sozialkunde-lg1-textfassung",
+      "subjectId": "sozialkunde",
+      "topicId": "sozialkunde-gesellschaft-im-wandel",
+      "title": "LG 1 · Gesellschaft im Wandel – Textfassung",
+      "description": "Redaktionelle Textzusammenfassung der fotografierten Unterrichtsseiten 1–5; keine Originalabschrift.",
+      "kind": "Zusammenfassung",
+      "fileType": "TXT",
+      "path": "materials/sozialkunde/lg1-gesellschaft-im-wandel-textfassung.txt",
+      "tags": [
+        "Gesellschaft",
+        "Industrialisierung",
+        "Digitalisierung",
+        "Arbeitswelt"
+      ],
+      "publishedAt": "2026-12-09",
+      "example": false,
+      "originalFilename": "Sozialkunde LG 1 Textfassung.txt",
+      "sizeBytes": 6536,
+      "sha256": "6b04b6d9a0ee574a22e5fa79fb22e58a289d7ad2172d757d4d9eb81c43056c6d"
     }
   ],
   "quizzes": [
@@ -8816,6 +8842,629 @@
           "explanation": "Ruhige Grenzen schließen Trost nicht aus. Verlässliche Unterstützung kann Sicherheit herstellen und damit erneute Exploration ermöglichen. Abwertung, erzwungene Gegenleistung oder dauernde Einschränkung passen nicht dazu.",
           "materialIds": [
             "bk1-lf3-03-bindung-diehl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sozialkunde-lg1-quiz",
+      "subjectId": "sozialkunde",
+      "topicId": "sozialkunde-gesellschaft-im-wandel",
+      "title": "Gesellschaft im Wandel · Quiz",
+      "description": "20 Aufgaben zu den sieben Unterrichtsthemen: Einzel- und Mehrfachauswahl, Richtig/Falsch sowie Zuordnungen mit Erklärungen.",
+      "example": false,
+      "sources": [],
+      "materialIds": [
+        "sozialkunde-lg1-textfassung"
+      ],
+      "questions": [
+        {
+          "id": "wandel",
+          "type": "single",
+          "prompt": "Was beschreibt gesellschaftlicher Wandel?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Langfristige Veränderungen von Strukturen, Werten, Normen und Lebensweisen."
+            },
+            {
+              "id": "a2",
+              "text": "Ausschließlich Veränderungen der Wirtschaft."
+            },
+            {
+              "id": "a3",
+              "text": "Kurzfristige Änderungen einzelner Tagesabläufe."
+            },
+            {
+              "id": "a4",
+              "text": "Nur Veränderungen durch neue Gesetze."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Gesellschaftlicher Wandel umfasst langfristige Veränderungen in mehreren Lebensbereichen, nicht nur in der Wirtschaft oder Politik.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "norm-konvention",
+          "type": "single",
+          "prompt": "Welches Beispiel beschreibt eine Konvention statt einer allgemeinen Norm?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Respekt vor anderen Menschen."
+            },
+            {
+              "id": "a2",
+              "text": "Eine übliche Form der Begrüßung."
+            },
+            {
+              "id": "a3",
+              "text": "Toleranz gegenüber Mitmenschen."
+            },
+            {
+              "id": "a4",
+              "text": "Pünktlichkeit als Verhaltenserwartung."
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ],
+          "explanation": "Eine Begrüßungsform ist eine übliche Umgangsform. Respekt, Toleranz und Pünktlichkeit sind Beispiele für Normen.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "ursachen",
+          "type": "multiple",
+          "prompt": "Welche Entwicklungen nennt der Unterricht als Ursachen gesellschaftlichen Wandels? Wähle alle passenden Antworten.",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Demografischer Wandel"
+            },
+            {
+              "id": "a2",
+              "text": "Technologischer Fortschritt"
+            },
+            {
+              "id": "a3",
+              "text": "Kulturelle Veränderungen"
+            },
+            {
+              "id": "a4",
+              "text": "Unveränderte gesellschaftliche Strukturen"
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2",
+            "a3"
+          ],
+          "explanation": "Demografische, technische und kulturelle Veränderungen können gesellschaftlichen Wandel auslösen; unveränderte Strukturen sind hier keine Ursache.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "beginn-industrialisierung",
+          "type": "single",
+          "prompt": "Wann begann die Industrialisierung in Europa laut Unterricht?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Im frühen 17. Jahrhundert"
+            },
+            {
+              "id": "a2",
+              "text": "Im frühen 18. Jahrhundert"
+            },
+            {
+              "id": "a3",
+              "text": "Im späten 18. Jahrhundert"
+            },
+            {
+              "id": "a4",
+              "text": "Im frühen 20. Jahrhundert"
+            }
+          ],
+          "correctOptionIds": [
+            "a3"
+          ],
+          "explanation": "Die Industrialisierung begann im späten 18. Jahrhundert in Europa; Maschinen und Dampfkraft veränderten die Produktion.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "urbanisierung",
+          "type": "single",
+          "prompt": "Was bezeichnet Urbanisierung im Zusammenhang mit der Industrialisierung?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Rückkehr vieler Menschen von Städten aufs Land."
+            },
+            {
+              "id": "a2",
+              "text": "Die Einführung der Fließbandarbeit."
+            },
+            {
+              "id": "a3",
+              "text": "Den Wechsel von Fabrikarbeit zur Beratung."
+            },
+            {
+              "id": "a4",
+              "text": "Den Zuzug vieler Menschen vom Land in die Städte."
+            }
+          ],
+          "correctOptionIds": [
+            "a4"
+          ],
+          "explanation": "Viele Menschen zogen auf der Suche nach Arbeit vom Land in die Städte; diese Entwicklung heißt Urbanisierung.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "folgen",
+          "type": "multiple",
+          "prompt": "Welche sozialen Probleme gingen mit der Industrialisierung einher? Wähle alle passenden Antworten.",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Kinderarbeit"
+            },
+            {
+              "id": "a2",
+              "text": "Wohnungsnot und Armut"
+            },
+            {
+              "id": "a3",
+              "text": "Lange Arbeitszeiten und schlechte Arbeitsbedingungen"
+            },
+            {
+              "id": "a4",
+              "text": "Neue Beschäftigungsmöglichkeiten"
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2",
+            "a3"
+          ],
+          "explanation": "Kinderarbeit, Wohnungsnot, Armut und schlechte Arbeitsbedingungen waren soziale Probleme. Neue Beschäftigungsmöglichkeiten waren hingegen eine Chance.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "kindergarten",
+          "type": "single",
+          "prompt": "Warum wuchs während der Industrialisierung der Bedarf an Kinderbetreuung?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Weil Fabriken vor allem zu Hause eingerichtet wurden."
+            },
+            {
+              "id": "a2",
+              "text": "Weil zunehmend beide Elternteile außer Haus arbeiteten."
+            },
+            {
+              "id": "a3",
+              "text": "Weil digitale Technologien die Familienarbeit übernahmen."
+            },
+            {
+              "id": "a4",
+              "text": "Weil weniger Menschen in Städten lebten."
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ],
+          "explanation": "Die Arbeit beider Elternteile außerhalb des Hauses erhöhte den Bedarf an Kinderbetreuung. Fröbel entwickelte in diesem Zusammenhang das Kindergartenkonzept.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "geschlechterrollen",
+          "type": "single",
+          "prompt": "Warum galt der Beruf der Kindergärtnerin historisch als besonders geeignet für Frauen?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Weil Frauen nachweislich von Natur aus besser erziehen."
+            },
+            {
+              "id": "a2",
+              "text": "Weil der Beruf vor allem Maschinenbedienung erforderte."
+            },
+            {
+              "id": "a3",
+              "text": "Weil Frauen gesellschaftlich Eigenschaften wie Fürsorge und Mütterlichkeit zugeschrieben wurden."
+            },
+            {
+              "id": "a4",
+              "text": "Weil alle sozialen Berufe gleich bezahlt wurden."
+            }
+          ],
+          "correctOptionIds": [
+            "a3"
+          ],
+          "explanation": "Traditionelle Geschlechterrollen und gesellschaftlich zugeschriebene Eigenschaften prägten die historische Berufsbewertung; sie belegen keine natürliche Eignung.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "wissen",
+          "type": "single",
+          "prompt": "Wann entsteht aus Informationen Wissen?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Wenn Informationen lediglich gespeichert werden."
+            },
+            {
+              "id": "a2",
+              "text": "Wenn Informationen möglichst schnell weitergeleitet werden."
+            },
+            {
+              "id": "a3",
+              "text": "Wenn Informationen ohne Bewertung übernommen werden."
+            },
+            {
+              "id": "a4",
+              "text": "Wenn Menschen Informationen verstehen, bewerten und zur Problemlösung nutzen."
+            }
+          ],
+          "correctOptionIds": [
+            "a4"
+          ],
+          "explanation": "Erst durch Verstehen, Bewerten und Anwenden werden Informationen zu nutzbarem Wissen.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "industrie-bleibt",
+          "type": "boolean",
+          "prompt": "Die Industriegesellschaft wird durch die Wissens- und Informationsgesellschaft vollständig abgelöst; industrielle Produktion spielt danach keine Rolle mehr.",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Richtig"
+            },
+            {
+              "id": "a2",
+              "text": "Falsch"
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ],
+          "explanation": "Industrie bleibt bestehen, wird aber zunehmend automatisiert, digitalisiert und vernetzt.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "industriestufen",
+          "type": "matching",
+          "prompt": "Ordne die vier Industriestufen ihren Merkmalen zu.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Industrie 1.0",
+              "right": "Maschinen und Dampfkraft"
+            },
+            {
+              "id": "p2",
+              "left": "Industrie 2.0",
+              "right": "Elektrische Energie und Fließbandarbeit"
+            },
+            {
+              "id": "p3",
+              "left": "Industrie 3.0",
+              "right": "Computer und elektronische Steuerung"
+            },
+            {
+              "id": "p4",
+              "left": "Industrie 4.0",
+              "right": "Intelligente Vernetzung"
+            }
+          ],
+          "explanation": "Die Stufen stehen für Mechanisierung, Massenproduktion, Automatisierung und intelligente Vernetzung.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "technologien",
+          "type": "matching",
+          "prompt": "Ordne die Technologien ihren Beschreibungen zu.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Automatisierung",
+              "right": "Maschinen übernehmen Arbeitsabläufe."
+            },
+            {
+              "id": "p2",
+              "left": "Robotik",
+              "right": "Programmierbare Maschinen unterstützen oder ersetzen Tätigkeiten."
+            },
+            {
+              "id": "p3",
+              "left": "Künstliche Intelligenz (KI)",
+              "right": "Computersysteme erkennen Muster und unterstützen komplexe Aufgaben."
+            },
+            {
+              "id": "p4",
+              "left": "Vernetzung",
+              "right": "Geräte, Maschinen und Menschen tauschen Informationen aus."
+            },
+            {
+              "id": "p5",
+              "left": "Big Data",
+              "right": "Große Datenmengen werden gesammelt und ausgewertet."
+            }
+          ],
+          "explanation": "Die Technologien ergänzen sich, haben aber unterschiedliche Funktionen.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "kita-digitalisierung",
+          "type": "single",
+          "prompt": "Welche Veränderung in einer Kita ist ein sinnvolles Beispiel für Digitalisierung?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Digitale Anwesenheitslisten und vernetzte Elternkommunikation."
+            },
+            {
+              "id": "a2",
+              "text": "Ausschließliche Verwendung handschriftlicher Listen."
+            },
+            {
+              "id": "a3",
+              "text": "Verzicht auf jeden Informationsaustausch im Team."
+            },
+            {
+              "id": "a4",
+              "text": "Einführung eines Fließbands für die Betreuung."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Digitale Listen und Kommunikationswege können wiederkehrende Verwaltungsaufgaben erleichtern. Die Verantwortung für pädagogische Arbeit bleibt bei den Fachkräften.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "individualisierung",
+          "type": "single",
+          "prompt": "Was bedeutet Individualisierung?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Zunehmende Anpassung aller Menschen an eine einheitliche Lebensweise."
+            },
+            {
+              "id": "a2",
+              "text": "Zunehmende Freiheit und Selbstbestimmung bei der eigenen Lebensgestaltung."
+            },
+            {
+              "id": "a3",
+              "text": "Eine ausschließlich technische Veränderung der Fabrikarbeit."
+            },
+            {
+              "id": "a4",
+              "text": "Die vollständige Auflösung gesellschaftlicher Regeln."
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ],
+          "explanation": "Individualisierung erweitert die persönlichen Wahlmöglichkeiten gegenüber traditionellen gesellschaftlichen Erwartungen.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "erwartungen",
+          "type": "multiple",
+          "prompt": "Welche Erwartungen an die Arbeitswelt passen zur Individualisierung? Wähle alle passenden Antworten.",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Flexible Arbeitszeiten"
+            },
+            {
+              "id": "a2",
+              "text": "Individuelle Entwicklungsmöglichkeiten"
+            },
+            {
+              "id": "a3",
+              "text": "Bessere Vereinbarkeit von Beruf und Privatleben"
+            },
+            {
+              "id": "a4",
+              "text": "Einheitliche Lebensplanung durch den Arbeitgeber"
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2",
+            "a3"
+          ],
+          "explanation": "Flexible Zeiten, persönliche Entwicklung und Vereinbarkeit entsprechen dem Wunsch nach Selbstbestimmung. Eine einheitliche Lebensplanung durch Arbeitgeber widerspricht ihm.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "arbeitsformen",
+          "type": "matching",
+          "prompt": "Ordne die vier neuen Arbeitsformen ihren Merkmalen zu.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Homeoffice",
+              "right": "Berufliche Tätigkeiten von zu Hause erledigen."
+            },
+            {
+              "id": "p2",
+              "left": "Mobiles Arbeiten",
+              "right": "Unabhängig von einem festen Arbeitsplatz tätig sein."
+            },
+            {
+              "id": "p3",
+              "left": "Flexible Arbeitszeiten",
+              "right": "Arbeitszeit teilweise selbst organisieren."
+            },
+            {
+              "id": "p4",
+              "left": "Plattformarbeit",
+              "right": "Dienstleistungen über digitale Plattformen vermitteln."
+            }
+          ],
+          "explanation": "Arbeitsort, Arbeitszeit und digitale Vermittlung sind unterschiedliche Merkmale neuer Arbeitsformen.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "grenzen",
+          "type": "boolean",
+          "prompt": "Neue Arbeitsformen können dazu führen, dass die Grenzen zwischen Beruf und Privatleben verschwimmen.",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Richtig"
+            },
+            {
+              "id": "a2",
+              "text": "Falsch"
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ],
+          "explanation": "Mehr Flexibilität kann auch Erreichbarkeit außerhalb der üblichen Arbeitszeit begünstigen; die Trennung von Arbeit und Freizeit bleibt wichtig.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "neue-berufe",
+          "type": "single",
+          "prompt": "Welche drei Berufsfelder nennt der Unterricht als Beispiele für neu entstehende Berufsfelder durch Digitalisierung?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Fabrikarbeit, Fließbandarbeit und Handwerk"
+            },
+            {
+              "id": "a2",
+              "text": "Landwirtschaft, Kinderbetreuung und Beratung"
+            },
+            {
+              "id": "a3",
+              "text": "Softwareentwicklung, Datenanalyse und IT-Sicherheit"
+            },
+            {
+              "id": "a4",
+              "text": "Massenproduktion, Transport und Fabrikleitung"
+            }
+          ],
+          "correctOptionIds": [
+            "a3"
+          ],
+          "explanation": "Softwareentwicklung, Datenanalyse und IT-Sicherheit sind die genannten Beispiele für neue Berufsfelder.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "anforderungen",
+          "type": "matching",
+          "prompt": "Ordne die beruflichen Kompetenzen ihren Beschreibungen zu.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Digitale Kompetenz",
+              "right": "Digitale Technik sicher und verantwortungsvoll einsetzen."
+            },
+            {
+              "id": "p2",
+              "left": "Problemlösefähigkeit",
+              "right": "Herausforderungen erkennen und Lösungen entwickeln."
+            },
+            {
+              "id": "p3",
+              "left": "Selbstständigkeit",
+              "right": "Aufgaben planen und selbst Entscheidungen treffen."
+            },
+            {
+              "id": "p4",
+              "left": "Team- und Kommunikationsfähigkeit",
+              "right": "Zusammenarbeiten und verständlich informieren."
+            },
+            {
+              "id": "p5",
+              "left": "Kreativität und kritisches Denken",
+              "right": "Ideen entwickeln und Ergebnisse hinterfragen."
+            },
+            {
+              "id": "p6",
+              "left": "Lernbereitschaft",
+              "right": "Sich kontinuierlich weiterbilden und anpassen."
+            }
+          ],
+          "explanation": "Die Kompetenzen ergänzen das fachliche Wissen und helfen bei veränderten beruflichen Anforderungen.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
+          ]
+        },
+        {
+          "id": "ki-kritik",
+          "type": "single",
+          "prompt": "Eine KI schlägt ein Angebot für eine Kita-Gruppe vor. Welches Verhalten zeigt kritisches Denken?",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Den Vorschlag ungeprüft übernehmen."
+            },
+            {
+              "id": "a2",
+              "text": "Den Vorschlag allein aufgrund seiner Länge bewerten."
+            },
+            {
+              "id": "a3",
+              "text": "Die Antwort automatisch als fachlich richtig ansehen."
+            },
+            {
+              "id": "a4",
+              "text": "Den Vorschlag fachlich prüfen und auf Fehler sowie Eignung untersuchen."
+            }
+          ],
+          "correctOptionIds": [
+            "a4"
+          ],
+          "explanation": "Kritisches Denken bedeutet, Informationen und KI-Ergebnisse zu hinterfragen, statt sie ungeprüft zu übernehmen.",
+          "materialIds": [
+            "sozialkunde-lg1-textfassung"
           ]
         }
       ]
