@@ -2520,11 +2520,11 @@
       "id": "sozialkunde-lg1-textfassung",
       "subjectId": "sozialkunde",
       "topicId": "sozialkunde-gesellschaft-im-wandel",
-      "title": "LG 1 · Gesellschaft im Wandel – Textfassung",
+      "title": "LG 1 · Gesellschaft im Wandel – PDF-Textfassung",
       "description": "Redaktionelle Textzusammenfassung der fotografierten Unterrichtsseiten 1–5; keine Originalabschrift.",
       "kind": "Zusammenfassung",
-      "fileType": "TXT",
-      "path": "materials/sozialkunde/lg1-gesellschaft-im-wandel-textfassung.txt",
+      "fileType": "PDF",
+      "path": "materials/sozialkunde/lg1-gesellschaft-im-wandel-textfassung.pdf",
       "tags": [
         "Gesellschaft",
         "Industrialisierung",
@@ -2533,9 +2533,9 @@
       ],
       "publishedAt": "2026-12-09",
       "example": false,
-      "originalFilename": "Sozialkunde LG 1 Textfassung.txt",
-      "sizeBytes": 6536,
-      "sha256": "6b04b6d9a0ee574a22e5fa79fb22e58a289d7ad2172d757d4d9eb81c43056c6d"
+      "originalFilename": "Sozialkunde LG 1 - Gesellschaft im Wandel.pdf",
+      "sizeBytes": 35307,
+      "sha256": "ad6e35b1efc4229b0fa26ad9d0a0ce71bd2389b260938b72a9b92686b35650a2"
     }
   ],
   "quizzes": [
