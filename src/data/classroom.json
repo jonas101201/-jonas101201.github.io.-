@@ -44,6 +44,13 @@
       "subjectId": "bk1"
     },
     {
+      "id": "gln-deutsch-2027-02-04",
+      "title": "GLN Deutsch",
+      "date": "2027-02-04",
+      "kind": "Klassenarbeit",
+      "subjectId": "deutsch"
+    },
+    {
       "id": "gln-bk2-2027-02-22",
       "title": "GLN BK2 · Partizipation",
       "date": "2027-02-22",
