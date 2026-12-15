@@ -19,8 +19,8 @@ function hdImage(filename: string) {
   return `${modelRoot}${filename}.webp 176w, ${modelRoot}${filename}-hd.webp 352w`;
 }
 
-export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', expression, interactive = false, accessoryPreview, onVisible }: {
-  id: CompanionId; stage?: number; look?: Look; motion?: CompanionMotion; expression?: CompanionExpression; interactive?: boolean; accessoryPreview?: string; onVisible?: () => void;
+export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', expression, interactive = false, smooth = false, accessoryPreview, onVisible }: {
+  id: CompanionId; stage?: number; look?: Look; motion?: CompanionMotion; expression?: CompanionExpression; interactive?: boolean; smooth?: boolean; accessoryPreview?: string; onVisible?: () => void;
 }) {
   const node = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
@@ -33,7 +33,7 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
   const poster = accessoryPreview && id === 'orbit' ? accessoryPreview + '-accessory.webp'
     : stage || expressionSuffix ? id + '-stage-' + stage + expressionSuffix + '.webp' : id + '-poster.webp';
   const layered = Boolean(accessoryPreview || expressionSuffix || layers.length);
-  const canPlay = interactive && visible && !paused && !layered && motion !== 'still';
+  const canPlay = !smooth && interactive && visible && !paused && !layered && motion !== 'still';
   // The HD set covers every base character and all four Orbit stages.
   const hdMotion = canPlay && (stage === 0 || id === 'orbit');
   const sprite = canPlay
@@ -55,8 +55,8 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
   return <div ref={node} className="companion-model companion-figure" data-character={id} data-motion={motion} data-visible={interactive && visible && !paused}
       data-sprite={animated || undefined} data-body={look.body} data-companion-color={look['companion-color']}>
     <div className="companion-figure-art">
-      <img className="companion-poster" src={modelRoot + poster}
-        srcSet={hasHdPoster ? hdImage(poster.slice(0, -5)) : undefined} sizes={hasHdPoster ? posterSizes : undefined}
+      <img className="companion-poster" src={modelRoot + (smooth && hasHdPoster ? poster.replace('.webp','-hd.webp') : poster)}
+        srcSet={!smooth && hasHdPoster ? hdImage(poster.slice(0, -5)) : undefined} sizes={hasHdPoster ? posterSizes : undefined}
         width="176" height="176" decoding="async" loading="lazy" alt=""/>
       {!accessoryPreview && layers.map(layer =>
         <img key={layer} className="companion-accessory" src={modelRoot + id + '-' + layer + '.webp'}

@@ -12,6 +12,7 @@ import { EmptyState, PageHeading } from '../../components/ui';
 import { MaterialSources } from '../../components/MaterialSources';
 import { readingMinutes, sheetSearchText, sheetSources, studySheets, topicPath, topicSearchText, type StudyTopic } from './data';
 import './compact-study.css';
+const GroupReader = lazy(() => import('./GroupReader'));
 const MathStudyTopic = lazy(() => import('./MathStudyTopic'));
 export function StudySheetList({ subjectId, learningFieldId, embedded = false }: {
     subjectId?: string;
@@ -34,7 +35,7 @@ export function StudySheetList({ subjectId, learningFieldId, embedded = false }:
         ...studySheets.filter(sheet => !sheet.learningFieldId && !learningFieldId && subjects.some(s => s.id === sheet.subjectId)).map(sheet => ({ subjectId: sheet.subjectId, field: undefined, sheet })),
     ];
     const matches = scopes.filter(({ subjectId: scopeSubject, field, sheet }) =>
-        !term || `${tr(subjectName(scopeSubject))} ${field ? `LF ${field.number}` : ''} ${sheet ? `${sheetSearchText(sheet)} ${sheetSearchText(translateTree(sheet, language))}` : 'Noch keine Unterlagen'}`.toLocaleLowerCase('de').includes(term)
+        !term || `${tr(subjectName(scopeSubject))} ${field ? `LF ${field.number}` : ''} ${sheet ? `${sheetSearchText(sheet)} ${language === 'de' ? '' : sheetSearchText(translateTree(sheet, language))}` : 'Noch keine Unterlagen'}`.toLocaleLowerCase('de').includes(term)
     );
     return <>
     {!embedded && <PageHeading eyebrow={classroom.name} title={tr("Lernzettel")} description={tr("Oberthemen und einzelne Lernzettel zu jedem Unterthema – mit Erklärungen, Vergleichen, Beispielen und Merksätzen.")}/>}
@@ -49,7 +50,7 @@ export function StudySheetList({ subjectId, learningFieldId, embedded = false }:
         {!learningFieldId && <div className="section-heading"><h2>{tr(s.title)} <span className="muted">· {tr(s.subtitle)}</span></h2><span className="muted">{group.filter(scope => scope.sheet).length}{tr(" verf\u00FCgbar")}</span></div>}
         <div className="sheet-grid">{ready.map(({ field, sheet }) => {
                     const parentMatch = `${tr(subjectName(sheet!.subjectId))} ${field ? `LF ${field.number}` : ''} ${tr(sheet!.title)} ${sheet!.title}`.toLocaleLowerCase('de').includes(term);
-                    const topics = sheet!.sections.filter(topic => !term || parentMatch || `${topicSearchText(topic)} ${topicSearchText(translateTree(topic, language))}`.includes(term));
+                    const topics = sheet!.sections.filter(topic => !term || parentMatch || `${topicSearchText(topic)} ${language === 'de' ? '' : topicSearchText(translateTree(topic, language))}`.includes(term));
                     return <article className={`sheet-card glass ${s.color}`} key={sheet!.id}><div className="sheet-card-top"><span className="sheet-lf">{tr(s.title)}{field && <>{tr(" · LF ")}{field.number}</>}</span><BookOpen size={19}/></div><h3><ContentRouteLink to={`/lernzettel/${sheet!.id}`}>{tr(sheet!.title)}</ContentRouteLink></h3><p>{tr(sheet!.description)}</p>{sheet!.shortVersion && <ContentRouteLink className="text-link sheet-shortcut" to={`/lernzettel/${sheet!.id}?ansicht=kurz`}>{tr("Kurzfassung öffnen")}<ArrowUpRight size={16}/></ContentRouteLink>}<ol className="sheet-topic-links">{topics.map(topic => <li key={topic.id}><ContentRouteLink to={topicPath(sheet!, topic)}>{tr(topic.title)}<ArrowUpRight size={14}/></ContentRouteLink></li>)}</ol><div className="sheet-card-meta"><span>{tr("{0} Unterthemen", [sheet!.sections.length])}</span><ContentRouteLink className="text-link" to={`/lernzettel/${sheet!.id}`}>{tr("Themenübersicht öffnen")}</ContentRouteLink></div></article>;
                 })}</div>
         {pending.length > 0 && <details className="sheet-pending-fields" open={learningFieldId ? true : undefined}><summary>{learningFieldId ? tr('Noch kein Lernzettel für dieses Lernfeld') : tr('Weitere Lernfelder ohne Lernzettel: {0}', [count(pending.length, 'fields')])}</summary><div className="sheet-pending-grid">{pending.map(field => <div key={field.id}><strong>{tr(s.title)}{tr(" \u00B7 LF ")}{field.number}</strong><span>{catalog.materials.some(m => m.learningFieldId === field.id && !m.example) ? tr("Noch kein Lernzettel erstellt.") : tr("Noch keine Unterrichtsmaterialien hinterlegt.")}</span></div>)}</div></details>}
@@ -116,6 +117,9 @@ export function StudySheetPage() {
     const backToSheet = Boolean(topic || shortVersion || (collection && !compact));
     const field = catalog.learningFields.find(f => f.id === sheet.learningFieldId);
     const current = topic ? sheet.sections.indexOf(topic) : -1;
+    if (sheet.id === 'bk2-lf5' && !collection) {
+        return <Suspense fallback={<p role="status">{tr('LernHub wird geladen')}</p>}><GroupReader sheet={sheet} current={Math.max(0, current)}/></Suspense>;
+    }
     const previous = sheet.sections[current - 1];
     const next = sheet.sections[current + 1];
     return <div className={`study-sheet-page ${collection ? 'sheet-collection' : ''} ${shortVersion ? 'sheet-summary-page' : ''} ${compact ? 'sheet-compact' : ''} ${sheet.subjectId === 'mathematik' && !topic && !collection ? 'math-overview-page' : ''}`}>
