@@ -140,7 +140,7 @@
       "subjectId": "bk2",
       "number": 5,
       "title": "Lernfeld 5",
-      "description": "Konfigurierbarer Bereich – offizielle Benennung durch die Klasse ergänzen."
+      "description": "Gruppenpädagogik: Merkmale, Funktionen, Gruppenarten und Gruppenentwicklung nach Bernstein und Lowy."
     },
     {
       "id": "bk2-lf6",
@@ -324,6 +324,12 @@
       "id": "sozialkunde-gesellschaft-im-wandel",
       "subjectId": "sozialkunde",
       "title": "LG 1 · Gesellschaft im Wandel"
+    },
+    {
+      "id": "bk2-lf5-gruppen",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "title": "Gruppenpädagogik"
     }
   ],
   "materials": [
@@ -2536,6 +2542,111 @@
       "originalFilename": "Sozialkunde LG 1 - Gesellschaft im Wandel.pdf",
       "sizeBytes": 35307,
       "sha256": "ad6e35b1efc4229b0fa26ad9d0a0ce71bd2389b260938b72a9b92686b35650a2"
+    },
+    {
+      "id": "bk2-lf5-leitung",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Gruppenphasen – Aufgaben der Fachkraft",
+      "description": "Merkmale, mögliche Gefühle, Ziele und Methoden der Gruppenleitung in den fünf Phasen.",
+      "kind": "Unterrichtsdatei",
+      "fileType": "PDF",
+      "path": "materials/bk2/lf5/bk2-lf5-leitung.pdf",
+      "tags": [
+        "Gruppenpädagogik",
+        "Gruppenphasen – Aufgaben der Fachkraft"
+      ],
+      "publishedAt": "2026-12-15",
+      "example": false,
+      "originalFilename": "2_AB_Gruppenphasen_Löser_ib.pdf",
+      "pageCount": 2,
+      "sizeBytes": 161283,
+      "sha256": "df1741ea77a337130f55595bdfdd9b92ea09de3fe1a4a3ba95ecfc2fddf464fd"
+    },
+    {
+      "id": "bk2-lf5-arten",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Arten von Gruppen",
+      "description": "Zugehörigkeit, Verbundenheit und Formalität als drei Unterscheidungskriterien.",
+      "kind": "Unterrichtsdatei",
+      "fileType": "PDF",
+      "path": "materials/bk2/lf5/bk2-lf5-arten.pdf",
+      "tags": [
+        "Gruppenpädagogik",
+        "Arten von Gruppen"
+      ],
+      "publishedAt": "2026-12-15",
+      "example": false,
+      "originalFilename": "oxodocumentconverter-2.pdf",
+      "pageCount": 3,
+      "sizeBytes": 74119,
+      "sha256": "297f82c3bab5bdf9296ac9f3d2cbc88e5d366f878b1b5a18224351f18bb81fb4"
+    },
+    {
+      "id": "bk2-lf5-uebersicht",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Gruppe, Zusammenhalt und Nutzen",
+      "description": "Schaubild zu Gruppenmerkmalen, Kohäsion, Funktionen und Risiken.",
+      "kind": "Unterrichtsdatei",
+      "fileType": "PDF",
+      "path": "materials/bk2/lf5/bk2-lf5-uebersicht.pdf",
+      "tags": [
+        "Gruppenpädagogik",
+        "Gruppe, Zusammenhalt und Nutzen"
+      ],
+      "publishedAt": "2026-12-15",
+      "example": false,
+      "originalFilename": "Böhmer-BK-2.pdf",
+      "pageCount": 1,
+      "sizeBytes": 114256,
+      "sha256": "5010b9fbb1bce6d9eb2ffe823defd63a07548b7bc399eff269047b9c462f3099"
+    },
+    {
+      "id": "bk2-lf5-entwicklung",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Gruppenentwicklung nach Bernstein und Lowy",
+      "description": "Von der ersten Orientierung bis zur Ablösung mit Beispielen für das Gruppenverhalten.",
+      "kind": "Unterrichtsdatei",
+      "fileType": "PDF",
+      "path": "materials/bk2/lf5/bk2-lf5-entwicklung.pdf",
+      "tags": [
+        "Gruppenpädagogik",
+        "Gruppenentwicklung nach Bernstein und Lowy"
+      ],
+      "publishedAt": "2026-12-15",
+      "example": false,
+      "originalFilename": "oxodocumentconverter-3.pdf",
+      "pageCount": 1,
+      "sizeBytes": 187950,
+      "sha256": "bfd45916496f5efd1d2fc451cd7a3b9b5d4661b9b0a658136799a3aa762e9e1f"
+    },
+    {
+      "id": "bk2-lf5-grundlagen",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Soziale Gruppen und ihre Funktionen",
+      "description": "Definition, Voraussetzungen, Gruppenkohäsion und Bedeutung für den Einzelnen.",
+      "kind": "Unterrichtsdatei",
+      "fileType": "PDF",
+      "path": "materials/bk2/lf5/bk2-lf5-grundlagen.pdf",
+      "tags": [
+        "Gruppenpädagogik",
+        "Soziale Gruppen und ihre Funktionen"
+      ],
+      "publishedAt": "2026-12-15",
+      "example": false,
+      "originalFilename": "Gruppe-1.pdf",
+      "pageCount": 3,
+      "sizeBytes": 47251,
+      "sha256": "ef8c68509c301fa036bb8c99559b3faae4f38102befd8c1efbd60a0d6d53b9e7"
     }
   ],
   "quizzes": [
@@ -9468,6 +9579,1450 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bk2-lf5-gruppen-basis",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Gruppenpädagogik – Basisquiz (leicht)",
+      "description": "Stufe 1 · 15 Fragen. Erkenne die sechs Merkmale, den Nutzen und die Arten von Gruppen. Ordne die fünf Phasen und die Aufgaben der Fachkraft zu.",
+      "example": false,
+      "sources": [],
+      "materialIds": [
+        "bk2-lf5-leitung",
+        "bk2-lf5-arten",
+        "bk2-lf5-uebersicht",
+        "bk2-lf5-entwicklung",
+        "bk2-lf5-grundlagen"
+      ],
+      "questions": [
+        {
+          "id": "gruppe",
+          "prompt": "Welche Situation beschreibt am klarsten eine soziale Gruppe?",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Bei der Zeitung kommen wiederholter Austausch, gegenseitige Einflussnahme, ein Ziel und eine Aufgabenverteilung zusammen.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Vier Kinder planen jede Woche gemeinsam ihre Schülerzeitung und teilen Aufgaben auf."
+            },
+            {
+              "id": "a2",
+              "text": "Vier Fahrgäste warten auf denselben Bus."
+            },
+            {
+              "id": "a3",
+              "text": "Vier Besucher betrachten unabhängig dasselbe Bild."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ]
+        },
+        {
+          "id": "merkmale",
+          "prompt": "Ordne die Beobachtungen den Gruppenmerkmalen zu.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Die Merkmale betreffen unterschiedliche Fragen, etwa wie lange die Gruppe besteht, was sie erreichen will und wer welche Funktion übernimmt.",
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Mindestens zwei Menschen",
+              "right": "Personenzahl"
+            },
+            {
+              "id": "p2",
+              "left": "Auf eine Idee antworten und sie gemeinsam ändern",
+              "right": "Wechselbeziehung"
+            },
+            {
+              "id": "p3",
+              "left": "Seit Monaten zusammenkommen",
+              "right": "Zeitliche Stabilität"
+            },
+            {
+              "id": "p4",
+              "left": "Ein Fest zusammen vorbereiten wollen",
+              "right": "Gemeinsames Ziel"
+            },
+            {
+              "id": "p5",
+              "left": "Sich als Einheit erleben",
+              "right": "Wir-Gefühl"
+            },
+            {
+              "id": "p6",
+              "left": "Vorsitz und Protokoll verteilen",
+              "right": "Organisation und Struktur"
+            }
+          ]
+        },
+        {
+          "id": "kohaesion",
+          "prompt": "Was fördert den inneren Zusammenhalt einer Gruppe?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Gruppenkohäsion wächst durch verlässliche Beziehungen und Kooperation. Konflikte zu lösen kann die Beziehungen stärken.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Zeit für gemeinsame Ziele"
+            },
+            {
+              "id": "a2",
+              "text": "Klare Normen und passende Rollen"
+            },
+            {
+              "id": "a3",
+              "text": "Wechselnde Regeln ohne Absprache"
+            },
+            {
+              "id": "a4",
+              "text": "Gemeinsam gelöste Konflikte"
+            },
+            {
+              "id": "a5",
+              "text": "Ungeklärte Rivalitäten"
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2",
+            "a4"
+          ]
+        },
+        {
+          "id": "nutzen",
+          "prompt": "Ordne jedem Beispiel den im Vordergrund stehenden Nutzen zu.",
+          "materialIds": [
+            "bk2-lf5-uebersicht"
+          ],
+          "explanation": "Sozial geht es um das Miteinander, materiell um gemeinsam erreichbare Ergebnisse und psychisch um das eigene Erleben.",
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Kompromisse aushandeln lernen",
+              "right": "Sozial"
+            },
+            {
+              "id": "p2",
+              "left": "Mit vereinten Kräften eine Bühne bauen",
+              "right": "Materiell"
+            },
+            {
+              "id": "p3",
+              "left": "Sich nach dem Erfolg mehr zutrauen",
+              "right": "Psychisch"
+            }
+          ]
+        },
+        {
+          "id": "identitaet",
+          "prompt": "Welche Frage zielt auf Selbstdefinition?",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Gruppennormen und Werte bieten Orientierung für das eigene Selbstbild.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Welche Aufgaben stehen für morgen an?"
+            },
+            {
+              "id": "a2",
+              "text": "Wer bin ich und welche Werte meiner Gruppe prägen mich?"
+            },
+            {
+              "id": "a3",
+              "text": "Wie viel Geld kostet meine Mitgliedschaft?"
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ]
+        },
+        {
+          "id": "risiko",
+          "prompt": "Welche Risiken können durch Gruppenzugehörigkeit entstehen?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Gruppen können einengen oder einzelne Beiträge unsichtbar machen. Anerkennung und Geborgenheit sind dagegen mögliche positive Erfahrungen.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Gruppenzwang"
+            },
+            {
+              "id": "a2",
+              "text": "Hemmung persönlicher Fähigkeiten"
+            },
+            {
+              "id": "a3",
+              "text": "Gegenseitige Anerkennung"
+            },
+            {
+              "id": "a4",
+              "text": "Soziales Faulenzen"
+            },
+            {
+              "id": "a5",
+              "text": "Geborgenheit"
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2",
+            "a4"
+          ]
+        },
+        {
+          "id": "achsen",
+          "prompt": "Welche Frage gehört zu welchem Begriffspaar?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "Zugehörigkeit, Verbundenheit und Formalität sind drei getrennte Kriterien.",
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Gehöre ich dazu und identifiziere ich mich damit?",
+              "right": "Eigen- oder Fremdgruppe"
+            },
+            {
+              "id": "p2",
+              "left": "Wie eng sind die Beziehungen?",
+              "right": "Primär- oder Sekundärgruppe"
+            },
+            {
+              "id": "p3",
+              "left": "Sind Struktur und Rollen vorgegeben?",
+              "right": "Formelle oder informelle Gruppe"
+            }
+          ]
+        },
+        {
+          "id": "primaer",
+          "prompt": "Was spricht für eine Primärgruppe?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "Enge persönliche Beziehungen stehen im Vordergrund. Bei einer Sekundärgruppe verbindet vor allem die Aufgabe.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Viele einander unbekannte Mitglieder ohne persönliche Bindung"
+            },
+            {
+              "id": "a2",
+              "text": "Gegenseitige emotionale Unterstützung"
+            },
+            {
+              "id": "a3",
+              "text": "Häufiger, enger Kontakt über längere Zeit"
+            },
+            {
+              "id": "a4",
+              "text": "Vorwiegend sachlicher Kontakt für einen kurzen Auftrag"
+            }
+          ],
+          "correctOptionIds": [
+            "a2",
+            "a3"
+          ]
+        },
+        {
+          "id": "informell",
+          "prompt": "Welche Gruppe entsteht typischerweise informell?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "In der Pausenrunde bilden sich Rollen im Alltag. Auch dort können ungeschriebene Regeln gelten.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Ein Ausschuss mit festgelegter Satzung"
+            },
+            {
+              "id": "a2",
+              "text": "Eine spontan entstandene Mittagspausenrunde"
+            },
+            {
+              "id": "a3",
+              "text": "Ein zugeteilter Pflichtkurs"
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ]
+        },
+        {
+          "id": "reihenfolge",
+          "prompt": "Ordne die Positionen im Modell von Bernstein und Lowy zu.",
+          "materialIds": [
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Forming → Storming → Norming → Performing → Deforming. Die Phasen beschreiben typische Veränderungen der Beziehungen.",
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "1. Phase",
+              "right": "Orientierung"
+            },
+            {
+              "id": "p2",
+              "left": "2. Phase",
+              "right": "Rollenklärung"
+            },
+            {
+              "id": "p3",
+              "left": "3. Phase",
+              "right": "Vertrautheit"
+            },
+            {
+              "id": "p4",
+              "left": "4. Phase",
+              "right": "Differenzierung"
+            },
+            {
+              "id": "p5",
+              "left": "5. Phase",
+              "right": "Ablösung"
+            }
+          ]
+        },
+        {
+          "id": "forming",
+          "prompt": "Wie unterstützt die Fachkraft eine neue, unsichere Gruppe?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Im Forming gibt die Fachkraft aktiv Orientierung und schafft Vertrauen.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Sie beginnt mit der Abschlussbilanz."
+            },
+            {
+              "id": "a2",
+              "text": "Sie bietet ein überschaubares Kennenlernspiel an."
+            },
+            {
+              "id": "a3",
+              "text": "Sie überlässt die Leitung sofort der Gruppe."
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ]
+        },
+        {
+          "id": "storming",
+          "prompt": "Zwei Kinder streiten erstmals um die Leitung. Was passt zur Rollenklärung?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Im Storming unterstützt die Fachkraft aktiv die Aushandlung von Rollen und Regeln.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Den Konflikt bis zum Abschied aufschieben"
+            },
+            {
+              "id": "a2",
+              "text": "Den lautesten Vorschlag ungeprüft übernehmen"
+            },
+            {
+              "id": "a3",
+              "text": "Interessen anhören und gemeinsam eine Lösung entwickeln"
+            },
+            {
+              "id": "a4",
+              "text": "Kooperationsspiele anbieten"
+            }
+          ],
+          "correctOptionIds": [
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "norming",
+          "prompt": "Was kennzeichnet die Wir-Phase?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Im Norming kann die Fachkraft neutral begleiten und der Gruppe Aufgaben übertragen.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Auflösung nach Projektende"
+            },
+            {
+              "id": "a2",
+              "text": "Vorsichtiges Abtasten ohne Bindungen"
+            },
+            {
+              "id": "a3",
+              "text": "Ein ausgeprägtes Zusammengehörigkeitsgefühl"
+            },
+            {
+              "id": "a4",
+              "text": "Gemeinsame Normen und vertraute Rollen"
+            }
+          ],
+          "correctOptionIds": [
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "performing",
+          "prompt": "Welche Leitungsrolle passt zur selbstständig planenden Gruppe im Performing?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Die stabile Gruppe kann Konflikte selbst bearbeiten. Projekte lassen Raum für individuelle Stärken.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Mit der Gruppe erst einmal Namen lernen"
+            },
+            {
+              "id": "a2",
+              "text": "Jeden Arbeitsschritt selbst festlegen"
+            },
+            {
+              "id": "a3",
+              "text": "Sich zurücknehmen und bei Bedarf Impulse geben"
+            }
+          ],
+          "correctOptionIds": [
+            "a3"
+          ]
+        },
+        {
+          "id": "deforming",
+          "prompt": "Was gehört zur aktiven Gestaltung der Trennungsphase?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Im Deforming darf Freude neben Trauer stehen. Rückblick und Abschied helfen, das Ende bewusst zu gestalten.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Erfahrungen für zukünftige Projekte festhalten"
+            },
+            {
+              "id": "a2",
+              "text": "Den Abschied gemeinsam feiern"
+            },
+            {
+              "id": "a3",
+              "text": "Die Rangordnung neu festlegen"
+            },
+            {
+              "id": "a4",
+              "text": "Abschiedsschmerz übergehen"
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bk2-lf5-gruppen-aufbau",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Gruppenpädagogik – Aufbauquiz (mittel)",
+      "description": "Stufe 2 · 15 kurze Fälle. Unterscheide ähnliche Begriffe und wähle für jede Phase eine passende pädagogische Handlung.",
+      "example": false,
+      "sources": [],
+      "materialIds": [
+        "bk2-lf5-leitung",
+        "bk2-lf5-arten",
+        "bk2-lf5-uebersicht",
+        "bk2-lf5-entwicklung",
+        "bk2-lf5-grundlagen"
+      ],
+      "questions": [
+        {
+          "id": "gruppe",
+          "prompt": "Sechs Kinder stehen täglich an der Haltestelle. Was musst du zusätzlich beobachten, um eine soziale Gruppe begründet anzunehmen?",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Wiederholung belegt eine zeitliche Regelmäßigkeit. Gemeinsames Handeln und Zugehörigkeit müssen zusätzlich erkennbar sein.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Sie sind ungefähr gleich alt."
+            },
+            {
+              "id": "a2",
+              "text": "Sie stimmen sich über ein gemeinsames Vorhaben ab."
+            },
+            {
+              "id": "a3",
+              "text": "Sie tragen dieselbe Schuluniform."
+            },
+            {
+              "id": "a4",
+              "text": "Sie erleben sich als Einheit und übernehmen Aufgaben."
+            }
+          ],
+          "correctOptionIds": [
+            "a2",
+            "a4"
+          ]
+        },
+        {
+          "id": "einfluss",
+          "prompt": "Jule ändert nach Omars Kritik den Plan. Daraufhin übernimmt Omar eine neue Aufgabe. Welches Merkmal zeigt die Abfolge besonders deutlich?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Beide beeinflussen die Entscheidungen des jeweils anderen. Aus der Szene folgt noch keine lange Dauer.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Wechselbeziehung"
+            },
+            {
+              "id": "a2",
+              "text": "Zeitliche Stabilität"
+            },
+            {
+              "id": "a3",
+              "text": "Mindestgröße als einziges Merkmal"
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ]
+        },
+        {
+          "id": "kohaesion",
+          "prompt": "Ein Chor hat viele Mitglieder, aber wenig Zusammenhalt. Welche Maßnahmen setzen direkt an der Kohäsion an?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Kooperation an einem attraktiven Ziel und bearbeitete Konflikte verbessern die Beziehungsqualität. Größe allein tut das nicht.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Mitglieder klären Streit über die Soloparts."
+            },
+            {
+              "id": "a2",
+              "text": "Die Leitung untersagt Gespräche über Konflikte."
+            },
+            {
+              "id": "a3",
+              "text": "Kleingruppen bereiten ein gemeinsames Konzert vor."
+            },
+            {
+              "id": "a4",
+              "text": "Die Leitung erhöht nur die Mitgliederzahl."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a3"
+          ]
+        },
+        {
+          "id": "nutzen",
+          "prompt": "Ordne den jeweils betonten Effekt eines Ausflugs zu.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Die letzten beiden Aussagen betreffen das eigene Erleben. Eine beschreibt das Selbstbild, die andere dessen positive Bewertung.",
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Die Kinder lernen, einander ausreden zu lassen.",
+              "right": "Soziales Lernen"
+            },
+            {
+              "id": "p2",
+              "left": "Erst die Arbeitsteilung ermöglicht den Bau eines Floßes.",
+              "right": "Materieller Nutzen"
+            },
+            {
+              "id": "p3",
+              "left": "„Ich bin jemand, der auch bei Gegenwind durchhält.“",
+              "right": "Selbstdefinition"
+            },
+            {
+              "id": "p4",
+              "left": "„Nach der Fahrt traue ich mir mehr zu.“",
+              "right": "Gestärkter Selbstwert"
+            }
+          ]
+        },
+        {
+          "id": "druck",
+          "prompt": "Jonas will nicht beim Aufnahmeritual mitmachen. Er stimmt nur zu, weil er sonst ausgeschlossen wird. Was erklärt sein Verhalten?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Die Aussicht auf Zugehörigkeit führt hier zu Gruppenzwang. Das ist von sozialem Faulenzen zu unterscheiden.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Das Bedürfnis nach Zugehörigkeit erhöht den Anpassungsdruck."
+            },
+            {
+              "id": "a2",
+              "text": "Er verringert seinen Beitrag, weil dieser kaum auffällt."
+            },
+            {
+              "id": "a3",
+              "text": "Die gemeinsame Aufgabe übersteigt seine Fähigkeiten."
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ]
+        },
+        {
+          "id": "faulenzen",
+          "prompt": "Welche Beobachtung passt am ehesten zu sozialem Faulenzen?",
+          "materialIds": [
+            "bk2-lf5-uebersicht"
+          ],
+          "explanation": "Entscheidend ist der verringerte eigene Einsatz im Gruppenkontext. Fehlende Gelegenheit und fehlende Möglichkeit sind andere Ursachen.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Lia wird gegen ihren Willen von einer Aufgabe ausgeschlossen."
+            },
+            {
+              "id": "a2",
+              "text": "Lia arbeitet allein gründlich, überlässt aber im anonym bewerteten Team ihren Anteil anderen."
+            },
+            {
+              "id": "a3",
+              "text": "Lia bittet nach einer Verletzung um eine andere Aufgabe."
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ]
+        },
+        {
+          "id": "perspektive",
+          "prompt": "Zwei Mannschaften treten an. Mia identifiziert sich mit dem Heimteam, in dem sie spielt. Sie kennt die Gäste nicht. Welche Aussagen treffen zu?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "Zugehörigkeit hängt von der Perspektive ab. Eine Fremdgruppe muss nicht abgelehnt werden.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Gäste sind für Mia eine Fremdgruppe."
+            },
+            {
+              "id": "a2",
+              "text": "Das Heimteam ist für Mia die Eigengruppe."
+            },
+            {
+              "id": "a3",
+              "text": "Beide Teams sind für Mia Eigengruppen, weil beide dieselbe Sportart spielen."
+            },
+            {
+              "id": "a4",
+              "text": "Die Gäste müssen Mia unsympathisch sein."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2"
+          ]
+        },
+        {
+          "id": "formal",
+          "prompt": "Ein Betrieb setzt eine befristete Arbeitsgruppe mit fester Leitung ein. Die Mitglieder treffen sich nur für den Auftrag. Welche Kombination passt?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "Der Betrieb gibt die Struktur vor. Die Beziehung ist zweckorientiert. Das sind zwei verschiedene Begründungen.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Formell und sekundär"
+            },
+            {
+              "id": "a2",
+              "text": "Formell und primär"
+            },
+            {
+              "id": "a3",
+              "text": "Informell und primär"
+            },
+            {
+              "id": "a4",
+              "text": "Informell und sekundär"
+            }
+          ],
+          "correctOptionIds": [
+            "a1"
+          ]
+        },
+        {
+          "id": "clique",
+          "prompt": "Eine spontan entstandene Clique erwartet, dass alle beim Mittagessen zusammen sitzen. Welche Deutung passt?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "Auch informelle Gruppen entwickeln Erwartungen. Entscheidend ist, wie die Struktur entstanden ist.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Norm belegt eine rein zweckorientierte Beziehung."
+            },
+            {
+              "id": "a2",
+              "text": "Die Sitzregel macht die Gruppe zu einem offiziell eingesetzten Gremium."
+            },
+            {
+              "id": "a3",
+              "text": "Die Gruppe bleibt informell, obwohl sich eine Norm entwickelt hat."
+            }
+          ],
+          "correctOptionIds": [
+            "a3"
+          ]
+        },
+        {
+          "id": "forming",
+          "prompt": "Kinder suchen beim ersten Treffen kurz Kontakt und ziehen sich wieder zurück. Welche Deutungen passen?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Nähe und Rückzug wechseln sich bei unklaren Beziehungen ab. Eine aktive, überschaubare Anleitung gibt Sicherheit.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Der Wechsel belegt eine bevorstehende Auflösung."
+            },
+            {
+              "id": "a2",
+              "text": "Die Gruppe hat ihre Hierarchie bereits geklärt."
+            },
+            {
+              "id": "a3",
+              "text": "Das kann der Schaukeleffekt sein."
+            },
+            {
+              "id": "a4",
+              "text": "Kurze Begegnungen zu zweit können Vertrauen fördern."
+            }
+          ],
+          "correctOptionIds": [
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "storming",
+          "prompt": "In einer neuen AG bilden sich Lager. Beide wollen den Vorsitz. Welche Reaktion fördert die Entwicklung?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Die Rangordnung ist ungeklärt. Aktive Vermittlung hilft, den Konflikt konstruktiv zu bearbeiten.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Fachkraft erklärt die Gruppe für autonom und überlässt die Entscheidung dem stärkeren Lager."
+            },
+            {
+              "id": "a2",
+              "text": "Die Fachkraft fordert ein Wir-Gefühl und beendet die Diskussion ohne Lösung."
+            },
+            {
+              "id": "a3",
+              "text": "Beide Seiten benennen ihre Anliegen und erarbeiten mit der Fachkraft Kriterien für die Rollenverteilung."
+            }
+          ],
+          "correctOptionIds": [
+            "a3"
+          ]
+        },
+        {
+          "id": "norming",
+          "prompt": "Eine Klasse hat feste Rituale, arbeitet gut und lässt neue Kinder kaum mitmachen. Was passt zusammen?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Ein enges Wir kann mit Ausgrenzung einhergehen. Eine neutrale Begleitung muss den Zugang zu Aufgaben im Blick behalten.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Vollständige Öffnung nach außen"
+            },
+            {
+              "id": "a2",
+              "text": "Wir-Phase mit möglicher Abschottung"
+            },
+            {
+              "id": "a3",
+              "text": "Orientierung ohne tragfähige Beziehungen"
+            },
+            {
+              "id": "a4",
+              "text": "Aufgaben übergeben und auf Außenseiterrollen achten"
+            }
+          ],
+          "correctOptionIds": [
+            "a2",
+            "a4"
+          ]
+        },
+        {
+          "id": "performing",
+          "prompt": "Kinder verteilen Aufgaben flexibel und lösen einen Raumkonflikt mit einer anderen Gruppe selbst. Was spricht für Differenzierung?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Im Performing kann die Gruppe ihre Struktur anpassen. Die Fachkraft hält sich mit Vorgaben zurück.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Eine möglichst starre Rollenordnung"
+            },
+            {
+              "id": "a2",
+              "text": "Der Konflikt allein"
+            },
+            {
+              "id": "a3",
+              "text": "Eigenständige Konfliktlösung und Offenheit nach außen"
+            }
+          ],
+          "correctOptionIds": [
+            "a3"
+          ]
+        },
+        {
+          "id": "deforming",
+          "prompt": "Nach dem Abschlussfest freuen sich manche, andere weinen. Welche Schritte passen?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Trennungsschmerz und Freude können zusammen auftreten. Die Fachkraft begleitet den Übergang aktiv.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Trauer als Beweis für fehlenden Zusammenhalt deuten."
+            },
+            {
+              "id": "a2",
+              "text": "Beide Gefühle zulassen und Erfolge würdigen."
+            },
+            {
+              "id": "a3",
+              "text": "Besprechen, welche Erfahrungen sich übertragen lassen."
+            },
+            {
+              "id": "a4",
+              "text": "Den Abschied durch eine neue Konkurrenzaufgabe ersetzen."
+            }
+          ],
+          "correctOptionIds": [
+            "a2",
+            "a3"
+          ]
+        },
+        {
+          "id": "leitung",
+          "prompt": "Ordne der jeweiligen Situation den passenden Impuls zu.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Leitung verändert sich von aktiver Orientierung über Vermittlung und Aufgabenübergabe bis zum Rückzug. Beim Abschied wird sie wieder aktiv.",
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Unsicherheit beim ersten Treffen",
+              "right": "Angeleitete Namensrunde"
+            },
+            {
+              "id": "p2",
+              "left": "Rivalität um den Vorsitz",
+              "right": "Moderierte Rollenklärung"
+            },
+            {
+              "id": "p3",
+              "left": "Festes Wir mit gemeinsamen Regeln",
+              "right": "Verantwortung für die nächste Probe übertragen"
+            },
+            {
+              "id": "p4",
+              "left": "Eigenständige Zusammenarbeit mit der Nachbargruppe",
+              "right": "Auf Anfrage Workshopmaterial bereitstellen"
+            },
+            {
+              "id": "p5",
+              "left": "Letzter gemeinsamer Tag",
+              "right": "Rückblick und Abschiedsritual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bk2-lf5-gruppen-transfer",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Gruppenpädagogik – Transferquiz (schwer)",
+      "description": "Stufe 3 · 15 GLN-Fälle. Prüfe konkurrierende Deutungen, erkenne fehlende Belege und begründe die Rolle der Fachkraft anhand des Gruppenverhaltens.",
+      "example": false,
+      "sources": [],
+      "materialIds": [
+        "bk2-lf5-leitung",
+        "bk2-lf5-arten",
+        "bk2-lf5-uebersicht",
+        "bk2-lf5-entwicklung",
+        "bk2-lf5-grundlagen"
+      ],
+      "questions": [
+        {
+          "id": "gruppe",
+          "prompt": "Nach einem Stromausfall weisen sich Besucher gegenseitig den Weg. Die Leitung nennt sie eine stabile soziale Gruppe. Welche Einwände sind fachlich tragfähig?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Kontakt und ein kurzfristiges Ziel sind belegt. Für eine stabile Gruppe fehlen Hinweise etwa auf Dauer, Struktur und Zugehörigkeit.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Eine gemeinsame Notlage schließt eine Gruppenbildung aus."
+            },
+            {
+              "id": "a2",
+              "text": "Die Hilfestellung zählt erst nach offizieller Rollenvergabe als Interaktion."
+            },
+            {
+              "id": "a3",
+              "text": "Ein gemeinsames Situationsziel belegt noch kein Wir-Gefühl."
+            },
+            {
+              "id": "a4",
+              "text": "Wechselseitige Hilfe ist sichtbar, dauerhafte Beziehungen sind noch offen."
+            }
+          ],
+          "correctOptionIds": [
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "kohaesion",
+          "prompt": "Zwei gleich große Chöre proben gleich oft. In Chor A schweigen viele aus Angst, in B wird offen gestritten und gemeinsam entschieden. Was lässt sich ableiten?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Für Kohäsion zählen Intensität und Qualität der Beziehungen. Erzwungene Ruhe lässt sich leicht mit Einigkeit verwechseln.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Der offene Streit belegt schwächere Bindungen in B."
+            },
+            {
+              "id": "a2",
+              "text": "Die störungsfreie Probe beweist höhere Kohäsion in A."
+            },
+            {
+              "id": "a3",
+              "text": "Die Konfliktbearbeitung in B kann den Zusammenhalt fördern."
+            },
+            {
+              "id": "a4",
+              "text": "Die gleiche Kontaktzeit reicht für einen Vergleich der Kohäsion nicht aus."
+            }
+          ],
+          "correctOptionIds": [
+            "a3",
+            "a4"
+          ]
+        },
+        {
+          "id": "struktur",
+          "prompt": "Eine Gruppe wechselt bei jeder Sitzung planmäßig die Moderation. Eine Beobachterin vermisst eine feste Struktur. Welche Antwort ist am besten begründet?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Die Moderationsfunktion bleibt bestehen. Wer sie ausübt, kann wechseln. Über das Ansehen der Beteiligten sagt die Rotation allein wenig aus.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Wechselnde Moderation belegt, dass die Gruppe noch um Macht kämpft."
+            },
+            {
+              "id": "a2",
+              "text": "Rollen liegen nur vor, wenn immer dieselbe Person dieselbe Aufgabe übernimmt."
+            },
+            {
+              "id": "a3",
+              "text": "Das geregelte Wechseln ist selbst eine Form der Organisation, auch wenn Personen wechseln."
+            },
+            {
+              "id": "a4",
+              "text": "Die Rotation beweist bereits, dass alle dieselbe Anerkennung genießen."
+            }
+          ],
+          "correctOptionIds": [
+            "a3"
+          ]
+        },
+        {
+          "id": "nutzen",
+          "prompt": "Ein Jugendrat setzt einen Skateplatz durch. Sam lernt zu verhandeln, ist stolz und nennt sich nun Interessenvertreter. Ordne präzise zu.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Ein Projekt hat mehrere Wirkungen. Ausschlaggebend ist, ob ein Ergebnis, soziales Lernen, das Selbstbild oder dessen Bewertung beschrieben wird.",
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Gemeinsam Mittel und Genehmigung erreichen",
+              "right": "Materieller Nutzen und Durchsetzungskraft"
+            },
+            {
+              "id": "p2",
+              "left": "Einwände anderer berücksichtigen lernen",
+              "right": "Sozialer Nutzen"
+            },
+            {
+              "id": "p3",
+              "left": "Sich als Interessenvertreter verstehen",
+              "right": "Psychische Funktion der Selbstdefinition"
+            },
+            {
+              "id": "p4",
+              "left": "Eigene Fähigkeiten höher bewerten",
+              "right": "Psychische Funktion des Selbstwerts"
+            }
+          ]
+        },
+        {
+          "id": "risiko",
+          "prompt": "Die Klasse gewinnt mit einem Stück. Ein Kind durfte trotz eigener Ideen nur tragen und hält sich nun für untalentiert. Welche Schlussfolgerungen stimmen?",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Materieller Erfolg schützt nicht vor Ausgrenzung. Wer keine Gelegenheit erhält, zeigt damit noch keine verminderte Einsatzbereitschaft.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Das gemeinsame Ergebnis kann mit einem geschwächten individuellen Selbstwert einhergehen."
+            },
+            {
+              "id": "a2",
+              "text": "Fehlende Bühnenpräsenz belegt soziales Faulenzen."
+            },
+            {
+              "id": "a3",
+              "text": "Der Sieg belegt psychischen Nutzen für jedes Mitglied."
+            },
+            {
+              "id": "a4",
+              "text": "Die Rollenverteilung sollte auf blockierte Entfaltung geprüft werden."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a4"
+          ]
+        },
+        {
+          "id": "druck",
+          "prompt": "Ein enges Team verlangt als Loyalitätsbeweis eine riskante Mutprobe. Welche Erklärung und Konsequenz passen zusammen?",
+          "materialIds": [
+            "bk2-lf5-arten",
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ],
+          "explanation": "Gerade bei wichtiger Zugehörigkeit kann Ablehnung schwerfallen. Die pädagogische Antwort muss Schutz und Teilhabe ermöglichen.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Fachkraft schützt die Betroffenen und ermöglicht Zugehörigkeit ohne Mutprobe."
+            },
+            {
+              "id": "a2",
+              "text": "Informelle Gruppen entwickeln keinen verbindlichen Gruppendruck."
+            },
+            {
+              "id": "a3",
+              "text": "Starke Bindung kann den Druck zur Anpassung erhöhen."
+            },
+            {
+              "id": "a4",
+              "text": "Hohe Kohäsion macht eine freiwillige Entscheidung hinreichend sicher."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a3"
+          ]
+        },
+        {
+          "id": "vergleich",
+          "prompt": "Eine ernannte Projektgruppe arbeitet sachbezogen. Drei Mitglieder werden enge Freunde und treffen sich privat ohne Auftrag. Welche Aussagen trennen die Bezugsebenen korrekt?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "Die gleichen Menschen können verschiedenen Gruppen angehören. Bewerte jeweils die Entstehung der Struktur und die Qualität der konkreten Beziehungen.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die offizielle Ernennung gilt auch als Gründungsakt der privaten Freundschaft."
+            },
+            {
+              "id": "a2",
+              "text": "Der Freundeskreis kann zugleich informell und primär sein."
+            },
+            {
+              "id": "a3",
+              "text": "Das Projektteam bleibt formal organisiert und überwiegend sekundär."
+            },
+            {
+              "id": "a4",
+              "text": "Die Freundschaft macht die gesamte Projektgruppe informell."
+            }
+          ],
+          "correctOptionIds": [
+            "a2",
+            "a3"
+          ]
+        },
+        {
+          "id": "sozialegoismus",
+          "prompt": "Eine Spielerin sagt: „Auch wenn die anderen besser gespielt haben, zählen ihre Leistungen weniger, weil sie nicht zu uns gehören.“ Was ist belegt?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "Die ungleiche Bewertung allein aufgrund der Zugehörigkeit spricht für Sozialegoismus. Formalität und Beziehungsnähe bleiben offen.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Eine informelle Gruppe, weil keine Satzung erwähnt wird"
+            },
+            {
+              "id": "a2",
+              "text": "Überbewertung der Eigengruppe durch Abwertung der Fremdgruppe"
+            },
+            {
+              "id": "a3",
+              "text": "Eine Primärgruppe, weil jede Identifikation enge Kontakte voraussetzt"
+            },
+            {
+              "id": "a4",
+              "text": "Geringe Kohäsion, weil ein Konkurrenzteam existiert"
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ]
+        },
+        {
+          "id": "grenzen",
+          "prompt": "Ein Onlinekreis besteht seit sieben Jahren. Die Mitglieder bearbeiten nur technische Anfragen, kennen sich kaum und haben keine feste Leitung. Welche Einschätzung ist belastbar?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ],
+          "explanation": "Das Alter der Gruppe ersetzt keine enge persönliche Beziehung. Die Formalität ist gesondert an der Herkunft der Struktur zu prüfen.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Zweckbindung spricht trotz langer Dauer für eine Sekundärgruppe."
+            },
+            {
+              "id": "a2",
+              "text": "Die Dauer macht ihn zur Primärgruppe."
+            },
+            {
+              "id": "a3",
+              "text": "Zur Formalität sollte man nach vorgegebenen Regeln und Rollen fragen."
+            },
+            {
+              "id": "a4",
+              "text": "Fehlende feste Leitung beweist, dass keine Organisationsvorgaben bestehen."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a3"
+          ]
+        },
+        {
+          "id": "forming",
+          "prompt": "Nach einer Zusammenlegung kennen sich einige Kinder bereits. Im neuen Kreis wechseln Annäherung und Rückzug. Welche Planung passt am besten?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Frühere Bindungen ersetzen keine gemeinsame Orientierung. Der Schaukeleffekt spricht für Forming in der neuen Zusammensetzung.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Aufgrund der alten Freundschaften die Gesamtgruppe als vertraut behandeln und alle Leitungsaufgaben abgeben."
+            },
+            {
+              "id": "a2",
+              "text": "Orientierung für die neue Gesamtgruppe anbieten und Kontakte über alte Teilgruppen hinweg anbahnen."
+            },
+            {
+              "id": "a3",
+              "text": "Die Zurückhaltung als Machtkampf behandeln und sofort eine Rangfolge festlegen."
+            }
+          ],
+          "correctOptionIds": [
+            "a2"
+          ]
+        },
+        {
+          "id": "storming",
+          "prompt": "Eine AG liefert ein gutes Plakat. Trotzdem blockieren sich bei jeder Entscheidung zwei Kinder, weil beide das letzte Wort beanspruchen. Welche Deutung und Handlung passen?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Die Leistung allein bestimmt die Phase nicht. Die ungelöste Konkurrenz um Einfluss verlangt aktive Vermittlung.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die wiederkehrende Statusfrage spricht für Storming."
+            },
+            {
+              "id": "a2",
+              "text": "Die Fachkraft moderiert Entscheidungsregeln und erprobt sie an einer gemeinsamen Aufgabe."
+            },
+            {
+              "id": "a3",
+              "text": "Ein Vertrauensspiel ersetzt die Klärung der Entscheidungsbefugnis."
+            },
+            {
+              "id": "a4",
+              "text": "Das gelungene Produkt belegt Performing und rechtfertigt vollständigen Rückzug."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a2"
+          ]
+        },
+        {
+          "id": "norming",
+          "prompt": "„Wir brauchen niemanden mehr“, sagt eine eingespielte, sehr produktive Gruppe. Neue Kinder werden abgewiesen. Welche Begründung passt am besten?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Auch in der Wir-Phase arbeitet die Gruppe produktiv. Die erkennbare Abschottung spricht gegen die für Performing typische Öffnung.",
+          "type": "single",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Die Produktivität beweist Performing. Die Fachkraft überlässt die Ausgrenzung der Gruppe."
+            },
+            {
+              "id": "a2",
+              "text": "Die Abweisung beweist Storming. Die Fachkraft verteilt sämtliche Rollen neu."
+            },
+            {
+              "id": "a3",
+              "text": "Die Sorge vor Neuen belegt Forming. Die Fachkraft startet mit der Namensrunde."
+            },
+            {
+              "id": "a4",
+              "text": "Feste Normen und ein geschlossenes Wir sprechen für Norming. Die Fachkraft übergibt Aufgaben und prüft Beteiligungschancen."
+            }
+          ],
+          "correctOptionIds": [
+            "a4"
+          ]
+        },
+        {
+          "id": "performing",
+          "prompt": "Zwei Kinder streiten über den Bauplan, testen beide Ideen und holen selbstständig eine Nachbargruppe dazu. Was wäre fachlich angemessen?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Die Kinder lösen einen Sachkonflikt autonom. Es fehlt ein Hinweis auf ungeklärten Status. Ein vorschneller Eingriff würde die Eigeninitiative begrenzen.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Den Streit als Beleg für einen Statuskampf werten und den Bauplan festlegen."
+            },
+            {
+              "id": "a2",
+              "text": "Flexibilität und Öffnung als Hinweise auf Performing werten."
+            },
+            {
+              "id": "a3",
+              "text": "Zur Sicherung des Wir-Gefühls die Zusammenarbeit mit der Nachbargruppe stoppen."
+            },
+            {
+              "id": "a4",
+              "text": "Den Lösungsprozess beobachten und bei Bedarf Werkzeug bereitstellen."
+            }
+          ],
+          "correctOptionIds": [
+            "a2",
+            "a4"
+          ]
+        },
+        {
+          "id": "deforming",
+          "prompt": "Die Abschlussklasse möchte den Kontakt halten. Die Leitung meint, damit entfalle die Trennungsphase. Welche Antworten überzeugen?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Die konkrete Gruppe kann sich auflösen, während einzelne Beziehungen fortbestehen. Der Übergang verdient aktive Begleitung.",
+          "type": "multiple",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Rückblick, Abschied und freiwillige Kontaktideen können nebeneinanderstehen."
+            },
+            {
+              "id": "a2",
+              "text": "Ein weiteres Treffen verhindert, dass neue Gruppen wieder Orientierung brauchen."
+            },
+            {
+              "id": "a3",
+              "text": "Der Kontaktwunsch belegt, dass die Klasse noch in der Rollenklärung steckt."
+            },
+            {
+              "id": "a4",
+              "text": "Die bisherige Klasse endet, auch wenn Freundschaften bleiben."
+            }
+          ],
+          "correctOptionIds": [
+            "a1",
+            "a4"
+          ]
+        },
+        {
+          "id": "leitung",
+          "prompt": "Prüfe fünf Fehlentscheidungen der Leitung. Welche Korrektur passt jeweils am besten?",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ],
+          "explanation": "Der Unterstützungsbedarf verändert sich. Aktive Leitung am Anfang und Ende hat unterschiedliche Ziele: Orientierung schaffen bzw. den Abschied verarbeiten.",
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Beim ersten Treffen unklare Erwartungen stehen lassen",
+              "right": "Ablauf erklären und erste Kontakte strukturieren"
+            },
+            {
+              "id": "p2",
+              "left": "Beim Machtkampf nur das Ergebnis loben",
+              "right": "Einfluss und faire Entscheidungswege aushandeln"
+            },
+            {
+              "id": "p3",
+              "left": "Im festen Wir jede Kleinigkeit anweisen",
+              "right": "Vereinbarte Aufgaben an die Gruppe übergeben"
+            },
+            {
+              "id": "p4",
+              "left": "Bei autonom gelöstem Sachstreit die eigene Lösung erzwingen",
+              "right": "Eigenlösung respektieren und Unterstützung anbieten"
+            },
+            {
+              "id": "p5",
+              "left": "Nach Projektende kommentarlos auseinandergehen",
+              "right": "Erfahrungen sichern und den Übergang gestalten"
+            }
+          ]
+        }
+      ]
     }
   ],
   "flashcardSets": [
@@ -10933,6 +12488,347 @@
           "back": "Nach früheren Belastungen erlebt das Kind eine neue, verlässliche Beziehung. Diese Erfahrung kann bisherige Erwartungen verändern und frühere Belastungen teilweise ausgleichen.",
           "materialIds": [
             "bk1-lf3-03-bindung-diehl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bk2-lf5-gruppen-karten",
+      "subjectId": "bk2",
+      "learningFieldId": "bk2-lf5",
+      "topicId": "bk2-lf5-gruppen",
+      "title": "Gruppenpädagogik – GLN-Karteikarten",
+      "description": "38 Karten zu Gruppenmerkmalen, Kohäsion, Nutzen, Gruppenarten und den fünf Phasen mit passenden Handlungen der Fachkraft.",
+      "example": false,
+      "materialIds": [
+        "bk2-lf5-leitung",
+        "bk2-lf5-arten",
+        "bk2-lf5-uebersicht",
+        "bk2-lf5-entwicklung",
+        "bk2-lf5-grundlagen"
+      ],
+      "cards": [
+        {
+          "id": "gruppe-1",
+          "front": "Warum ist ein Publikum noch keine soziale Gruppe?",
+          "back": "Ein gemeinsamer Ort und ein gemeinsames Interesse reichen nicht. Eine soziale Gruppe umfasst mindestens zwei Menschen in einer wechselseitigen Beziehung, die sich gegenseitig beeinflussen.",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-2",
+          "front": "Nenne die sechs Gruppenmerkmale.",
+          "back": "Mindestzahl von zwei Personen, Wechselbeziehung, zeitliche Stabilität, gemeinsame Ziele und Interessen, Wir-Gefühl sowie Organisation und Struktur.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-3",
+          "front": "Woran erkennst du Wechselbeziehung?",
+          "back": "Eine Person reagiert auf die andere und beeinflusst deren weiteres Handeln. Beispiel: Ein Kind ändert den Plan, das andere passt daraufhin seinen Beitrag an.",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-4",
+          "front": "Warum ist zeitliche Stabilität wichtig?",
+          "back": "Wiederkehrende Kontakte ermöglichen gemeinsame Gewohnheiten, verlässliche Beziehungen und gruppeneigene Strukturen.",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-5",
+          "front": "Wie unterscheidest du Ziel und Wir-Gefühl?",
+          "back": "Das Ziel ist das angestrebte Ergebnis, etwa ein gemeinsames Fest. Das Wir-Gefühl ist die erlebte Zugehörigkeit zur Gruppe.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-6",
+          "front": "Was macht die Struktur einer Gruppe sichtbar?",
+          "back": "Wer welche Rolle oder Funktion übernimmt, wer Einfluss hat und wessen Rat besonders gefragt ist.",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-7",
+          "front": "Was ist Gruppenkohäsion?",
+          "back": "Das Ausmaß des inneren Zusammenhalts. Es zeigt sich in Intensität und Qualität der Beziehungen. Stolz und persönliche Vorteile können die Gruppe attraktiv machen.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-8",
+          "front": "Nenne sechs Faktoren, die Kohäsion fördern.",
+          "back": "Gemeinsame Ziele, gemeinsame Zeit, klare Normen, Kooperation, konstruktive Konfliktbewältigung und funktionierende Rollenverteilung.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-9",
+          "front": "Welche drei Funktionen unterscheidest du am Beispiel einer Band?",
+          "back": "Sozial: aufeinander hören lernen. Materiell: gemeinsam ein Konzert ermöglichen. Psychisch: nach dem Auftritt mehr Selbstvertrauen haben.",
+          "materialIds": [
+            "bk2-lf5-uebersicht"
+          ]
+        },
+        {
+          "id": "gruppe-10",
+          "front": "Warum gilt die Gruppe als Grundform sozialen Lernens?",
+          "back": "Im Kontakt üben Menschen Verständigung, Rücksicht und Konfliktlösung. Sie erleben Gemeinschaft, Geborgenheit und Anerkennung.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-11",
+          "front": "Bedeutet materieller Nutzen nur Geld?",
+          "back": "Nein. Auch gemeinsame Zielerreichung, Schutz, Sicherheit und Durchsetzungskraft zählen. Unterschiedliche Fähigkeiten machen komplexe Aufgaben lösbar.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-12",
+          "front": "Wie hängen Kontaktbedürfnis und psychischer Nutzen zusammen?",
+          "back": "Austausch und Zugehörigkeit erfüllen das Bedürfnis nach Kontakt. Werte und Normen der Gruppe helfen bei der Orientierung.",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-13",
+          "front": "Selbstdefinition oder Selbstwert: „Ich bin Torwart“ und „Ich traue mir etwas zu“?",
+          "back": "Die erste Aussage beschreibt die eigene Identität. Die zweite betrifft die Bewertung der eigenen Fähigkeiten. Erfolge und Misserfolge können sie verändern.",
+          "materialIds": [
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-14",
+          "front": "Wie kann eine Gruppe die Entfaltung hemmen?",
+          "back": "Durch starre Rollen oder Gruppenzwang. Wer aus Angst vor Ausschluss entgegen eigenen Wünschen handelt, erlebt Anpassungsdruck.",
+          "materialIds": [
+            "bk2-lf5-uebersicht",
+            "bk2-lf5-grundlagen"
+          ]
+        },
+        {
+          "id": "gruppe-15",
+          "front": "Wie unterscheidest du soziales Faulenzen von Ausgrenzung?",
+          "back": "Beim sozialen Faulenzen verringert jemand den eigenen Einsatz in der Gruppe. Bei Ausgrenzung wird Beteiligung verwehrt. Prüfe die tatsächlichen Mitwirkungsmöglichkeiten.",
+          "materialIds": [
+            "bk2-lf5-uebersicht"
+          ]
+        },
+        {
+          "id": "gruppe-16",
+          "front": "Welche drei Fragen helfen beim Einordnen einer Gruppe?",
+          "back": "Gehöre ich dazu? Wie eng sind die Beziehungen? Sind Ziele und Rollen vorgegeben oder spontan entstanden?",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ]
+        },
+        {
+          "id": "gruppe-17",
+          "front": "Warum kann dieselbe Gruppe Eigen- und Fremdgruppe sein?",
+          "back": "Die Perspektive wechselt. Für ein Mitglied mit Wir-Gefühl ist sein Team die Eigengruppe, für Außenstehende ohne diese Bindung eine Fremdgruppe.",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ]
+        },
+        {
+          "id": "gruppe-18",
+          "front": "Wann wird aus Zugehörigkeit Sozialegoismus?",
+          "back": "Wenn die eigene Gruppe wegen der Zugehörigkeit überbewertet und die andere Gruppe abgewertet wird.",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ]
+        },
+        {
+          "id": "gruppe-19",
+          "front": "Woran erkennst du eine Primärgruppe?",
+          "back": "Enge, meist dauerhafte Bindungen, häufige Kontakte, gegenseitige Unterstützung und starke Identifikation. Auch hoher Konformitätsdruck ist möglich.",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ]
+        },
+        {
+          "id": "gruppe-20",
+          "front": "Kann eine langjährige Gruppe eine Sekundärgruppe sein?",
+          "back": "Ja. Wenn ein sachlicher Zweck die Kontakte bestimmt und persönliche Nähe gering bleibt, ist die Dauer allein kein Gegenbeweis.",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ]
+        },
+        {
+          "id": "gruppe-21",
+          "front": "Woran erkennst du eine formelle Gruppe?",
+          "back": "Leitung, Regeln, Rollen und Ziele sind vorgegeben, etwa bei einem offiziell eingerichteten Kurs.",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ]
+        },
+        {
+          "id": "gruppe-22",
+          "front": "Kann eine informelle Gruppe Regeln haben?",
+          "back": "Ja. In einer spontan entstandenen Clique können ungeschriebene Normen und ungeplante Rollen entstehen.",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ]
+        },
+        {
+          "id": "gruppe-23",
+          "front": "Ordne eine selbst entstandene, enge Freundesrunde aus Sicht eines verbundenen Mitglieds ein.",
+          "back": "Eigengruppe wegen der Identifikation, Primärgruppe wegen der engen Bindungen und informelle Gruppe wegen der spontanen Entstehung.",
+          "materialIds": [
+            "bk2-lf5-arten"
+          ]
+        },
+        {
+          "id": "gruppe-24",
+          "front": "Nenne die fünf Phasen nach Bernstein und Lowy in Reihenfolge.",
+          "back": "Orientierung → Rollenklärung → Vertrautheit → Differenzierung → Ablösung.",
+          "materialIds": [
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-25",
+          "front": "Was ist der Schaukeleffekt?",
+          "back": "Mitglieder nähern sich an und ziehen sich wieder zurück. In der Orientierungsphase sind Bindungen und Rangordnung noch unklar.",
+          "materialIds": [
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-26",
+          "front": "Wie unterscheidest du Norming und Performing bei guter Arbeitsleistung?",
+          "back": "Im Norming prägen feste Rollen und ein starkes, oft geschlossenes Wir die Gruppe. Im Performing kommen Flexibilität, eigenständige Konfliktlösung und Öffnung hinzu.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-27",
+          "front": "Warum ist Streit allein kein Beleg für Storming?",
+          "back": "Entscheidend ist der Umgang damit. Ein ungelöster Machtkampf spricht für Rollenklärung, ein selbstständig gelöster Sachkonflikt kann Differenzierung zeigen.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-28",
+          "front": "Was passiert nach einer Neuzusammensetzung?",
+          "back": "Auch wenn sich einige kennen, kann die neue Gruppe erneut Orientierung und Rollenklärung durchlaufen.",
+          "materialIds": [
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-29",
+          "front": "Die Kinder sind höflich und vorsichtig. Welche Phase passt und warum?",
+          "back": "Fremdheits- oder Orientierungsphase (Forming). Die Kinder sind höflich und vorsichtig. Sie gehen aufeinander zu und ziehen sich wieder zurück (Schaukeleffekt). Bindungen und Rangordnung fehlen. Unsicherheit, Spannung und Erwartung sind möglich.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-30",
+          "front": "Wie begleitet die Fachkraft die Fremdheits- oder Orientierungsphase (Forming)?",
+          "back": "Aktiv Orientierung geben und Vertrauen aufbauen. Ein Namensspiel zu zweit erleichtert den ersten Kontakt, bevor alle vor der Gruppe sprechen.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-31",
+          "front": "Zwei Kinder beanspruchen die Hauptrolle. Welche Phase passt und warum?",
+          "back": "Machtkampf- oder Rollenklärungsphase (Storming). Zwei Kinder beanspruchen die Hauptrolle. Sympathien, Abneigungen, Status und Normen bilden sich heraus. Wut, Frust und Schuldzuweisungen treten auf.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-32",
+          "front": "Wie begleitet die Fachkraft die Machtkampf- oder Rollenklärungsphase (Storming)?",
+          "back": "Aktiv schlichten. Beide Interessen anhören, faire Kriterien aushandeln und mit einer Kooperationsaufgabe das Zusammenspiel fördern.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-33",
+          "front": "Rollen und Regeln stehen fest. Welche Phase passt und warum?",
+          "back": "Vertrautheits- oder Wir-Phase (Norming). Rollen und Regeln stehen fest. Die Kinder proben produktiv und sind stolz auf ihr Wir. Zufriedenheit und Teamdenken wachsen. Neue Kinder finden schwer Zugang, Außenseiterrollen können sich festigen.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-34",
+          "front": "Wie begleitet die Fachkraft die Vertrautheits- oder Wir-Phase (Norming)?",
+          "back": "Neutral begleiten, Vereinbarungen sichern und Aufgaben übergeben. Die Gruppe organisiert die Probe. Bei Vertrauensspielen darauf achten, dass niemand ausgeschlossen bleibt.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-35",
+          "front": "Die Kinder ändern Szenen selbstständig, lösen Streit intern und beziehen die Musik-AG ein. Welche Phase passt und warum?",
+          "back": "Differenzierungsphase (Performing). Die Kinder ändern Szenen selbstständig, lösen Streit intern und beziehen die Musik-AG ein. Eigene Stärken haben Platz. Freude, Motivation und Zuversicht zeigen sich.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-36",
+          "front": "Wie begleitet die Fachkraft die Differenzierungsphase (Performing)?",
+          "back": "Zurücktreten und bei Bedarf Impulse geben. Die Kinder planen einen Workshop mit der Musik-AG selbst. Die Fachkraft bietet Material an.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-37",
+          "front": "Nach der Aufführung endet das Projekt. Welche Phase passt und warum?",
+          "back": "Ablösungs- oder Trennungsphase (Deforming). Nach der Aufführung endet das Projekt. Einige wollen in Kontakt bleiben. Freude über den Erfolg kann neben Trauer und Unsicherheit stehen.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
+          ]
+        },
+        {
+          "id": "gruppe-38",
+          "front": "Wie begleitet die Fachkraft die Ablösungs- oder Trennungsphase (Deforming)?",
+          "back": "Den Abschied aktiv gestalten. Ergebnisse sichern, Erfahrungen für das nächste Projekt auswerten und ein Abschlussfest ermöglichen.",
+          "materialIds": [
+            "bk2-lf5-leitung",
+            "bk2-lf5-entwicklung"
           ]
         }
       ]

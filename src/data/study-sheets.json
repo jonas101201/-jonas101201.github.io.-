@@ -5867,5 +5867,236 @@
         }
       }
     ]
+  },
+  {
+    "id": "bk2-lf5",
+    "subjectId": "bk2",
+    "learningFieldId": "bk2-lf5",
+    "title": "Gruppenpädagogik",
+    "description": "Vier Lernziele für den GLN: Gruppen erkennen, ihren Nutzen erklären, Gruppenarten unterscheiden und die Leitung an die Entwicklungsphase anpassen.",
+    "updatedAt": "2026-12-15",
+    "objectives": [
+      {
+        "topicId": "merkmale",
+        "label": "Ich kann die Merkmale einer Gruppe erläutern."
+      },
+      {
+        "topicId": "funktionen",
+        "label": "Ich kann die Funktionen einer Gruppe erklären."
+      },
+      {
+        "topicId": "arten",
+        "label": "Ich kann die Arten von Gruppen unterscheiden."
+      },
+      {
+        "topicId": "phasen",
+        "label": "Ich kann die Phasen der Gruppenbildung am Beispiel erklären und die Aufgaben der pädagogischen Fachkraft begründen."
+      }
+    ],
+    "sections": [
+      {
+        "id": "merkmale",
+        "title": "1. Merkmale einer sozialen Gruppe und Gruppenkohäsion",
+        "materialIds": [
+          "bk2-lf5-grundlagen",
+          "bk2-lf5-uebersicht"
+        ],
+        "intro": "Viele Menschen im selben Raum bilden zunächst eine Ansammlung. In einer sozialen Gruppe stehen mindestens zwei Menschen durch Kommunikation und gemeinsames Handeln in Wechselbeziehung. Sie beeinflussen, was die anderen tun, brauchen und erreichen wollen.",
+        "table": {
+          "headers": [
+            "Merkmal",
+            "Woran erkenne ich es?",
+            "Beispiel aus der Garten-AG"
+          ],
+          "rows": [
+            [
+              "Personenzahl",
+              "Mindestens zwei Personen. Die Angabe von etwa 25 als Obergrenze ist eine Orientierung für kleinere Gruppen.",
+              "Acht Kinder nehmen teil."
+            ],
+            [
+              "Wechselbeziehung und Interaktion",
+              "Die Mitglieder kennen sich, reagieren aufeinander und beeinflussen sich gegenseitig.",
+              "Lea schlägt Kräuter vor. Tom ändert den Pflanzplan, Lea passt ihn an Toms Idee an."
+            ],
+            [
+              "Zeitliche Stabilität",
+              "Die Gruppe besteht lange genug, dass sich Gewohnheiten und Strukturen entwickeln.",
+              "Seit September trifft sich die AG jeden Mittwoch."
+            ],
+            [
+              "Gemeinsame Ziele, Bedürfnisse und Interessen",
+              "Die Beteiligten richten ihr Handeln auf eine gemeinsame Aufgabe aus.",
+              "Alle wollen beim Sommerfest selbst geerntete Kräuter anbieten."
+            ],
+            [
+              "Wir-Gefühl",
+              "Die Mitglieder erleben sich als zusammengehörig.",
+              "Die Kinder sprechen stolz von „unserem Garten“."
+            ],
+            [
+              "Organisation und Struktur",
+              "Rollen, Aufgaben und Ansehen unterscheiden sich innerhalb der Gruppe.",
+              "Ein Kind plant den Gießdienst, ein anderes erklärt den Neuen das Werkzeug."
+            ]
+          ]
+        },
+        "points": [
+          "Gruppenkohäsion beschreibt die Stärke des inneren Zusammenhalts. Sie zeigt sich in der Qualität und Intensität der Beziehungen. Anwesenheit allein sagt wenig darüber aus.",
+          "Wer stolz auf die Zugehörigkeit ist oder eigene Ziele erreichen kann, erlebt die Gruppe oft als attraktiv. Gemeinsame Zeit und Ziele, klare Normen, Kooperation, gelöste Konflikte und passende Rollen stärken den Zusammenhalt."
+        ],
+        "takeaway": "Belege jedes Merkmal mit einer Beobachtung. Beim Wir-Gefühl geht es um die erlebte Zugehörigkeit, bei Kohäsion um die Stärke des Zusammenhalts.",
+        "caseStudy": {
+          "scenario": "Bei einem Spiel jubeln 200 Zuschauer. Sechs davon planen seit Monaten gemeinsam die Choreografie der Fankurve.",
+          "analysis": "Der Jubel zeigt ein gemeinsames Interesse. Für die sechs kommen dauerhafte Kontakte, Absprachen und ein gemeinsames Ziel hinzu.",
+          "action": "Prüfe für die sechs zusätzlich, wie sie Aufgaben verteilen und ob sie sich als Einheit verstehen.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "funktionen",
+        "title": "2. Funktionen und Risiken von Gruppen",
+        "materialIds": [
+          "bk2-lf5-uebersicht",
+          "bk2-lf5-grundlagen"
+        ],
+        "intro": "Eine Gruppe kann gleichzeitig soziales Lernen ermöglichen, eine schwierige Aufgabe lösbar machen und das Selbstbild prägen. Für die Zuordnung zählt, welche Wirkung du gerade erklärst.",
+        "table": {
+          "headers": [
+            "Nutzen",
+            "Wie entsteht er?",
+            "Beispiel beim Theaterprojekt"
+          ],
+          "rows": [
+            [
+              "Sozial",
+              "Im Miteinander üben Mitglieder Rücksicht, Verständigung und Konfliktlösung. Sie erleben Gemeinschaft, Geborgenheit und Anerkennung.",
+              "Beim Verteilen der Rollen lernen Kinder, zuzuhören und Kompromisse auszuhandeln."
+            ],
+            [
+              "Materiell",
+              "Gebündelte Fähigkeiten ermöglichen komplexe Vorhaben. Gemeinsames Handeln kann auch Schutz, Sicherheit und Durchsetzungskraft geben.",
+              "Mit Text, Bühnenbau und Licht schaffen die Kinder gemeinsam eine Aufführung."
+            ],
+            [
+              "Psychisch",
+              "Kontakt erfüllt ein Grundbedürfnis. Gruppennormen und Werte prägen die Selbstdefinition. Anerkennung, Erfolge und Misserfolge beeinflussen den Selbstwert.",
+              "Nach dem Applaus traut sich ein Kind eine größere Rolle zu und sieht sich als Schauspielerin."
+            ]
+          ]
+        },
+        "points": [
+          "Selbstdefinition beantwortet „Wer bin ich?“, Selbstwert „Wie bewerte ich mich?“. Ein verlorenes Spiel kann am Selbstwert rütteln, obwohl die Zugehörigkeit zum Team bleibt.",
+          "Mitgliedschaft kann Beiträge oder Regeln verlangen. Bei Gruppenzwang handeln Menschen gegen eigene Wünsche, um dazuzugehören. Ausgrenzung und starre Rollen können die Entfaltung hemmen.",
+          "Soziales Faulenzen bedeutet, dass Einzelne in der Gruppe weniger beitragen, etwa weil ihr Anteil kaum sichtbar ist. Prüfe zuerst, ob sie überhaupt mitwirken durften."
+        ],
+        "takeaway": "Erkläre die Wirkung als Kette aus Situation, gemeinsamem Handeln und Folge für die Person oder das Ergebnis.",
+        "caseStudy": {
+          "scenario": "Mira möchte beim Theater mitspielen. Die anderen lassen sie nur aufräumen und nennen sie dann faul.",
+          "analysis": "Das Team erreicht sein Ziel, aber Mira wird von einer gewünschten Aufgabe ausgeschlossen. Ihr geringer Spielanteil belegt kein soziales Faulenzen.",
+          "action": "Frage Mira nach ihren Interessen und vereinbare mit der Gruppe wechselnde Aufgaben und eine gemeinsame Auswertung.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "arten",
+        "title": "3. Gruppenarten sicher unterscheiden",
+        "materialIds": [
+          "bk2-lf5-arten"
+        ],
+        "intro": "Ordne eine Gruppe entlang von drei unabhängigen Fragen ein. Wer gehört dazu? Wie eng sind die Beziehungen? Wie entstehen Regeln und Rollen?",
+        "table": {
+          "headers": [
+            "Kriterium",
+            "Eine Ausprägung",
+            "Gegenstück"
+          ],
+          "rows": [
+            [
+              "Zugehörigkeit",
+              "Eigengruppe: Ich gehöre dazu und identifiziere mich mit ihr, etwa mit meinem Team.",
+              "Fremdgruppe: Ich gehöre nicht dazu und empfinde kein gemeinsames Wir, etwa beim Nachbarteam. Feindschaft ist keine Voraussetzung."
+            ],
+            [
+              "Verbundenheit",
+              "Primärgruppe: wenige, enge und dauerhafte Beziehungen, häufige Kontakte, gegenseitige Hilfe und oft hoher Anpassungsdruck. Beispiele sind Familie und enge Freunde.",
+              "Sekundärgruppe: Aufgabe oder Interesse stehen im Mittelpunkt. Kontakte sind oft weniger intensiv und zeitlich begrenzt. Beispiel ist ein Projektteam."
+            ],
+            [
+              "Formalität",
+              "Formelle Gruppe: Leitung, Ziele und Rollen sind vorgegeben oder schriftlich geregelt, etwa in einem Kurs.",
+              "Informelle Gruppe: Sie entsteht spontan. Regeln gelten oft unausgesprochen und Rollen entwickeln sich im Alltag, etwa in einer Pausenclique."
+            ]
+          ]
+        },
+        "points": [
+          "Sozialegoismus liegt vor, wenn Mitglieder ihre Eigengruppe überbewerten und andere abwerten. Ein starkes Wir-Gefühl allein reicht für diese Diagnose nicht.",
+          "Konformitätsdruck ist der Druck, sich den Erwartungen der Gruppe anzupassen. Er kann gerade bei engen Bindungen stark sein.",
+          "Größe und Dauer geben Hinweise. Entscheidend für primär oder sekundär ist die Beziehungsqualität. Auch eine informelle Gruppe kann Regeln haben."
+        ],
+        "takeaway": "Nenne immer die betrachtete Person und die genaue Gruppe. Eine Clique innerhalb einer Klasse ist eine andere Bezugseinheit als die ganze Klasse.",
+        "caseStudy": {
+          "scenario": "Nora ist stolz auf ihren zugeteilten Ausbildungskurs. Die meisten kennt sie nur aus dem Unterricht. Mit zwei Mitschülerinnen teilt sie seit Jahren private Sorgen.",
+          "analysis": "Der Kurs ist für Nora Eigen-, Sekundär- und formelle Gruppe. Der selbst entstandene Freundeskreis ist für sie Eigen-, Primär- und informelle Gruppe.",
+          "action": "Begründe jede Zuordnung getrennt. Für ein Kind aus einem anderen Kurs kann Noras Kurs eine Fremdgruppe sein.",
+          "sourceBased": false
+        }
+      },
+      {
+        "id": "phasen",
+        "title": "4. Gruppenentwicklung nach Bernstein und Lowy",
+        "materialIds": [
+          "bk2-lf5-entwicklung",
+          "bk2-lf5-leitung"
+        ],
+        "intro": "Eine neue Theatergruppe bereitet ein Stück vor. Verfolge, wie sich Beziehungen, Rollen und Selbstständigkeit verändern. Die Fachkraft passt ihre Leitung an das an, was die Gruppe gerade selbst leisten kann.",
+        "table": {
+          "headers": [
+            "Phase",
+            "Beobachtung und mögliche Gefühle",
+            "Aufgabe der pädagogischen Fachkraft"
+          ],
+          "rows": [
+            [
+              "1. Fremdheits- oder Orientierungsphase (Forming)",
+              "Die Kinder sind höflich und vorsichtig. Sie gehen aufeinander zu und ziehen sich wieder zurück (Schaukeleffekt). Bindungen und Rangordnung fehlen. Unsicherheit, Spannung und Erwartung sind möglich.",
+              "Aktiv Orientierung geben und Vertrauen aufbauen. Ein Namensspiel zu zweit erleichtert den ersten Kontakt, bevor alle vor der Gruppe sprechen."
+            ],
+            [
+              "2. Machtkampf- oder Rollenklärungsphase (Storming)",
+              "Zwei Kinder beanspruchen die Hauptrolle. Sympathien, Abneigungen, Status und Normen bilden sich heraus. Wut, Frust und Schuldzuweisungen treten auf.",
+              "Aktiv schlichten. Beide Interessen anhören, faire Kriterien aushandeln und mit einer Kooperationsaufgabe das Zusammenspiel fördern."
+            ],
+            [
+              "3. Vertrautheits- oder Wir-Phase (Norming)",
+              "Rollen und Regeln stehen fest. Die Kinder proben produktiv und sind stolz auf ihr Wir. Zufriedenheit und Teamdenken wachsen. Neue Kinder finden schwer Zugang, Außenseiterrollen können sich festigen.",
+              "Neutral begleiten, Vereinbarungen sichern und Aufgaben übergeben. Die Gruppe organisiert die Probe. Bei Vertrauensspielen darauf achten, dass niemand ausgeschlossen bleibt."
+            ],
+            [
+              "4. Differenzierungsphase (Performing)",
+              "Die Kinder ändern Szenen selbstständig, lösen Streit intern und beziehen die Musik-AG ein. Eigene Stärken haben Platz. Freude, Motivation und Zuversicht zeigen sich.",
+              "Zurücktreten und bei Bedarf Impulse geben. Die Kinder planen einen Workshop mit der Musik-AG selbst. Die Fachkraft bietet Material an."
+            ],
+            [
+              "5. Ablösungs- oder Trennungsphase (Deforming)",
+              "Nach der Aufführung endet das Projekt. Einige wollen in Kontakt bleiben. Freude über den Erfolg kann neben Trauer und Unsicherheit stehen.",
+              "Den Abschied aktiv gestalten. Ergebnisse sichern, Erfahrungen für das nächste Projekt auswerten und ein Abschlussfest ermöglichen."
+            ]
+          ]
+        },
+        "points": [
+          "Konflikte bei der Rollenklärung sind eine Entwicklungsaufgabe. Manche Gruppen bleiben darin stecken. Streit allein beweist kein Storming. Prüfe, worum es geht und wer ihn löst.",
+          "Norming und Performing können beide produktiv sein. Ein enges, nach außen geschlossenes Wir spricht für Norming. Eigenständige Konfliktlösung, individuelle Entfaltung und Öffnung sprechen für Performing.",
+          "Eine neue Zusammensetzung kann erneut Orientierung und Rollenklärung erfordern, selbst wenn sich einzelne Mitglieder bereits kennen."
+        ],
+        "takeaway": "Für die Fallantwort: Beobachtung nennen, Phase begründen, Ziel ableiten, konkrete Methode erklären. Gefühle sind Hinweise und keine sicheren Beweise.",
+        "caseStudy": {
+          "scenario": "Zwei Kinder streiten über das Bühnenbild. Sie einigen sich selbst auf einen Wechsel und holen Rat bei einer anderen AG.",
+          "analysis": "Trotz Streit spricht die selbstständige Lösung mit Öffnung nach außen für Differenzierung. Die Rangordnung steht nicht zur Debatte.",
+          "action": "Lass die Kinder ihren Plan umsetzen und biete bei Bedarf Material an. Eine vorgegebene Lösung würde ihre Selbstständigkeit unnötig einschränken.",
+          "sourceBased": false
+        }
+      }
+    ]
   }
 ]

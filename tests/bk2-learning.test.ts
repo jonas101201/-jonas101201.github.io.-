@@ -70,3 +70,31 @@ it('deckt im GLN-Finale jedes der 13 BK2-LF4-Kriterien mit einer belegten Aufgab
   const first = quiz.questions[0]!;
   expect(evaluate(quiz.questions, { ...answers, [first.id]: ['a1'] })).toMatchObject({ score: 12, wrongQuestionIds: [first.id] });
 });
+
+describe('BK2 LF5 · Gruppenpädagogik', () => {
+  const field = 'bk2-lf5';
+  const quizzes = catalog.quizzes.filter(q => q.learningFieldId === field);
+  const sources = catalog.materials.filter(m => m.learningFieldId === field).map(m => m.id);
+  it('verknüpft die vier Lernziele, fünf Unterrichtsblätter und 38 Lernkarten', () => {
+    const sheet = studySheets.find(s => s.id === field)!;
+    expect(sheet.objectives?.map(o => o.topicId)).toEqual(['merkmale', 'funktionen', 'arten', 'phasen']);
+    expect(sources).toHaveLength(5);
+    expect(new Set(sheet.sections.flatMap(s => s.materialIds))).toEqual(new Set(sources));
+    const cards = catalog.flashcardSets.find(s => s.learningFieldId === field)!.cards;
+    expect(new Set(cards.map(c => c.front)).size).toBe(38);
+    expect(new Set(cards.flatMap(c => c.materialIds!))).toEqual(new Set(sources));
+  });
+  it('deckt in allen drei Stufen sämtliche Quellen und Phasen mit auswertbaren Fragen ab', () => {
+    expect(quizzes.map(q => q.id)).toEqual(['basis', 'aufbau', 'transfer'].map(id => field + '-gruppen-' + id));
+    expect(new Set(quizzes.flatMap(q => q.questions.map(item => item.prompt))).size).toBe(45);
+    for (const { questions } of quizzes) {
+      expect(new Set(questions.flatMap(q => q.materialIds!))).toEqual(new Set(sources));
+      expect(questions.map(q => q.id)).toEqual(expect.arrayContaining(['forming', 'storming', 'norming', 'performing', 'deforming']));
+      const answers = Object.fromEntries(questions.map(q => [
+        q.id, q.type === 'matching' ? Object.fromEntries(q.pairs.map(p => [p.id, p.id])) : q.correctOptionIds,
+      ]));
+      expect(evaluate(questions, answers)).toMatchObject({ score: 15, total: 15, wrongQuestionIds: [] });
+      expect(evaluate(questions, {}).score).toBe(0);
+    }
+  });
+});

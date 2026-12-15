@@ -5,7 +5,7 @@ import { sheetSearchText, studySheets, studyTopics, topicPath, validateStudyShee
 describe('Lernzettel aus den Unterrichtsunterlagen', () => {
   it('verknüpft Lernzettel nur mit belegten Fächern und Lernfeldern', () => {
     const available = new Set(catalog.materials.filter(m => !m.example).map(m => `${m.subjectId}:${m.learningFieldId ?? ''}`));
-    expect(studySheets).toHaveLength(10);
+    expect(studySheets).toHaveLength(11);
     for (const sheet of studySheets) expect(available.has(`${sheet.subjectId}:${sheet.learningFieldId ?? ''}`)).toBe(true);
     expect(studySheets.every(s => s.sections.length >= 4)).toBe(true);
   });
