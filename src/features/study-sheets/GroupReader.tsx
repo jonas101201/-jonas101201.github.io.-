@@ -9,6 +9,7 @@ import { useProgressionConsent } from '../progression/useProgressionConsent';
 import { useStudioMotionPaused } from '../progression/studioMotion';
 import { topicPath, type StudySheet } from './data';
 import './group-reader.css';
+import { BindingChapter } from './BindingChapter';
 
 const PersonalPet = lazy(() => import('./ReaderPet'));
 const symbols = [Users, Handshake, Shapes, Route];
@@ -70,7 +71,7 @@ export default function GroupReader({sheet, current}: {sheet: StudySheet; curren
   const example = x.caseStudy;
   const ready = marked.has(x.id);
   const overview = useRef<HTMLElement>(null);
-  return <div className="group-reader">
+  return <div className={binding ? "group-reader gr-binding" : "group-reader"}>
     <div className="sheet-toolbar">
       <ContextBackLink className="back-link" originLabel={tr('Zurück zur vorherigen Übersicht')} to="/lernzettel"><ArrowLeft size={16}/>{tr('Alle Lernzettel')}</ContextBackLink>
       <Link className="text-link" aria-label={tr('Alle Unterthemen zusammen öffnen')} state={state} to={'/lernzettel/'+sheet.id+'?ansicht=gesamt'}><Printer size={16}/> <span>{tr('Alle Unterthemen zusammen öffnen')}</span></Link>
@@ -104,6 +105,7 @@ export default function GroupReader({sheet, current}: {sheet: StudySheet; curren
           <strong className="gr-index">{current+1} / {count} · {names[current]}</strong>
            {detail ? <h1 id={'sheet-'+x.id}>{tr(x.title)}</h1> : <h2>{binding ? tr(x.title) : titles[current]}</h2>}
           <p className="muted">{tr(sheet.objectives?.[current]?.label)}</p>
+          {binding ? <BindingChapter topic={x} full={full}/> : <>
           <aside><strong><Lightbulb size={19}/> {tr('Auf den Punkt')}</strong><p>{tr(x.intro)}</p></aside>
           <h2 className="gr-subtitle">{tr('Begriff und Bedeutung')}</h2>
           <div className={x.id==='phasen'?'gr-timeline':x.id==='merkmale'&&!full?'gr-grid':'gr-list'}>
@@ -128,6 +130,7 @@ export default function GroupReader({sheet, current}: {sheet: StudySheet; curren
           <aside><h2 className="gr-subtitle">{tr('Auf einen Blick')}</h2><p>{tr(x.takeaway)}</p></aside>
           {x.context && <p className="muted"><strong>{tr(x.context.title)}</strong> · {tr(x.context.text)}</p>}
           <MaterialSources ids={x.materialIds}/>
+          </>}
           <div className="gr-actions">
             <button className="button secondary" aria-pressed={ready} onClick={()=>{
               const secure = new Set(marked);

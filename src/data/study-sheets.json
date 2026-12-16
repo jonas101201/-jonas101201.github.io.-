@@ -6171,6 +6171,12 @@
               "Unter Stress kann der Handlungsablauf abbrechen. Die Trennung allein erlaubt keine Zuordnung.",
               "Läuft los, erstarrt plötzlich oder zeigt Angst vor der Person, bei der es Schutz sucht."
             ]
+          ],
+          "summaries": [
+            "Sucht Trost und spielt nach der Beruhigung weiter.",
+            "Weicht Nähe aus. Auch ein ruhig spielendes Kind kann gestresst sein.",
+            "Sucht Nähe, wehrt sich zugleich und bleibt lange aufgeregt.",
+            "Die Annäherung bricht ab. Das Kind kann etwa plötzlich erstarren."
           ]
         },
         "points": [
@@ -6223,6 +6229,12 @@
               "Die Person, die Schutz geben soll, wirkt selbst stark verängstigt oder macht Angst.",
               "Annäherung und Flucht geraten in Konflikt. Das kann Desorganisation begünstigen."
             ]
+          ],
+          "summaries": [
+            "Passende Hilfe stärkt das Vertrauen, sich bei Stress zeigen zu dürfen.",
+            "Wer oft abgewiesen wird, zeigt mitunter weniger Not.",
+            "Ungewisse Hilfe kann dazu führen, dass ein Kind länger und lauter ruft.",
+            "Macht die Schutzperson Angst, geraten Nähe und Flucht in Konflikt."
           ]
         },
         "points": [
@@ -6276,6 +6288,12 @@
               "Ein versehentlicher Stoß wird sofort als Angriff erlebt.",
               "Unter Stress fällt Mentalisieren schwerer, also eigene und fremde Gefühle, Gedanken und Absichten mitzudenken."
             ]
+          ],
+          "summaries": [
+            "Gemeinsame Beruhigung hilft dem Kind, sich später selbst zu beruhigen.",
+            "Wer ständig die Tür beobachtet, hat weniger Aufmerksamkeit fürs Spiel.",
+            "Das Gefühl, mit eigenen Bedürfnissen zu stören, kann den Selbstwert belasten.",
+            "Unter Stress kann ein Versehen wie ein Angriff wirken."
           ]
         },
         "points": [
@@ -6328,6 +6346,12 @@
               "Das Kind versucht, Unvorhersehbares selbst zu steuern oder für Erwachsene zu sorgen.",
               "Verantwortung übernehmen und begrenzte Wahl anbieten. „Ich kümmere mich um den Streit. Möchtest du hier oder neben mir warten?“"
             ]
+          ],
+          "summaries": [
+            "Andere schützen, die Handlung stoppen und beim Kind bleiben.",
+            "Abstand respektieren und zeigen, wo Hilfe erreichbar ist.",
+            "Rückkehr ankündigen und das Versprechen einhalten.",
+            "Verantwortung übernehmen und dem Kind eine Wahl lassen."
           ]
         },
         "points": [
@@ -6375,6 +6399,11 @@
               "Das Kind sucht auffallend distanzlos Kontakt zu fremden Erwachsenen und rückversichert sich kaum. ICD-10 F94.2, ICD-11 6B45.",
               "Bei fremden Personen eng begleiten, klare Schutzregeln vereinbaren und Rückfragen bei der vertrauten Person üben."
             ]
+          ],
+          "summaries": [
+            "Die Strategie bricht unter Stress zusammen. Das allein ist keine Diagnose.",
+            "Selbst bei großer Not sucht und akzeptiert das Kind kaum Trost.",
+            "Das Kind geht auffallend vertraut auf Fremde zu und schaut kaum zurück."
           ]
         },
         "points": [
@@ -6427,6 +6456,12 @@
               "Wiederholte abweichende Erfahrungen können die alte Erwartung korrigieren.",
               "Nach einem Missverständnis wieder Kontakt aufnehmen, den eigenen Fehler benennen und erneut passend reagieren."
             ]
+          ],
+          "summaries": [
+            "Was passiert, wenn ich Hilfe brauche?",
+            "Bin ich Hilfe wert? Ist jemand für mich da?",
+            "Bitte ich um Hilfe oder verberge ich meinen Schmerz?",
+            "Wiederholt verlässliche Hilfe kann die bisherige Erwartung verändern."
           ]
         },
         "points": [
@@ -6474,6 +6509,11 @@
               "Wie leitet diese Vorstellung die Erwartungen und das Handeln?",
               "„Wenn ich immer wieder nachfrage, kann ich sicher sein, dass ich nicht vergessen werde.“"
             ]
+          ],
+          "summaries": [
+            "Was ist sichtbar? Das Kind fragt dreimal nach der Abholung.",
+            "Welches innere Bild könnte dahinterstehen? Vielleicht fürchtet das Kind, vergessen zu werden.",
+            "Wie lenkt das Bild die Handlung? Wiederholtes Nachfragen könnte Sicherheit geben."
           ]
         },
         "points": [

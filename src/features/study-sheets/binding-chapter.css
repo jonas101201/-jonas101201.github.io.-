@@ -1,0 +1,67 @@
+.gr-binding .gr-content { hyphens:manual; text-wrap:pretty }
+.gr-binding .gr-content :is(h1,h2,h3) { text-wrap:balance }
+.binding-chapter { container-type:inline-size }
+.binding-chapter p, .binding-chapter dd { line-height:1.55; max-width:67ch }
+.binding-chapter .binding-intro { margin:1rem 0 1.3rem }
+.binding-chapter .binding-rows {
+  display:grid; gap:.85rem; list-style:none; padding:0; margin:1rem 0 1.45rem;
+}
+.binding-rows li {
+  --tone:var(--mint);
+  min-width:0; padding:1rem; border-radius:17px;
+  background:color-mix(in srgb,var(--clay-base) 68%,var(--clay-panel));
+  box-shadow:inset 0 0 0 1px var(--clay-line);
+}
+.binding-rows li:nth-child(2) { --tone:color-mix(in srgb,#ae8aff 62%,var(--clay-ink)) }
+.binding-rows li:nth-child(3) { --tone:color-mix(in srgb,#ffac61 58%,var(--clay-ink)) }
+.binding-rows li:nth-child(4) { --tone:color-mix(in srgb,#65b1ff 63%,var(--clay-ink)) }
+.binding-rows h3 {display:flex;align-items:center;gap:.65rem;margin:0;font-size:1.03rem}
+.binding-symbol {
+  flex:none;display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;
+  color:var(--tone);background:color-mix(in srgb,var(--tone) 14%,var(--clay-panel));
+}
+.binding-rows p { margin:.4rem 0 0 }
+.binding-rows strong, .binding-example dt {
+  display:flex;align-items:center;gap:.35rem;color:var(--mint);font-size:.9rem;font-weight:700;margin-top:.85rem;
+}
+.binding-rows strong+p { margin-top:.15rem }
+.binding-action {
+  margin-top:.8rem;padding:.75rem .85rem;border-radius:14px;
+  background:color-mix(in srgb,var(--mint) 9%,var(--clay-panel));
+}
+.binding-action strong {margin:0}
+.binding-chapter[data-topic=arbeitsmodelle] li {
+  position:relative;padding:0 0 .45rem 2.85rem;background:none;box-shadow:none;
+}
+.binding-chapter[data-topic=arbeitsmodelle] h3 {min-height:2.1rem}
+.binding-chapter[data-topic=arbeitsmodelle] .binding-symbol {position:absolute;left:0;top:0}
+.binding-chapter[data-topic=arbeitsmodelle] li:not(:last-child)::after {
+  content:"";position:absolute;top:2.4rem;bottom:-.55rem;left:1.05rem;width:2px;
+  background:linear-gradient(var(--tone),var(--clay-line));opacity:.65;
+}
+.binding-chapter .binding-example {
+  padding:.25rem .9rem;border:0;border-radius:16px;background:var(--clay-base);box-shadow:var(--recess);
+}
+.binding-chapter .binding-example h2.gr-subtitle,.binding-chapter aside h2.gr-subtitle {
+  margin:0;display:flex;align-items:center;gap:.55rem;font-size:1rem;
+}
+.binding-example svg, .binding-chapter aside svg {flex:none;color:var(--mint)}
+.binding-chapter section.binding-example {padding:1rem;margin-top:1.3rem}
+.binding-chapter dl {margin:0 0 .6rem}
+.binding-chapter dd {margin:.2rem 0 0}
+.gr-binding .material-sources summary::after {content:"";margin-left:auto;width:.5rem;height:.5rem;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.gr-binding .material-sources[open] summary::after {transform:rotate(225deg)}
+@container (min-width:36rem) {
+  .binding-chapter:not([data-topic=arbeitsmodelle]) .binding-rows {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .binding-rows li:last-child:nth-child(odd) {grid-column:1/-1}
+}
+@container (min-width:45rem) {
+  .binding-chapter:is([data-topic=repraesentation],[data-topic=stoerungen]) .binding-rows {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .binding-chapter .binding-rows li:nth-child(3):last-child {grid-column:auto}
+}
+@media(max-width:950px) {
+  .gr-binding {padding-bottom:calc(1.5rem + env(safe-area-inset-bottom))}
+  .gr-binding :is(summary,button,a,.binding-rows li) {scroll-margin-block:6rem calc(7rem + env(safe-area-inset-bottom))}
+}
+.gr-binding .binding-example summary h2 svg {margin:0;transform:none}
+.gr-binding .binding-chapter .material-sources summary {padding-inline:.85rem}

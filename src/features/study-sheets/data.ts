@@ -16,7 +16,7 @@ const SectionSchema = z.object({
   id: text, title: text, intro: text, points: z.array(text).optional(),
   terms: z.array(z.object({ term: text, definition: text })).optional(),
   table: z.object({
-    headers: z.array(text).min(2), rows: z.array(z.array(text)).min(1),
+    headers: z.array(text).min(2), summaries: z.array(text).optional(), rows: z.array(z.array(text)).min(1),
     kind: z.enum(['comparison', 'values']).optional(), caption: text.optional(), totals: z.array(text).optional(),
   }).optional(),
   context: z.object({ title: text, text }).optional(),
@@ -51,7 +51,7 @@ export function validateStudySheets(input: unknown): StudySheet[] {
     if (sheet.shortVersion && (new Set(sheet.shortVersion.sections.map(section => section.id)).size !== sheet.shortVersion.sections.length || sheet.shortVersion.sections.some(section => !sheet.sections.some(topic => topic.id === section.topicId)))) throw new Error(`Ungültige Kurzfassung: ${sheet.id}`);
     for (const section of sheet.sections) {
       if (!section.points?.length && !section.terms?.length && !section.table && !section.calculations?.length) throw new Error(`Leerer Abschnitt: ${section.id}`);
-      if (section.table && (section.table.rows.some(row => row.length !== section.table!.headers.length) || (section.table.totals && section.table.totals.length !== section.table.headers.length))) throw new Error(`Ungültige Tabelle: ${section.id}`);
+      if (section.table && ((section.table.summaries && section.table.summaries.length !== section.table.rows.length) || section.table.rows.some(row => row.length !== section.table!.headers.length) || (section.table.totals && section.table.totals.length !== section.table.headers.length))) throw new Error(`Ungültige Tabelle: ${section.id}`);
       for (const id of section.materialIds) {
         if (!catalog.materials.some(m => m.id === id && m.subjectId === sheet.subjectId && m.learningFieldId === sheet.learningFieldId && !m.example)) throw new Error(`Ungültige Lernzettelquelle: ${section.id}`);
       }
@@ -62,7 +62,7 @@ export function validateStudySheets(input: unknown): StudySheet[] {
 export const studySheets = validateStudySheets(rawSheets);
 export const sheetSources = (sheet: StudySheet) => [...new Set(sheet.sections.flatMap(s => s.materialIds))];
 export const topicPath = (sheet: Pick<StudySheet, 'id'>, topic: Pick<StudyTopic, 'id'>) => `/lernzettel/${sheet.id}/${topic.id}`;
-export const topicSearchText = (topic: StudyTopic) => [topic.title, topic.intro, ...(topic.points ?? []), ...(topic.terms?.flatMap(t => [t.term, t.definition]) ?? []), ...(topic.table?.headers ?? []), ...(topic.table?.rows.flat() ?? []), ...(topic.table?.totals ?? []), ...(topic.context ? [topic.context.title, topic.context.text] : []), topic.takeaway,
+export const topicSearchText = (topic: StudyTopic) => [topic.title, topic.intro, ...(topic.points ?? []), ...(topic.terms?.flatMap(t => [t.term, t.definition]) ?? []), ...(topic.table?.headers ?? []), ...(topic.table?.summaries ?? []), ...(topic.table?.rows.flat() ?? []), ...(topic.table?.totals ?? []), ...(topic.context ? [topic.context.title, topic.context.text] : []), topic.takeaway,
   ...(topic.formulas?.flatMap(f => [f.label, f.latex, f.note ?? '']) ?? []),
   ...(topic.calculations?.flatMap(c => [c.title, c.goal, ...c.givens, c.formula, ...c.steps.flatMap(step => [step.label, ...step.expressions, step.note ?? '']), c.result, c.interpretation, ...(c.check ? [...c.check.expressions, c.check.note] : [])]) ?? Object.values(topic.caseStudy)),
 ].join(' ').toLocaleLowerCase('de');
