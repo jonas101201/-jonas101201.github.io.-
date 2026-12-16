@@ -64,3 +64,12 @@ it('returns a direct exam session to the exam overview', () => {
   show('/quizze/bk1-lf3-bindung-quiz?modus=pruefung');
   expect(screen.getByRole('link', { name: 'Prüfungstraining' }).getAttribute('href')).toBe('/pruefungstraining');
 });
+
+it.each(['lernen','pruefung'])('reveals solution states only after checking in learning mode (%s)', mode => {
+  const {container} = show('/quizze/bk1-lf3-bindung-quiz?modus='+mode);
+  fireEvent.click(container.querySelector('.answer-option input')!);
+  expect(container.querySelector('.answer-option.correct')).toBeNull();
+  fireEvent.click(container.querySelector('.question-actions button')!);
+  expect(Boolean(container.querySelector('.answer-option.correct'))).toBe(mode==='lernen');
+  expect(Boolean(container.querySelector('.quiz-talk'))).toBe(mode==='lernen');
+});
