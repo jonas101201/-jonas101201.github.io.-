@@ -1,5 +1,7 @@
 # Lernzettel nach Ober- und Unterthemen
 
+Für neue Lernzettel gilt die [Blaupause mit Kapitelvorlage und Beispiel](LERNZETTEL-BLAUPAUSE.md). Die folgende Bestandsaufnahme dokumentiert den früheren Stand.
+
 Stand: 9. November 2026. Die Struktur wurde anhand der vom Nutzer bereitgestellten sieben Seiten umfassenden Vorlage „Lernzettel_Paedagogische_Beobachtung_FINAL.pdf“ überarbeitet. Die vorherige Datei enthielt technisch keine Seiten; Grundlage ist ausschließlich die erneut hochgeladene lesbare Fassung. Die PDF wurde vollständig als Text gelesen und ihre erste Seite zusätzlich gerendert. Sie dient als Vorlage für Gliederung und Erklärungstiefe, nicht als Anweisung, sämtliche fachlichen Verkürzungen wörtlich zu übernehmen.
 
 ## Ergebnis und Orientierung
