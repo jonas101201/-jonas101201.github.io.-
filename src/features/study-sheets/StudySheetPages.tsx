@@ -98,7 +98,7 @@ function TopicContent({ topic, collection = false, math = false }: { topic: Stud
       </section>}
       {topic.points && <section className="sheet-section glass"><Heading>{tr("Zusammenhänge und Einordnung")}</Heading><ul className="sheet-points">{topic.points.map(point => <li key={point}>{tr(point)}</li>)}</ul></section>}
       <section className="sheet-section sheet-case glass"><Heading>{math ? tr("Durchgerechnetes Beispiel") : tr("Praxisbeispiel mit Einordnung")}</Heading><p className="eyebrow">{tr(topic.caseStudy.sourceBased ? "Fallbeispiel aus der Unterlage" : "Eigenes Anwendungsbeispiel")}</p><p>{tr(topic.caseStudy.scenario)}</p><dl className="sheet-terms"><div><dt>{math ? tr("Rechenweg") : tr("Einordnen")}</dt><dd>{tr(topic.caseStudy.analysis)}</dd></div><div><dt>{math ? tr("Ergebnis prüfen") : tr("Begründet handeln")}</dt><dd>{tr(topic.caseStudy.action)}</dd></div></dl></section>
-      <section className="sheet-section sheet-at-glance glass"><Heading>{tr("Auf einen Blick")}</Heading><dl className="sheet-terms"><div><dt>{tr("Grundgedanke")}</dt><dd>{tr(topic.takeaway)}</dd></div><div><dt>{math ? tr("Rechenkontrolle") : tr("Praxisbezug")}</dt><dd>{tr(topic.caseStudy.action)}</dd></div></dl><MaterialSources ids={topic.materialIds} title={tr("Grundlagen dieses Lernzettels")}/><div className="sheet-print-sources"><p><strong>{tr("Grundlagen dieses Lernzettels")}</strong></p><ul>{topic.materialIds.map(id => <li key={id}>{tr(catalog.materials.find(m => m.id === id)!.title)}</li>)}</ul></div></section>
+      <section className="sheet-section sheet-at-glance glass"><Heading>{tr("Auf einen Blick")}</Heading><dl className="sheet-terms"><div><dt>{tr("Grundgedanke")}</dt><dd>{tr(topic.takeaway)}</dd></div><div><dt>{math ? tr("Rechenkontrolle") : tr("Praxisbezug")}</dt><dd>{tr(topic.caseStudy.action)}</dd></div></dl>{!math && topic.context && <p><strong>{tr(topic.context.title)}</strong> · {tr(topic.context.text)}</p>}<MaterialSources ids={topic.materialIds} title={tr("Grundlagen dieses Lernzettels")}/><div className="sheet-print-sources"><p><strong>{tr("Grundlagen dieses Lernzettels")}</strong></p><ul>{topic.materialIds.map(id => <li key={id}>{tr(catalog.materials.find(m => m.id === id)!.title)}</li>)}</ul></div></section>
     </section>;
 }
 export function StudySheetPage() {
@@ -117,8 +117,8 @@ export function StudySheetPage() {
     const backToSheet = Boolean(topic || shortVersion || (collection && !compact));
     const field = catalog.learningFields.find(f => f.id === sheet.learningFieldId);
     const current = topic ? sheet.sections.indexOf(topic) : -1;
-    if (sheet.id === 'bk2-lf5' && !collection) {
-        return <Suspense fallback={<p role="status">{tr('LernHub wird geladen')}</p>}><GroupReader sheet={sheet} current={Math.max(0, current)}/></Suspense>;
+    if (['bk2-lf5','bk1-lf3-gln3'].includes(sheet.id) && !collection) {
+        return <Suspense fallback={<p role="status">{tr('LernHub wird geladen')}</p>}><GroupReader key={sheet.id} sheet={sheet} current={Math.max(0, current)}/></Suspense>;
     }
     const previous = sheet.sections[current - 1];
     const next = sheet.sections[current + 1];

@@ -1,6 +1,6 @@
 import { lazy, Suspense, useState, useRef, useEffect } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
-import { Users, Handshake, Shapes, Route, ArrowLeft, ArrowRight, BookOpen, Check, CircleCheck, Layers, Lightbulb, Printer, Target, CalendarDays, ChevronDown, Sparkles } from 'lucide-react';
+import { Brain, HeartHandshake, Shield, Sprout, Eye, MessagesSquare, Users, Handshake, Shapes, Route, ArrowLeft, ArrowRight, BookOpen, Check, CircleCheck, Layers, Lightbulb, Printer, Target, CalendarDays, ChevronDown, Sparkles } from 'lucide-react';
 import { ContextBackLink, ContentRouteLink } from '../../components/ContextLinks';
 import { MaterialSources } from '../../components/MaterialSources';
 import { useI18n } from '../../i18n/context';
@@ -12,9 +12,10 @@ import './group-reader.css';
 
 const PersonalPet = lazy(() => import('./ReaderPet'));
 const symbols = [Users, Handshake, Shapes, Route];
+const bindingSymbols = [Users, HeartHandshake, Sprout, MessagesSquare, Shield, Brain, Eye];
 const phases = ['Forming', 'Storming', 'Norming', 'Performing', 'Deforming'];
 // Self-assessment is temporary and independent of XP and stored progress.
-const secure = new Set<string>();
+const marks = new Map<string, Set<string>>();
 
 function ReaderCompanion() {
   const [shown] = useCompanionVisibility();
@@ -55,8 +56,13 @@ export default function GroupReader({sheet, current}: {sheet: StudySheet; curren
   const detail = pathname.replace(/\/$/, '') !== parent;
   const [params, setParams] = useSearchParams();
   const full = params.get('ansicht') === 'lang';
-  const [marked,setMarked] = useState(() => new Set(secure));
-  const names = [tr('Merkmale'),tr('Funktionen'),tr('Gruppenarten'),tr('Gruppenphasen')];
+  const [marked,setMarked] = useState(() => marks.get(sheet.id) ?? new Set<string>());
+  const binding = sheet.id === 'bk1-lf3-gln3';
+  const count = sheet.sections.length;
+  const practice = binding ? 'bk1-lf3-bindung-' : 'bk2-lf5-gruppen-';
+  const names = binding
+    ? [tr('Bindungstypen'),tr('Ursachen'),tr('Folgen'),tr('Verhalten'),tr('Störungen'),tr('Arbeitsmodelle'),tr('Repräsentation')]
+    : [tr('Merkmale'),tr('Funktionen'),tr('Gruppenarten'),tr('Gruppenphasen')];
   const titles = [tr('Was macht eine Gruppe aus?'),tr('Was gibt uns eine Gruppe?'),tr('Wie unterscheide ich Gruppen?'),tr('Wie entwickelt sich eine Gruppe?')];
   const x = sheet.sections[current]!;
   const next = sheet.sections[current+1];
@@ -70,17 +76,17 @@ export default function GroupReader({sheet, current}: {sheet: StudySheet; curren
       <Link className="text-link" aria-label={tr('Alle Unterthemen zusammen öffnen')} state={state} to={'/lernzettel/'+sheet.id+'?ansicht=gesamt'}><Printer size={16}/> <span>{tr('Alle Unterthemen zusammen öffnen')}</span></Link>
     </div>
     <header className="gr-hero glass">
-      <strong>BK2 · {tr('Lernfeld 5')}</strong>
+      <strong>{binding ? <>BK1 · {tr('Lernfeld 3')}</> : <>BK2 · {tr('Lernfeld 5')}</>}</strong>
       {detail ? <Link className="gr-title" aria-label={tr('Zur Themenübersicht')} to={parent} state={state}>{tr(sheet.title)}</Link> : <h1 className="gr-title">{tr(sheet.title)}</h1>}
-      <div><CalendarDays size={16}/> GLN · 08.01.2027 <Target size={16}/> {tr('4 Lernziele')}</div>
+      <div>{!binding && <><CalendarDays size={16}/> GLN · 08.01.2027 </>}<Target size={16}/> {tr('{0} Lernziele',[count])}</div>
       <ReaderCompanion/>
     </header>
     <div className="gr-layout">
       <nav className="gr-goals glass" aria-label={tr('Deine Lernziele')} ref={overview} tabIndex={-1}>
-        <div><strong>{tr('Deine Lernziele')}</strong><small role="status">{tr('{0} von 4 sicher',[marked.size])}</small></div>
-        <progress value={marked.size} max={4} aria-label={tr('Deine Lernziele')}/>
+        <div><strong>{tr('Deine Lernziele')}</strong><small role="status">{tr('{0} von {1} sicher',[marked.size,count])}</small></div>
+        <progress value={marked.size} max={count} aria-label={tr('Deine Lernziele')}/>
         {sheet.sections.map((part,i)=>{
-          const Icon = marked.has(part.id) ? CircleCheck : symbols[i]!;
+          const Icon = marked.has(part.id) ? CircleCheck : (binding ? bindingSymbols : symbols)[i]!;
           return <Link key={part.id} state={state} to={link(part)} aria-current={current===i?'page':undefined}>
             <Icon size={20}/>{names[i]}{marked.has(part.id)&&<span className="sr-only">{tr('Sicher')}</span>}
           </Link>;
@@ -95,8 +101,8 @@ export default function GroupReader({sheet, current}: {sheet: StudySheet; curren
           }}>{i?<BookOpen size={18}/>:<Layers size={18}/>}{label}</button>)}
         </div>
         <article className="gr-content glass" key={x.id+String(full)}>
-          <strong className="gr-index">{current+1} / 4 · {names[current]}</strong>
-           {detail ? <h1 id={'sheet-'+x.id}>{tr(x.title)}</h1> : <h2>{titles[current]}</h2>}
+          <strong className="gr-index">{current+1} / {count} · {names[current]}</strong>
+           {detail ? <h1 id={'sheet-'+x.id}>{tr(x.title)}</h1> : <h2>{binding ? tr(x.title) : titles[current]}</h2>}
           <p className="muted">{tr(sheet.objectives?.[current]?.label)}</p>
           <aside><strong><Lightbulb size={19}/> {tr('Auf den Punkt')}</strong><p>{tr(x.intro)}</p></aside>
           <h2 className="gr-subtitle">{tr('Begriff und Bedeutung')}</h2>
@@ -120,20 +126,24 @@ export default function GroupReader({sheet, current}: {sheet: StudySheet; curren
             <strong>{tr('Begründet handeln')}</strong><p>{tr(example.action)}</p>
           </details>
           <aside><h2 className="gr-subtitle">{tr('Auf einen Blick')}</h2><p>{tr(x.takeaway)}</p></aside>
+          {x.context && <p className="muted"><strong>{tr(x.context.title)}</strong> · {tr(x.context.text)}</p>}
           <MaterialSources ids={x.materialIds}/>
           <div className="gr-actions">
             <button className="button secondary" aria-pressed={ready} onClick={()=>{
+              const secure = new Set(marked);
               if(ready) secure.delete(x.id); else secure.add(x.id);
-              setMarked(new Set(secure));
+              marks.set(sheet.id,secure);
+              setMarked(secure);
             }}><Check size={18}/>{ready?tr('Sicher · zurücksetzen'):tr('Als sicher markieren')}</button>
             {next?<Link className="button primary" state={state} to={link(next)}>{tr('Weiter zu {0}',[names[current+1]!])}<ArrowRight size={17}/></Link>
               :<button className="button secondary" onClick={()=>{overview.current?.focus();overview.current?.scrollIntoView({block:'center'});}}>{tr('Deine Lernziele')}</button>}
           </div>
           <small className="muted">{tr('Markierungen gelten bis zum Neuladen.')}</small>
         </article>
+        {binding && <h2 className="gr-subtitle">{tr('Bindung vertiefen')}</h2>}
         <div className="gr-actions">
-          {['basis','aufbau','transfer'].map((id,i)=><ContentRouteLink className="button secondary" key={id} to={'/quizze/bk2-lf5-gruppen-'+id}>{tr('Quiz')} · {[tr('Leicht'),tr('Mittel'),tr('Schwer')][i]}</ContentRouteLink>)}
-          <ContentRouteLink className="button secondary" to="/karteikarten/bk2-lf5-gruppen-karten">{tr('Karteikarten')}</ContentRouteLink>
+          {[binding?'quiz':'basis','aufbau','transfer'].map((id,i)=><ContentRouteLink className="button secondary" key={id} to={'/quizze/'+practice+id}>{tr('Quiz')} · {[tr('Leicht'),tr('Mittel'),tr('Schwer')][i]}</ContentRouteLink>)}
+          <ContentRouteLink className="button secondary" to={'/karteikarten/'+practice+'karten'}>{tr('Karteikarten')}</ContentRouteLink>
         </div>
       </div>
     </div>

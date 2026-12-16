@@ -6098,5 +6098,400 @@
         }
       }
     ]
+  },
+  {
+    "id": "bk1-lf3-gln3",
+    "subjectId": "bk1",
+    "learningFieldId": "bk1-lf3",
+    "title": "Bindung verstehen · 3. GLN",
+    "description": "Sieben Lernziele zu Bindungstypen, Entwicklung und pädagogischem Handeln. Mit Fallbeispielen, inneren Arbeitsmodellen und Bindungsrepräsentation.",
+    "updatedAt": "2026-12-16",
+    "objectives": [
+      {
+        "topicId": "typen",
+        "label": "Ich kann A, B, C und D an Trennung, Wiederkehr und Spiel unterscheiden."
+      },
+      {
+        "topicId": "ursachen",
+        "label": "Ich kann erklären, wie wiederkehrende Reaktionen die Strategie eines Kindes prägen."
+      },
+      {
+        "topicId": "folgen",
+        "label": "Ich kann von einer Belastung über das Verhalten zu einer möglichen Entwicklungsfolge argumentieren."
+      },
+      {
+        "topicId": "verhalten",
+        "label": "Ich kann als pädagogische Fachkraft (PFK) eine Grenze setzen und gleichzeitig Sicherheit vermitteln."
+      },
+      {
+        "topicId": "stoerungen",
+        "label": "Ich kann Typ D von zwei klinischen Störungsbildern abgrenzen und die Rolle der PFK erklären."
+      },
+      {
+        "topicId": "arbeitsmodelle",
+        "label": "Ich kann zeigen, wie aus Erfahrung eine Erwartung wird und wie ich als PFK neue Erfahrungen ermögliche."
+      },
+      {
+        "topicId": "repraesentation",
+        "label": "Ich kann sichtbares Verhalten von inneren Vorstellungen unterscheiden und deren Veränderbarkeit erklären."
+      }
+    ],
+    "sections": [
+      {
+        "id": "typen",
+        "title": "Kategoriale Bindungstypen",
+        "intro": "In der „Fremden Situation“ nach Mary Ainsworth wird beobachtet, wie ein Kleinkind mit kurzen Trennungen umgeht. Besonders aufschlussreich ist die Wiedervereinigung. Wie nutzt das Kind die vertraute Person, um sich zu beruhigen und wieder zu spielen?",
+        "materialIds": [
+          "bk1-lf3-03-bindung-diehl"
+        ],
+        "table": {
+          "headers": [
+            "Muster",
+            "Bei der Trennung",
+            "Bei der Rückkehr"
+          ],
+          "rows": [
+            [
+              "B · sicher",
+              "Erkundet den Raum, vermisst die Bezugsperson und kann protestieren.",
+              "Sucht Kontakt, lässt sich trösten und erkundet weiter."
+            ],
+            [
+              "A · unsicher-vermeidend",
+              "Wirkt unbeeindruckt, beschäftigt sich auffällig mit Dingen. Trotz äußerer Ruhe kann der Stress hoch sein.",
+              "Schaut weg oder weicht aus. Die Beschäftigung mit dem Spielzeug kann Nähe ersetzen (Pseudoexploration)."
+            ],
+            [
+              "C · unsicher-ambivalent",
+              "Bleibt schon vorher nah, spielt wenig und protestiert heftig. Fremde können kaum trösten.",
+              "Will auf den Arm, drückt sich zugleich wütend weg. Bleibt aufgeregt und findet schwer ins Spiel."
+            ],
+            [
+              "D · desorganisiert",
+              "Unter Stress kann der Handlungsablauf abbrechen. Die Trennung allein erlaubt keine Zuordnung.",
+              "Läuft los, erstarrt plötzlich oder zeigt Angst vor der Person, bei der es Schutz sucht."
+            ]
+          ]
+        },
+        "points": [
+          "Bei Gefahr dient die Bezugsperson als sicherer Hafen für Trost. Von ihr als sicherer Basis aus wagt das Kind Exploration, also die selbstständige Erkundung seiner Umwelt.",
+          "A und C sind organisierte Strategien. A dämpft sichtbare Signale, C verstärkt sie, um Kontakt zu halten. Bei D bricht eine schlüssige Strategie zeitweise zusammen. Das Verfahren ist kein Alltagstest für die Kita."
+        ],
+        "caseStudy": {
+          "scenario": "Zwei Kinder weinen beim Abschied. Nach der Rückkehr kuschelt sich Mia kurz an und baut weiter. Ben klammert, schimpft und lässt die Bausteine liegen.",
+          "analysis": "Bei Mia gelingt der Wechsel vom Trost zum Spiel wie bei B. Bens anhaltende Suche nach Nähe trotz Ärger passt eher zu C.",
+          "action": "Ich beschreibe, was nach der Rückkehr passiert. Aus der Lautstärke des Weinens leite ich keinen Bindungstyp ab.",
+          "sourceBased": false
+        },
+        "takeaway": "Entscheidend ist, wie das Kind bei dieser Person wieder Sicherheit findet und ins Spiel zurückkehrt.",
+        "context": {
+          "title": "Quellen zum Kapitel",
+          "text": "Bindungstheorie mit Filmszenen, Folien 6–14, 24–37 · Bindung, Dateien 02, 05.1, 05.2"
+        }
+      },
+      {
+        "id": "ursachen",
+        "title": "Ursachen unsicherer Bindung",
+        "intro": "Ein Kind lernt aus vielen Situationen, ob seine Signale Hilfe auslösen. Bleibt Trost oft aus oder ist er unvorhersehbar, kann das Kind seine Art verändern, Nähe zu suchen.",
+        "materialIds": [
+          "bk1-lf3-03-bindung-diehl"
+        ],
+        "table": {
+          "headers": [
+            "Erfahrung",
+            "Was erlebt das Kind?",
+            "Mögliche Anpassung"
+          ],
+          "rows": [
+            [
+              "Feinfühligkeit",
+              "Die Bezugsperson bemerkt das Signal, deutet es richtig und reagiert prompt und angemessen.",
+              "Das Kind kann Belastung zeigen und nach dem Trost wieder selbst aktiv werden."
+            ],
+            [
+              "Zurückweisung",
+              "Das Kind sucht bei Schmerz Nähe und hört häufig „Stell dich nicht so an“.",
+              "Weniger zeigen schützt vor erneuter Abweisung. Das Bedürfnis bleibt bestehen (Deaktivierung)."
+            ],
+            [
+              "Wechselhafte Zuwendung",
+              "Auf dieselbe Bitte folgt einmal Trost, ein anderes Mal lange keine Reaktion.",
+              "Das Kind hält die Aufmerksamkeit durch anhaltende Signale aufrecht (Hyperaktivierung)."
+            ],
+            [
+              "Angst und Schutz",
+              "Die Person, die Schutz geben soll, wirkt selbst stark verängstigt oder macht Angst.",
+              "Annäherung und Flucht geraten in Konflikt. Das kann Desorganisation begünstigen."
+            ]
+          ]
+        },
+        "points": [
+          "Feinfühlig handeln heißt auch, ein Wegdrehen als mögliche Bitte um eine Pause zu verstehen. Mehr Körperkontakt wäre dann trotz schneller Reaktion unpassend.",
+          "Dauerstress und Überlastung können verlässliche Antworten erschweren. Weder Armut noch ein einzelner misslungener Abschied belegen eine unsichere Bindung oder mangelnde Zuwendung."
+        ],
+        "caseStudy": {
+          "scenario": "Lina ruft beim Anziehen leise um Hilfe. Oft kommt erst jemand, wenn sie schreit. Inzwischen schreit sie schon beim ersten Versuch.",
+          "analysis": "Lina könnte gelernt haben, dass nur starke Signale eine Antwort auslösen. Das ist eine mögliche Erklärung für ihr Verhalten.",
+          "action": "Ich antworte bereits auf ihren Blick und benenne die nächste Handlung. „Ich sehe den Reißverschluss. Ich halte ihn unten fest, du ziehst.“",
+          "sourceBased": false
+        },
+        "takeaway": "Wiederholte Erfahrung prägt Erwartungen. Aus einer beobachteten Strategie lässt sich die Familiengeschichte nicht zurücklesen.",
+        "context": {
+          "title": "Quellen zum Kapitel",
+          "text": "Bindungstheorie mit Filmszenen, Folien 37–39, 50–54 · Bindung, Dateien 03, 07, 09"
+        }
+      },
+      {
+        "id": "folgen",
+        "title": "Folgen für Verhalten und Entwicklung",
+        "intro": "Wer ständig prüfen muss, ob Hilfe erreichbar ist, hat weniger Aufmerksamkeit für Spiel und Lernen. Manche Kinder suchen dann intensiv Kontakt, andere verbergen ihre Belastung.",
+        "materialIds": [
+          "bk1-lf3-03-bindung-diehl",
+          "bk1-lf3-01-resilienz-professionelle-arbeit"
+        ],
+        "table": {
+          "headers": [
+            "Bereich",
+            "Beobachtbares Verhalten",
+            "Mögliche Folge"
+          ],
+          "rows": [
+            [
+              "Gefühlsregulation",
+              "Das Kind bleibt lange angespannt oder zeigt kaum Gefühle.",
+              "Ohne gemeinsame Beruhigung fehlen Gelegenheiten, selbst mit starken Gefühlen umgehen zu lernen."
+            ],
+            [
+              "Exploration und Lernen",
+              "Es beobachtet ständig die Tür und bricht ein Spiel oft ab.",
+              "Es probiert weniger aus und erlebt seltener, dass es eine Aufgabe selbst bewältigt."
+            ],
+            [
+              "Selbstbild",
+              "Nach einem Fehler versteckt es das Ergebnis und bittet kaum um Hilfe.",
+              "Die Erwartung „Meine Bedürfnisse stören“ kann den Selbstwert belasten."
+            ],
+            [
+              "Soziale Beziehungen",
+              "Ein versehentlicher Stoß wird sofort als Angriff erlebt.",
+              "Unter Stress fällt Mentalisieren schwerer, also eigene und fremde Gefühle, Gedanken und Absichten mitzudenken."
+            ]
+          ]
+        },
+        "points": [
+          "Bei der Co-Regulation hilft ein vertrauter Mensch dem Kind, Erregung zu senken. Wiederholt erlebte Beruhigung unterstützt die spätere Selbstregulation.",
+          "Verlässliche Beziehungen und eigene Erfolgserlebnisse stärken die Resilienz, also die Fähigkeit, Belastungen zu bewältigen. Schwere Vernachlässigung kann viele Entwicklungsbereiche betreffen. Aus unsicherer Bindung allein folgt keine Entwicklungsverzögerung."
+        ],
+        "caseStudy": {
+          "scenario": "Noah puzzelt nur, solange er die Fachkraft sehen kann. Geht sie zum Regal, folgt er ihr und lässt das Puzzle liegen.",
+          "analysis": "Die Aufmerksamkeit wechselt von der Aufgabe zur Frage, ob die Fachkraft erreichbar bleibt. Über Noahs Fähigkeiten beim Puzzeln sagt der Abbruch wenig aus.",
+          "action": "Ich kündige meinen Weg an, bleibe in Sichtweite und kehre wie versprochen zurück. Ich beobachte, ob Noah länger selbst weiterprobiert.",
+          "sourceBased": false
+        },
+        "takeaway": "Unsicherheit kann Lerngelegenheiten einschränken. Schutzfaktoren können den Verlauf verändern.",
+        "context": {
+          "title": "Quellen zum Kapitel",
+          "text": "Bindungstheorie mit Filmszenen, Folien 38–45 · Bindung, Dateien 06, 09 + Brandl"
+        }
+      },
+      {
+        "id": "verhalten",
+        "title": "Herausforderndes Verhalten begleiten",
+        "intro": "Frage zuerst, was das Kind mit seinem Verhalten zu bewältigen versucht. Ein möglicher Wunsch nach Schutz erklärt, warum es so handelt. Wenn es andere verletzt, muss die Fachkraft sofort eingreifen.",
+        "materialIds": [
+          "bk1-lf3-03-bindung-diehl"
+        ],
+        "table": {
+          "headers": [
+            "Verhalten",
+            "Mögliche Funktion",
+            "So reagiert die PFK"
+          ],
+          "rows": [
+            [
+              "Schlagen oder Werfen",
+              "Überforderung entlädt sich körperlich. Worte sind im Moment schwer zugänglich.",
+              "Andere schützen, ruhig stoppen und dableiben. „Ich lasse nicht zu, dass du haust. Ich bleibe hier.“"
+            ],
+            [
+              "Rückzug",
+              "Das Kind vermeidet eine weitere Enttäuschung oder braucht Abstand.",
+              "Nähe anbieten und ein Nein respektieren. „Ich sitze dort drüben. Du kannst mir ein Zeichen geben.“"
+            ],
+            [
+              "Klammern",
+              "Das Kind sichert sich die Verfügbarkeit der Fachkraft.",
+              "Den nächsten Schritt ankündigen, verlässlich zurückkehren und einen kleinen eigenen Versuch ermöglichen."
+            ],
+            [
+              "Kontrollieren",
+              "Das Kind versucht, Unvorhersehbares selbst zu steuern oder für Erwachsene zu sorgen.",
+              "Verantwortung übernehmen und begrenzte Wahl anbieten. „Ich kümmere mich um den Streit. Möchtest du hier oder neben mir warten?“"
+            ]
+          ]
+        },
+        "points": [
+          "Bei hoher Erregung helfen wenige Worte und ein ruhiger Ton. Erst wenn das Kind wieder zuhören kann, lässt sich gemeinsam klären, was passiert ist und was es nächstes Mal tun kann.",
+          "Die eigene Reaktion gehört zur Reflexion. Fühle ich mich abgewiesen oder ständig gefordert? Im Team kann ich prüfen, ob ich mich zurückziehe oder dem Kind zu viel abnehme."
+        ],
+        "caseStudy": {
+          "scenario": "Als die Fachkraft einem anderen Kind die Jacke anzieht, stößt Sam es weg und ruft „Du bist bei mir!“",
+          "analysis": "Der Wechsel der Aufmerksamkeit könnte Sam verunsichern. Auch Ungeduld ist denkbar. Zunächst braucht das gestoßene Kind Schutz.",
+          "action": "Ich gehe dazwischen und sehe nach dem Kind. „Stopp, Schubsen tut weh. Nach dieser Jacke bist du dran.“ Ich halte das ein. Später üben wir „Sagst du mir, wann ich dran bin?“",
+          "sourceBased": false
+        },
+        "takeaway": "Zuerst schützen und beruhigen, danach verstehen und eine konkrete Alternative einüben.",
+        "context": {
+          "title": "Quellen zum Kapitel",
+          "text": "Bindungstheorie mit Filmszenen, Folien 40–42, 51–54 · Bindung, Dateien 04, 09"
+        }
+      },
+      {
+        "id": "stoerungen",
+        "title": "Desorganisation und Bindungsstörungen",
+        "intro": "Bei Typ D gerät das Kind unter Stress in einen Konflikt zwischen Schutzsuche und Angst. Desorganisation ist ein Risikohinweis in einer bestimmten Beziehung. Eine klinische Bindungsstörung erfordert eine eigene fachliche Diagnostik.",
+        "materialIds": [
+          "bk1-lf3-03-bindung-diehl"
+        ],
+        "table": {
+          "headers": [
+            "Einordnung",
+            "Woran zeigt sich der Unterschied?",
+            "Pädagogisches Vorgehen"
+          ],
+          "rows": [
+            [
+              "Typ D",
+              "Bei der Wiederkehr bricht die Annäherung plötzlich ab. Das Kind erstarrt oder nähert sich mit abgewandtem Gesicht.",
+              "Reize reduzieren, Bewegungen ankündigen, Abstand zulassen und ansprechbar bleiben."
+            ],
+            [
+              "Reaktive Bindungsstörung",
+              "Auch bei starker Belastung sucht das Kind selten Trost bei vertrauten Betreuungspersonen und nimmt ihn kaum an. ICD-10 F94.1, ICD-11 6B44.",
+              "Eine vertraute Person bietet regelmäßig ruhigen Kontakt an. Körperliche Nähe bleibt freiwillig."
+            ],
+            [
+              "Bindungsstörung mit Enthemmung",
+              "Das Kind sucht auffallend distanzlos Kontakt zu fremden Erwachsenen und rückversichert sich kaum. ICD-10 F94.2, ICD-11 6B45.",
+              "Bei fremden Personen eng begleiten, klare Schutzregeln vereinbaren und Rückfragen bei der vertrauten Person üben."
+            ]
+          ]
+        },
+        "points": [
+          "Für die klinische Abklärung ist eine Vorgeschichte gravierend unzureichender früher Fürsorge bedeutsam. Weder Schüchternheit noch Kontaktfreude allein rechtfertigen diesen Schluss.",
+          "Methode für die Kita – Anlass, genaues Verhalten, Dauer, eigene Reaktion und Wirkung dokumentieren. Beobachtungen über mehrere Situationen im Team vergleichen und bei anhaltender Sorge fachliche Abklärung anregen. Keine Trennung provozieren."
+        ],
+        "caseStudy": {
+          "scenario": "Ein dreijähriges Mädchen weicht nach dem Abschied Nähe aus. Es steht zehn Minuten am Fenster und spielt nach einer Viertelstunde.",
+          "analysis": "Die Beobachtung zeigt einen Übergang vom Rückzug ins Spiel. Wie das Kind sonst Trost nutzt oder auf die Rückkehr reagiert, bleibt offen.",
+          "action": "Ich biete einen Platz in meiner Nähe an und lasse ihr Zeit. Bei weiteren Abschieden beobachte ich, welche Unterstützung ihr das Ankommen erleichtert.",
+          "sourceBased": true
+        },
+        "takeaway": "Die PFK sorgt für Sicherheit, dokumentiert und vermittelt Unterstützung. Die Diagnose gehört in fachkundige Hände.",
+        "context": {
+          "title": "Quellen zum Kapitel",
+          "text": "Bindungstheorie mit Filmszenen, Folien 58–61 · Bindung, Dateien 04, 09"
+        }
+      },
+      {
+        "id": "arbeitsmodelle",
+        "title": "Wie entstehen innere Arbeitsmodelle?",
+        "intro": "Ein inneres Arbeitsmodell ist eine aus Beziehungserfahrungen entstandene Vorstellung davon, was ich selbst wert bin und was ich von anderen erwarten kann. Es beeinflusst schon vor einer Antwort, ob und wie ich um Hilfe bitte.",
+        "materialIds": [
+          "bk1-lf3-03-bindung-diehl"
+        ],
+        "table": {
+          "headers": [
+            "Schritt",
+            "Was lernt das Kind?",
+            "Handlung der PFK"
+          ],
+          "rows": [
+            [
+              "1 · Erfahrung",
+              "Das Kind stürzt, schaut auf und erlebt wiederholt, wie ein Erwachsener auf den Blick reagiert.",
+              "Den Blick wahrnehmen. „Das hat wehgetan. Soll ich zu dir kommen?“"
+            ],
+            [
+              "2 · Erwartung",
+              "Aus ähnlichen Antworten entstehen ein Selbstbild („Ich bin Hilfe wert“) und ein Bild der anderen („Jemand ist erreichbar“).",
+              "Auch auf kleine Signale verlässlich reagieren und Absprachen einhalten."
+            ],
+            [
+              "3 · Strategie",
+              "Wer Hilfe erwartet, kann sie eher erbitten. Wer Abweisung erwartet, verbirgt vielleicht den Schmerz.",
+              "Auch stillen Kindern Hilfe anbieten, ohne sie zu bedrängen."
+            ],
+            [
+              "4 · Veränderung",
+              "Wiederholte abweichende Erfahrungen können die alte Erwartung korrigieren.",
+              "Nach einem Missverständnis wieder Kontakt aufnehmen, den eigenen Fehler benennen und erneut passend reagieren."
+            ]
+          ]
+        },
+        "points": [
+          "Eine Erwartung kann sich selbst bestätigen. Ein Kind zeigt kaum Not, Erwachsene sehen keinen Hilfebedarf und bleiben fern. Das Kind erlebt erneut, dass es allein zurechtkommen muss.",
+          "Als Denkstütze für die Muster eignet sich die Frage „Wie bekomme ich Schutz?“. Bei B ist Hilfe erreichbar, bei A erscheint Abstand sicherer, bei C scheint nur anhaltendes Rufen zu wirken. Bei D kann ausgerechnet die gesuchte Person Angst auslösen."
+        ],
+        "caseStudy": {
+          "scenario": "Emil zerreißt sein misslungenes Bild und murmelt „Du lachst doch auch“. Die Fachkraft hat das Bild noch gar nicht gesehen.",
+          "analysis": "Emil erwartet offenbar Spott und schützt sich, indem er das Bild versteckt. Woher diese Erwartung stammt, wissen wir nicht.",
+          "action": "„Ich lache dich nicht aus. Soll ich dir das Blatt halten?“ Auch beim nächsten Versuch frage ich nach, bevor ich eingreife. So erlebt Emil Hilfe, die er selbst mitbestimmen kann.",
+          "sourceBased": false
+        },
+        "takeaway": "Viele Antworten formen eine Erwartung. Viele verlässliche Gegenbeispiele können sie verändern.",
+        "context": {
+          "title": "Quellen zum Kapitel",
+          "text": "Bindungstheorie mit Filmszenen, Folien 37–43 · Bindung, Dateien 03, 04, 06, 09"
+        }
+      },
+      {
+        "id": "repraesentation",
+        "title": "Bindungsrepräsentation",
+        "intro": "Bindungsrepräsentation bezeichnet das innere Bild von Bindungserfahrungen. Auch wenn die Bezugsperson gerade fehlt, kann die Vorstellung ihrer Verfügbarkeit beruhigen oder die Erwartung von Zurückweisung auslösen.",
+        "materialIds": [
+          "bk1-lf3-03-bindung-diehl"
+        ],
+        "table": {
+          "headers": [
+            "Ebene",
+            "Leitfrage",
+            "Beispiel"
+          ],
+          "rows": [
+            [
+              "Bindungsverhalten",
+              "Was sehe oder höre ich in dieser Situation?",
+              "Ein Kind fragt vor dem Ausflug dreimal, wer es nachher abholt."
+            ],
+            [
+              "Bindungsrepräsentation",
+              "Welche Vorstellung von sich und vertrauten Menschen könnte das Kind in sich tragen?",
+              "Vielleicht ist es sich unsicher, ob es auch in Abwesenheit der Bezugsperson wichtig bleibt."
+            ],
+            [
+              "Inneres Arbeitsmodell",
+              "Wie leitet diese Vorstellung die Erwartungen und das Handeln?",
+              "„Wenn ich immer wieder nachfrage, kann ich sicher sein, dass ich nicht vergessen werde.“"
+            ]
+          ]
+        },
+        "points": [
+          "Die Begriffe überschneiden sich. Repräsentation betont, was innerlich von einer Beziehung bleibt. Arbeitsmodell betont, wie diese Vorstellung in neuen Situationen wirksam wird. Dieselbe Person kann zu unterschiedlichen Menschen verschiedene Erwartungen haben.",
+          "Im Jugendalter lassen sich zwei unabhängige Dimensionen beschreiben. Bindungsangst betrifft die Sorge, verlassen zu werden. Bindungsvermeidung betrifft das Unbehagen, auf andere angewiesen zu sein. Beide können unterschiedlich stark ausgeprägt sein. Verluste und tragfähige neue Beziehungen können Erwartungen verändern."
+        ],
+        "caseStudy": {
+          "scenario": "Eine Jugendliche lehnt das Gespräch mit einer neuen Fachkraft ab. Später erzählt sie einer vertrauten Kollegin von ihrem Streit.",
+          "analysis": "Der Unterschied spricht dafür, die jeweilige Beziehung zu betrachten. Auch Gewohnheiten in Familie und Kultur beeinflussen, wie offen Menschen Gefühle zeigen.",
+          "action": "Ich respektiere ihre Wahl und bleibe erreichbar. „Du kannst mit ihr sprechen. Wenn du später etwas von mir brauchst, bin ich bis vier hier.“",
+          "sourceBased": false
+        },
+        "takeaway": "Verhalten lässt sich beobachten. Die innere Bedeutung bleibt eine begründungsbedürftige Vermutung, die sich mit neuen Erfahrungen ändern kann.",
+        "context": {
+          "title": "Quellen zum Kapitel",
+          "text": "Bindungstheorie mit Filmszenen, Folien 37, 48–54, 62–63 · Bindung, Dateien 07, 09, 10"
+        }
+      }
+    ]
   }
 ]

@@ -24,3 +24,22 @@ it('öffnet die vier Lernziele ohne Prüfungsmodus und behält die Lesestufe', a
   expect(document.querySelectorAll('.gr-timeline details[open]')).toHaveLength(1);
   expect(screen.getByRole('link',{name:/Quiz · Schwer/}).getAttribute('href')).toBe('/quizze/bk2-lf5-gruppen-transfer');
 });
+
+it('öffnet die sieben Lernziele des dritten GLN mit eigenen Markierungen und Übungen für BK1 LF3', async () => {
+  const user = userEvent.setup();
+  render(<LanguageProvider><MemoryRouter initialEntries={['/lernzettel/bk1-lf3-gln3']}>
+    <Routes><Route path="/lernzettel/:id/:topicId?" element={<StudySheetPage/>}/></Routes>
+  </MemoryRouter></LanguageProvider>);
+  await screen.findByText('Kategoriale Bindungstypen');
+  expect(document.querySelectorAll('.gr-goals a')).toHaveLength(7);
+  expect(document.querySelectorAll('.gr-list details')).toHaveLength(4);
+  await user.click(screen.getByText('Als sicher markieren'));
+  await user.click(screen.getByText('Ausführlich'));
+  await user.click(screen.getByRole('link',{name:'Störungen'}));
+  expect(screen.getByText('1 von 7 sicher')).toBeTruthy();
+  expect(screen.getByText('Reaktive Bindungsstörung')).toBeTruthy();
+  expect(document.querySelectorAll('.gr-list details[open]')).toHaveLength(3);
+  await user.click(screen.getByRole('link',{name:'Repräsentation'}));
+  expect(screen.getByRole('heading',{level:1}).textContent).toBe('Bindungsrepräsentation');
+  expect(screen.getByRole('link',{name:/Quiz · Leicht/}).getAttribute('href')).toBe('/quizze/bk1-lf3-bindung-quiz');
+});

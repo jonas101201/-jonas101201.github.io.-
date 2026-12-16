@@ -97,3 +97,4 @@
  .group-reader .sheet-toolbar .text-link {width:44px;height:44px;justify-content:center}
  .group-reader .gr-space .gr-pet {width:96%}
 }
+.group-reader .gr-goals a, .group-reader .gr-content {overflow-wrap:anywhere;hyphens:auto}
