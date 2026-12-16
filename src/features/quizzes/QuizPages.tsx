@@ -133,8 +133,8 @@ function QuizSession({ quiz, mode }: {
     const answer = answers[question.id];
     const correct = checked && isCorrect(question, answer);
     const isLast = index === questions.length - 1;
-    return <div className="learning-session quiz-live" data-paused={paused}>{sessionHeader}
-    <section className="question-card glass"><div className="quiz-kicker"><p className="eyebrow">{tr({ single: 'EINE ANTWORT', multiple: 'MEHRERE ANTWORTEN MÖGLICH', boolean: 'RICHTIG ODER FALSCH', matching: 'ZUORDNUNG' }[question.type])}</p><QuizEmblem id={quiz.id}/></div><h2 ref={focus} tabIndex={-1}>{tr(question.prompt)}</h2>
+    return <div className="learning-session quiz-live" data-mode={mode} data-paused={paused}>{sessionHeader}
+    <section className="question-card"><div className="quiz-kicker"><p className="eyebrow">{tr({ single: 'EINE ANTWORT', multiple: 'MEHRERE ANTWORTEN MÖGLICH', boolean: 'RICHTIG ODER FALSCH', matching: 'ZUORDNUNG' }[question.type])}</p><QuizEmblem id={quiz.id}/></div><h2 ref={focus} tabIndex={-1}>{tr(question.prompt)}</h2>
       <AnswerInputs key={question.id} question={question} answer={answer} disabled={checked} onChange={a => setAnswers(p => ({ ...p, [question.id]: a }))}/>
       {checked && <div className={correct ? "quiz-talk celebrate" : "quiz-talk"}><QuizPet/><div role="status" className={`feedback ${correct ? 'success' : 'incorrect'}`}><strong>{correct ? <CircleCheck size={20}/> : <X size={20}/>} {correct ? tr('Richtig beantwortet!') : tr('Noch nicht ganz.')}</strong>{!correct && <p>{tr("Richtige Antwort: ")}{solution(question, tr)}</p>}<p>{tr(question.explanation)}</p><MaterialSources ids={question.materialIds}/></div></div>}
       <div ref={actions} className="question-actions"><span className="muted">{mode === 'exam' ? tr('Auswertung am Ende') : tr('Direktes Feedback')}</span>{mode === 'learn' && !checked ? <button className="button primary" disabled={!isComplete(question, answer)} onClick={() => setChecked(true)}>{tr("Antwort pr\u00FCfen")}<Check size={17}/></button> : <button className="button primary" disabled={!isComplete(question, answer)} onClick={() => {

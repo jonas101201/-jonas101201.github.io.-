@@ -59,3 +59,49 @@
 .quiz-live .learning-session-header .page-heading{flex-direction:row}
 .quiz-live[data-paused=true] :is(.quiz-orbit,.quiz-talk .feedback,.quiz-talk.celebrate .quiz-pet,.quiz-meter circle){animation:none}
 .quiz-live .quiz-meter circle[stroke-dasharray="0 100"]{stroke:none}
+
+/* Quiet reading surface: reserve elevation for the selected answer and primary action. */
+.quiz-live {max-width:720px}
+.quiz-live .learning-session-header .page-heading {margin:0 0 .45rem}
+.quiz-live .learning-session-header .page-heading h1 {font-size:clamp(1rem,2vw,1.3rem);font-weight:550;letter-spacing:-.02em}
+.quiz-live .page-heading .eyebrow,.quiz-live .quiz-kicker .eyebrow {font-weight:500;letter-spacing:.04em}
+.quiz-live .learning-session-header .quiz-pet{width:64px}
+.quiz-live .learning-session-header progress {height:5px;display:block;margin:7px 0 0}
+.quiz-live .question-card {padding:0;margin:18px 0 0;background:none;border:none;box-shadow:none}
+.quiz-live .quiz-kicker .quiz-emblem {padding:0;background:none;box-shadow:none;font-size:.81rem;font-weight:500;color:var(--clay-ink)}
+.quiz-live .quiz-kicker .quiz-emblem svg{width:16px}
+.quiz-live .question-card h2{font-weight:550;line-height:1.42;letter-spacing:-.012em;font-size:clamp(1.13rem,2.4vw,1.38rem);margin:8px 0 18px}
+.quiz-live .answer-options{gap:9px}
+:root[data-theme] .app-shell .quiz-live .question-card .answer-option {
+  position:relative;min-height:50px;padding:10px 13px;font-size:1rem;font-weight:400;
+  border-radius:14px;box-shadow:inset 0 0 0 1px var(--clay-line);border:0;
+}
+:root[data-theme] .app-shell .quiz-live .question-card .answer-option:not(.selected,.correct,.wrong){background:var(--clay-panel)}
+:root[data-theme] .app-shell .quiz-live .question-card .answer-option.selected{background:color-mix(in srgb,var(--aqua) 12%,var(--clay-panel));box-shadow:inset 0 0 0 1.5px var(--aqua)}
+.quiz-live .answer-option input{position:absolute;opacity:0;width:1px;height:1px}
+:root[data-theme] .app-shell .quiz-live .question-card .answer-option .answer-letter {
+  width:27px;height:27px;border:0;border-radius:50%;font-weight:550;font-size:.82rem;
+  background:var(--clay-base);color:var(--clay-ink);box-shadow:none
+}
+:root[data-theme] .app-shell .quiz-live .question-card .answer-option:has(input[type=checkbox]) .answer-letter{border-radius:7px}
+:root[data-theme] .app-shell .quiz-live .question-card .answer-option:has(input:checked) .answer-letter{background:var(--aqua);color:var(--clay-base)}
+.quiz-live .answer-option svg {margin-left:auto}
+.quiz-live .question-actions {margin-top:16px;padding:0;border:0}
+.quiz-live .quiz-talk {gap:8px;margin:14px 0}
+.quiz-live .quiz-talk .quiz-pet{width:48px}
+:root[data-theme] .app-shell .quiz-live .quiz-talk .feedback{padding:12px 14px;border:0;border-radius:15px;box-shadow:none;font-size:.94rem}
+.quiz-live .feedback .material-sources summary{padding:5px 0}
+.quiz-live .quiz-meter{width:128px;height:128px}
+.quiz-live .quiz-meter .result-percent{font-size:1.85rem}
+@media(max-width:760px){
+  main:has(.quiz-live) .breadcrumbs,.app-shell:has(.quiz-live) .breadcrumbs {display:none}
+  .quiz-live .learning-session-header .back-link {margin:0 0 .3rem;min-height:36px}
+  .quiz-live[data-mode=learn] .page-heading .muted {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .quiz-live .question-actions .button{min-height:45px}
+}
+:root[data-theme] .app-shell .quiz-live .question-card,
+:root[data-theme] .app-shell .quiz-live .matching-inputs label {
+  background:transparent;box-shadow:none;border:0;backdrop-filter:none;
+}
+:root[data-theme] .app-shell .quiz-live .matching-inputs label {padding:4px 0;gap:6px}
+.quiz-live .learning-session-header .quiz-progress {margin-bottom:0}
