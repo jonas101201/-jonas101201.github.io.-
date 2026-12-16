@@ -6184,5 +6184,16 @@
   "Wiederholt verlässliche Hilfe kann die bisherige Erwartung verändern.": "Неодноразова надійна допомога може змінити очікування.",
   "Was ist sichtbar? Das Kind fragt dreimal nach der Abholung.": "Що видно? Дитина тричі питає, хто її забере.",
   "Welches innere Bild könnte dahinterstehen? Vielleicht fürchtet das Kind, vergessen zu werden.": "Яке уявлення за цим стоїть? Можливо, дитина боїться, що про неї забудуть.",
-  "Wie lenkt das Bild die Handlung? Wiederholtes Nachfragen könnte Sicherheit geben.": "Як уявлення керує діями? Повторні питання можуть заспокоювати."
+  "Wie lenkt das Bild die Handlung? Wiederholtes Nachfragen könnte Sicherheit geben.": "Як уявлення керує діями? Повторні питання можуть заспокоювати.",
+  "{0} richtig": "Правильно — {0}",
+  "{0} falsch": "Неправильно — {0}",
+  "Frage {0}": "Запитання {0}",
+  "Im Lernzettel ansehen": "Переглянути в конспекті",
+  "Quiz verlassen?": "Вийти з тесту?",
+  "Diese Runde wird beim Verlassen verworfen. Deine bisherigen Ergebnisse bleiben erhalten.": "Після виходу цей раунд буде втрачено. Попередні результати збережуться.",
+  "Versuche: {0}": "Спроб — {0}",
+  "Bestleistung": "Найкращий результат",
+  "{0} richtige Antworten in Folge": "Правильних відповідей поспіль — {0}",
+  "Quiz starten": "Почати тест",
+  "Beantwortet: {0} von {1}": "Дано відповідей — {0} із {1}"
 }

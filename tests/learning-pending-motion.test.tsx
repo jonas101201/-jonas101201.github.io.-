@@ -73,3 +73,20 @@ it.each(['lernen','pruefung'])('reveals solution states only after checking in l
   expect(Boolean(container.querySelector('.answer-option.correct'))).toBe(mode==='lernen');
   expect(Boolean(container.querySelector('.quiz-talk'))).toBe(mode==='lernen');
 });
+
+it('retains the selected answer when the exit dialog is dismissed', () => {
+  const {container}=show('/quizze/bk1-lf3-bindung-quiz?modus=lernen');
+  const dialog=container.querySelector('dialog')!;
+  dialog.showModal=()=>dialog.setAttribute('open','');
+  dialog.close=()=>dialog.removeAttribute('open');
+  const input=container.querySelector<HTMLInputElement>('.answer-option input')!;
+  fireEvent.click(input);
+  fireEvent.click(container.querySelector('.q-top a')!);
+  expect(dialog.open).toBe(true);
+  fireEvent.click(screen.getByRole('button',{name:'Weiterlernen'}));
+  expect(dialog.open).toBe(false);
+  expect(input.checked).toBe(true);
+  fireEvent.click(screen.getByRole('button',{name:'Antwort prüfen'}));
+  expect(screen.getByRole('progressbar').getAttribute('value')).toBe('1');
+  expect(container.querySelector('.quiz-progress')?.textContent).toContain('Frage 1 von');
+});

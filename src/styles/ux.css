@@ -91,3 +91,7 @@
   .action-feedback:not(:empty) { animation: page-enter var(--motion-enter) var(--motion-out); }
   @keyframes skeleton-breathe { to { opacity: .45; } }
 }
+
+.quiz-loading{display:grid;gap:14px;width:min(90vw,820px);margin:24px auto}
+.quiz-loading .skeleton-card{height:170px;border-radius:28px}
+.quiz-loading .skeleton-block{height:64px;border-radius:19px}
