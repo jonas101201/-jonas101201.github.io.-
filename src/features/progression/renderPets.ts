@@ -98,7 +98,8 @@ export function mount(
         state.paused ? 10 : clock - start,
       );
       const size = canvas.width;
-      if (renderer.domElement.width < size) renderer.setSize(size, size, false);
+      if (renderer.domElement.width < size || renderer.domElement.height < size)
+        renderer.setSize(size, size, false);
       renderer.setViewport(0, 0, size, size);
       renderer.setScissor(0, 0, size, size);
       renderer.setScissorTest(true);
@@ -127,7 +128,7 @@ export function mount(
           512,
           Math.max(128, Math.ceil(w * Math.min(devicePixelRatio + 1, 3))),
         );
-    if (canvas.width !== size) {
+    if (canvas.width !== size || canvas.height !== size) {
       canvas.width = canvas.height = size;
       last = -1;
     }
