@@ -34,7 +34,7 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', rea
   const poster = accessoryPreview && id === 'orbit' ? accessoryPreview + '-accessory.webp'
     : stage || expressionSuffix ? id + '-stage-' + stage + expressionSuffix + '.webp' : id + '-poster.webp';
   const layered = Boolean(accessoryPreview || expressionSuffix || layers.length);
-  const canPlay = (typeof WebGL2RenderingContext==='undefined'||(id!=='orbit'&&id!=='ember')) && !smooth && interactive && visible && !paused && !layered && motion !== 'still';
+  const canPlay = (typeof WebGL2RenderingContext==='undefined'||(id!=='orbit'&&id!=='ember'&&id!=='pflanziska')) && !smooth && interactive && visible && !paused && !layered && motion !== 'still';
   // The HD set covers every base character and all four Orbit stages.
   const hdMotion = canPlay && (stage === 0 || id === 'orbit');
   const sprite = canPlay

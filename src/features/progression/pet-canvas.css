@@ -8,3 +8,6 @@
 .companion-figure[data-companion-color="companion-indigo"] canvas{filter:sepia(.3) hue-rotate(174deg) saturate(1.35)}
 .pet-reward{position:fixed;inset:calc(1rem + env(safe-area-inset-top)) 1rem auto auto;z-index:90;pointer-events:none;display:flex;align-items:center;padding:.5rem 1rem;border-radius:1.5rem;max-width:90vw}
 .pet-reward span{position:relative;width:6rem;aspect-ratio:1}
+.pet-spotlight{position:absolute;inset:1% 0 1% auto;width:46%;pointer-events:none}
+.pet-spotlight .pet-canvas{object-fit:contain;filter:drop-shadow(0 10px 9px #0a181377)}
+.pet-spotlight:has([data-ready])+img{visibility:hidden}

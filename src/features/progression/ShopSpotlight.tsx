@@ -1,3 +1,4 @@
+import { PetCanvas } from './PetCanvas';
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../../i18n/context';
@@ -24,6 +25,7 @@ export function ShopSpotlight() {
           <p>{tr('Unsere Klassenpflanze. Jetzt auch digital.')}</p>
           <Link className="button primary" to="/fortschritt/begleiter">{tr('Pflanziska entdecken')}</Link>
         </div>
+        <span className="pet-spotlight"><PetCanvas id="pflanziska"/></span>
         <img src={import.meta.env.BASE_URL + 'worlds/pflanziska.webp'} alt="" width="440" height="660" decoding="async"/>
       </article>
       <article className="collection-shop-hero shop-spotlight-garden" data-active={active === 1 || undefined} inert={active !== 1} aria-hidden={active !== 1}>

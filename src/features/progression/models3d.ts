@@ -31,7 +31,8 @@ import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 const templates = new Map<string, Promise<T.Group>>();
 export function loadPortrait(id: CompanionId) {
-  const file = id === "orbit" ? "Orbit" : "Ember";
+  const file =
+    id === "pflanziska" ? "Pflanziska" : id === "orbit" ? "Orbit" : "Ember";
   let task = templates.get(file);
   if (!task) {
     task = new GLTFLoader()
@@ -177,9 +178,13 @@ export function buildModel(
 
   const model = template.clone();
   scene.add(model);
-  model.position.y = -1.17;
+  const plant = id === "pflanziska";
+  model.position.y = plant ? -1.72 : -1.17;
+  if (plant) model.scale.setScalar(0.955);
   const actor = model.children.find((o) =>
-    o.name.startsWith(id === "orbit" ? "ORBIT" : "EMBER"),
+    o.name.startsWith(
+      plant ? "Pflanziska" : id === "orbit" ? "ORBIT" : "EMBER",
+    ),
   )!;
   const fire = id === "ember";
   const dynamics: Array<(t: number, p: number, w: number) => void> = [];
@@ -218,7 +223,33 @@ export function buildModel(
         o.scale.copy(size).multiplyScalar(Math.min(1, 5 * sin(PI * u)));
       });
     }
-    if (name.startsWith("Eye"))
+    if (name.startsWith("Cotton_tie")) {
+      const path: number[] = o.userData.path;
+      const i = Number(name.slice(-3)) || 0;
+      dynamics.push((t, p, w) => {
+        const u = (t % 6) * 5,
+          k = Math.floor(u) * 3,
+          a = u % 1;
+        if (path)
+          o.position.set(
+            path[k]! * (1 - a) + path[k + 3]! * a,
+            path[k + 1]! * (1 - a) + path[k + 4]! * a,
+            path[k + 2]! * (1 - a) + path[k + 5]! * a,
+          );
+        const angle = (t * tau) / 6;
+        o.rotation.z =
+          -0.056 * sin(2 * angle + i) -
+          0.031 * sin(3 * angle + i) +
+          (p * 0.18 + w * 0.14) * sin(t * 8 + i);
+      });
+    }
+    if (name.startsWith("Paper_charm")) {
+      const i = Number(name.slice(-3)) || 0;
+      dynamics.push((t) => {
+        o.rotation.y = initial.y + 0.34 * (cos((t * tau) / 3 + i) - cos(i));
+      });
+    }
+    if (plant ? name.startsWith("Eyelid") : name.startsWith("Eye"))
       dynamics.push((t, p) => {
         o.scale.y =
           size.y *
@@ -228,13 +259,41 @@ export function buildModel(
       });
     if (!(o instanceof T.Mesh)) return;
     const weights = o.morphTargetInfluences;
-    if (weights)
+    if (plant && weights) {
+      // Three strips periods from Blender's numbered object names.
+      const k = Number(o.parent?.name.slice(-3)) || 0;
+      const j =
+        k < 36
+          ? k
+          : k < 55
+            ? k - 36
+            : k < 69
+              ? k - 55
+              : k < 78
+                ? k - 69
+                : (k - 78) % 10;
+      const angle =
+        k < 69
+          ? j * 2.399 + 0.73
+          : k < 78
+            ? [-0.62, -1.262, -0.776, 0.469, 0.866, 1.172, 1.373, 1.649, 0.57][
+                j
+              ]!
+            : (j * tau) / 10;
+      const phase = k >= 69 && k < 78 ? j * 2.7 : j * 3.48;
+      dynamics.push((t) => {
+        weights[0] =
+          0.69 * sin((t * tau) / 6 + phase) + 0.27 * sin(t * PI + angle);
+      });
+    } else if (weights)
       dynamics.push((t) => {
         weights[0] = sin(t * PI);
         weights[1] = cos(t * 1.5 * PI);
       });
     const m = own(o.material.clone()) as T.MeshStandardMaterial;
     o.material = m;
+    if (plant && m.name.startsWith("Yucca") && !m.name.includes("bark"))
+      m.side = T.DoubleSide;
     if (m.name.match(/Apricot|Liquid amber|Hollow foil/)) {
       m.emissive.set(0x000000);
       m.roughness = 0.42;
@@ -284,28 +343,32 @@ export function buildModel(
     0,
   );
   shadow.rotation.x = -PI / 2;
-  for (const side of sides) {
-    const glow = own(
-      new T.SpriteMaterial({
-        map: texture,
-        color: fire ? 0xff6506 : 0x41bfff,
-        transparent: true,
-        depthWrite: false,
-        blending: T.AdditiveBlending,
-      }),
-    );
-    const sprite = new T.Sprite(glow);
-    sprite.position.set(
-      fire ? side * 0.46 : 0.38 + side * 0.26,
-      fire ? 0.51 : 1.75,
-      fire ? 0.66 : 1.074,
-    );
-    sprite.scale.setScalar(fire ? 1.27 : 0.54);
-    actor.add(sprite);
-    dynamics.push((t, p) => {
-      glow.opacity = 0.32 + 0.07 * sin(3 * t) + p * 0.17;
-    });
-  }
+  if (plant) {
+    shadow.position.y = -1.715;
+    shadow.scale.setScalar(0.72);
+  } else
+    for (const side of sides) {
+      const glow = own(
+        new T.SpriteMaterial({
+          map: texture,
+          color: fire ? 0xff6506 : 0x41bfff,
+          transparent: true,
+          depthWrite: false,
+          blending: T.AdditiveBlending,
+        }),
+      );
+      const sprite = new T.Sprite(glow);
+      sprite.position.set(
+        fire ? side * 0.46 : 0.38 + side * 0.26,
+        fire ? 0.51 : 1.75,
+        fire ? 0.66 : 1.074,
+      );
+      sprite.scale.setScalar(fire ? 1.27 : 0.54);
+      actor.add(sprite);
+      dynamics.push((t, p) => {
+        glow.opacity = 0.32 + 0.07 * sin(3 * t) + p * 0.17;
+      });
+    }
   const lamp = new T.PointLight(0xff660f, 2, 3);
   if (fire) {
     lamp.position.set(0.13, -0.69, 0.55);
@@ -316,10 +379,14 @@ export function buildModel(
       loop(
         body,
         blue,
-        fire ? -0.08 + side * 0.23 : 0.38 + side * 0.254,
-        fire ? -0.11 : 0.56,
-        0.99,
-        0.128,
+        plant
+          ? -0.16 + side * 0.082
+          : fire
+            ? -0.08 + side * 0.23
+            : 0.38 + side * 0.254,
+        plant ? -0.19 : fire ? -0.11 : 0.56,
+        plant ? 0.22 : 0.99,
+        plant ? 0.059 : 0.128,
         0.012,
       );
   if (stage > 0 || look.rings) {
@@ -410,7 +477,9 @@ export function buildModel(
     const p = pose === "encourage" ? 0 : beat,
       w = pose === "greet" ? beat : 0;
     const phase = t * tempo[id];
-    actor.position.y = 0.025 * sin(phase) + p * (pose === "joy" ? 0.16 : 0.085);
+    actor.position.y = plant
+      ? 0.061 * p
+      : 0.025 * sin(phase) + p * (pose === "joy" ? 0.16 : 0.085);
     actor.rotation.y =
       initial.y +
       0.082 * sin(phase * 0.64) +
@@ -425,6 +494,7 @@ export function buildModel(
           : pose === "celebrate"
             ? p * 0.13 * sin(4 * PI * u)
             : w * 0.065);
+    if (plant) actor.rotation.z *= 0.55;
     root.position.y = actor.position.y;
     lamp.intensity = 2 + 0.37 * sin(phase * 2) + p;
     dynamics.forEach((fn) => fn(t, p, w));

@@ -83,7 +83,7 @@ export function CosmeticSurface({ preview = false }: { preview?: boolean | 'stud
     const before=prior.current;
     prior.current=optedIn&&!preview?state.owned:undefined;
     if(!before||!prior.current)return;
-    const earned=companions.find(c=>c.id==='ember'&&!before.includes(c.id)&&state.owned.includes(c.id));
+    const earned=companions.find(c=>(c.id==='ember'||c.id==='pflanziska')&&!before.includes(c.id)&&state.owned.includes(c.id));
     if(earned)setReward(earned);
   },[state.owned,optedIn,preview]);
   useEffect(()=>{

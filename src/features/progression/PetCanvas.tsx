@@ -31,7 +31,7 @@ export function PetCanvas({
   useEffect(() => {
     const canvas = ref.current;
     if (
-      (id !== "orbit" && id !== "ember") ||
+      (id !== "orbit" && id !== "ember" && id !== "pflanziska") ||
       !canvas ||
       !window.WebGL2RenderingContext ||
       !window.IntersectionObserver
