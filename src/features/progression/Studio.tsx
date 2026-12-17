@@ -96,7 +96,7 @@ export function Studio() {
         <button type="button" className="button secondary studio-area-jump" onClick={() => revealPane(editPane.current)}>{tr('Design bearbeiten')}</button>
         {area === 'companion' ? <>
           <div className="studio-character-preview">
-            <CompanionVisual key={greeting} id={character.id} look={look} stage={stage} motion={greeting ? 'greet' : 'idle'} interactive/>
+            <CompanionVisual id={character.id} look={look} stage={stage} motion={greeting ? 'greet' : 'idle'} interactive/>
             <strong>{character.name}</strong>
           </div>
           <div className="studio-character-tools">

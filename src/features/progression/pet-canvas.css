@@ -1,0 +1,10 @@
+.pet-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;visibility:hidden}
+.pet-canvas[data-ready]{visibility:visible}
+.companion-figure:has(>.pet-canvas[data-ready]) .companion-figure-art,
+.quiz-orbit:has(.pet-canvas[data-ready]) img,.gr-orbit:has(.pet-canvas[data-ready]) img,
+.gr-orbit:has(.pet-canvas[data-ready]) .gr-eyes{visibility:hidden}
+.quiz-orbit:has(.pet-canvas[data-ready]):after{display:none}
+.companion-figure[data-body="body-mercury"] canvas{filter:grayscale(.85) brightness(1.1)}
+.companion-figure[data-companion-color="companion-indigo"] canvas{filter:sepia(.3) hue-rotate(174deg) saturate(1.35)}
+.pet-reward{position:fixed;inset:calc(1rem + env(safe-area-inset-top)) 1rem auto auto;z-index:90;pointer-events:none;display:flex;align-items:center;padding:.5rem 1rem;border-radius:1.5rem;max-width:90vw}
+.pet-reward span{position:relative;width:6rem;aspect-ratio:1}

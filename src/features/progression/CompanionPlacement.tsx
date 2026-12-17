@@ -33,7 +33,7 @@ export function CompanionPlacement({ context, encouraging = false, fallback, chi
       <button type="button" className="active-companion companion-greeting"
         aria-label={tr('Bewegung von {0} abspielen', [character.name])}
         onClick={replay}>
-        <CompanionVisual key={reaction} id={character.id} stage={development.stage} look={look} motion={reaction ? 'greet' : 'idle'} interactive/>
+        <CompanionVisual id={character.id} stage={development.stage} look={look} motion={reaction ? 'greet' : 'idle'} interactive/>
         <span>{character.name}</span>
       </button>
       <div className="companion-speech companion-home-dialogue">
@@ -48,8 +48,8 @@ export function CompanionPlacement({ context, encouraging = false, fallback, chi
   if (children) return <div className="glass active-companion-home">
     <button type="button" className="active-companion companion-greeting"
       aria-label={tr('Bewegung von {0} abspielen', [character.name])} onClick={replay}>
-      <CompanionVisual key={reaction} id={character.id} stage={development.stage} look={look}
-        motion={reaction ? encouraging ? 'greet' : 'celebrate' : 'idle'} onVisible={playCompletion} interactive/>
+      <CompanionVisual id={character.id} stage={development.stage} look={look}
+        reaction={reaction&&encouraging?'encourage':undefined} motion={reaction ? encouraging ? 'greet' : 'celebrate' : 'idle'} onVisible={playCompletion} interactive/>
       <span>{character.name}</span>
     </button>
     <div className="companion-speech companion-home-dialogue">
@@ -58,6 +58,6 @@ export function CompanionPlacement({ context, encouraging = false, fallback, chi
     </div>
   </div>;
   return <div className="active-companion active-companion-completion" aria-hidden="true">
-    <CompanionVisual id={character.id} stage={development.stage} look={look} motion={reaction ? encouraging ? 'greet' : 'celebrate' : 'idle'} onVisible={playCompletion} interactive/>
+    <CompanionVisual id={character.id} stage={development.stage} look={look} reaction={reaction&&encouraging?'encourage':undefined} motion={reaction ? encouraging ? 'greet' : 'celebrate' : 'idle'} onVisible={playCompletion} interactive/>
   </div>;
 }

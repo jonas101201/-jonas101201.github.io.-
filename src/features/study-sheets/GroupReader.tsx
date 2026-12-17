@@ -1,3 +1,4 @@
+import { PetCanvas } from '../progression/PetCanvas';
 import { lazy, Suspense, useState, useRef, useEffect } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { Brain, HeartHandshake, Shield, Sprout, Eye, MessagesSquare, Users, Handshake, Shapes, Route, ArrowLeft, ArrowRight, BookOpen, Check, CircleCheck, Layers, Lightbulb, Printer, Target, CalendarDays, ChevronDown, Sparkles } from 'lucide-react';
@@ -31,7 +32,7 @@ function ReaderCompanion() {
     return () => observer.disconnect();
   }, [shown]);
   if (!shown) return null;
-  const orbit = <span className="gr-orbit"><img src={import.meta.env.BASE_URL+'worlds/orbit.webp'} width="320" height="296" alt=""/><span className="gr-eyes"><i/><i/></span></span>;
+  const orbit = <span className="gr-orbit"><img src={import.meta.env.BASE_URL+'worlds/orbit.webp'} width="320" height="296" alt=""/><PetCanvas id="orbit"/><span className="gr-eyes"><i/><i/></span></span>;
   return <div ref={holder} className="gr-space" data-paused={paused || !visible}>
     <Sparkles aria-hidden="true"/>
     <Suspense fallback={orbit}>{personal ? <PersonalPet/> : <OrbitButton paused={paused}>{orbit}</OrbitButton>}</Suspense>

@@ -34,7 +34,7 @@ export function CosmeticTryOn({ item, state, condition, close }: { item: Cosmeti
         </div>
         {mode === 'art' ? <CosmeticArtwork item={item}/> :
           companion ? <div className="studio-character-preview">
-            <CompanionVisual key={greeting} id={character} look={look} stage={companionProgress(state, character).stage} motion={greeting ? 'greet' : 'idle'} interactive/>
+            <CompanionVisual id={character} look={look} stage={companionProgress(state, character).stage} motion={greeting ? 'greet' : 'idle'} interactive/>
           </div> : effect ? <StudioPreview key={replay} look={look}/> : <LookPreviewFrame look={look}/>}
       </div>
       <div className="item-try-on-info">

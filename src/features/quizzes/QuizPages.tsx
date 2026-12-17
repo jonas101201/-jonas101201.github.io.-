@@ -1,3 +1,4 @@
+import { PetCanvas } from '../progression/PetCanvas';
 import { useStudioMotionPaused } from '../progression/studioMotion';
 import { CompletionReward } from '../progression/CompletionReward';
 import { recordLearningCompletion } from '../progression/completion';
@@ -22,12 +23,12 @@ import './quiz.css';
 
 const PersonalPet = lazy(() => import('../study-sheets/ReaderPet'));
 
-function QuizPet() {
+function QuizPet({pose}:{pose?:import('../progression/models3d').Pose}) {
     const [visible] = useCompanionVisibility();
     const personal = useProgressionConsent();
     if (!visible) return null;
-    const orbit = <span className="quiz-orbit"><img src={import.meta.env.BASE_URL+'worlds/orbit.webp'} alt="Orbit" width="320" height="296"/></span>;
-    return <div className="quiz-pet">{personal ? <Suspense fallback={orbit}><PersonalPet/></Suspense> : orbit}</div>;
+    const orbit = <span className="quiz-orbit"><img src={import.meta.env.BASE_URL+'worlds/orbit.webp'} alt="Orbit" width="320" height="296"/><PetCanvas id="orbit" motion={pose}/></span>;
+    return <div className="quiz-pet">{personal ? <Suspense fallback={orbit}><PersonalPet pose={pose}/></Suspense> : orbit}</div>;
 }
 
 function QuizEmblem({id}: {id:string}) {
@@ -53,7 +54,7 @@ export function QuizList({ subjectId, learningFieldId, embedded=false, examOnly=
       {!embedded && <div className="q-hero glass">
         <PageHeading eyebrow={subject?tr(subjectName(subject)):classroom.name} title={tr(examOnly?'Prüfungstraining':'Quizze')}
           description={tr(exam?'Quizze ohne Zwischenfeedback. Die Auswertung mit Lösungen erhältst du nach der letzten Frage.':'Lernmodus · Direktes Feedback nach jeder Antwort.')}/>
-        <div className="q-art"><Sparkles/><QuizPet/></div>
+        <div className="q-art"><Sparkles/><QuizPet pose="think"/></div>
       </div>}
       {!examOnly&&<div className="q-config">
         {!embedded&&<div className="inline-filters"><select aria-label={tr("Quiz-Fach")} value={subject} onChange={e => setSubject(e.target.value)}><option value="">{tr("Alle F\u00E4cher")}</option>{catalog.subjects.map(s => <option value={s.id} key={s.id}>{tr(s.title)}</option>)}</select><select aria-label={tr("Quiz-Lernfeld")} disabled={!fields.length} value={field} onChange={e => setField(e.target.value)}><option value="">{tr("Alle Lernfelder")}</option>{fields.map(f => <option key={f.id} value={f.id}>{tr(f.title)}</option>)}</select></div>}
@@ -195,7 +196,7 @@ function QuizSession({ quiz, mode }: {
     return <div className="learning-session quiz-live" data-feedback={checked?(correct?'right':'wrong'):undefined} data-mode={mode} data-paused={paused}>{sessionHeader}
     <section className="question-card" key={question.id}><div className="q-prompt glass"><div className="quiz-kicker"><p className="eyebrow">{tr({ single: 'EINE ANTWORT', multiple: 'MEHRERE ANTWORTEN MÖGLICH', boolean: 'RICHTIG ODER FALSCH', matching: 'ZUORDNUNG' }[question.type])}</p><QuizEmblem id={quiz.id}/></div>{quiz.example&&<ExampleBadge/>}<h2 ref={focus} tabIndex={-1}>{tr(question.prompt)}</h2></div>
       <div className="q-options" data-kind={question.type}><AnswerInputs key={question.id} question={question} answer={answer} disabled={checked} onChange={a => setAnswers(p => ({ ...p, [question.id]: a }))}/></div>
-      {checked && <div className={correct ? "quiz-talk celebrate" : "quiz-talk"}><QuizPet/><div role="status" className={`feedback ${correct ? 'success' : 'incorrect'}`}><strong>{correct ? <CircleCheck size={20}/> : <X size={20}/>} {correct ? tr('Richtig beantwortet!') : tr('Noch nicht ganz.')}</strong>{streak>=3&&<span className="q-streak"><Sparkles size={16}/>{tr('{0} richtige Antworten in Folge',[streak])}{[5,10].includes(streak)&&<Burst/>}</span>}{!correct && <p>{tr("Richtige Antwort: ")}{solution(question, tr)}</p>}<p>{tr(question.explanation)}</p><MaterialSources ids={question.materialIds}/></div></div>}
+      {checked && <div className={correct ? "quiz-talk celebrate" : "quiz-talk"}><QuizPet pose={correct?'joy':'encourage'}/><div role="status"  className={`feedback ${correct ? 'success' : 'incorrect'}`}><strong>{correct ? <CircleCheck size={20}/> : <X size={20}/>} {correct ? tr('Richtig beantwortet!') : tr('Noch nicht ganz.')}</strong>{streak>=3&&<span className="q-streak"><Sparkles size={16}/>{tr('{0} richtige Antworten in Folge',[streak])}{[5,10].includes(streak)&&<Burst/>}</span>}{!correct && <p>{tr("Richtige Antwort: ")}{solution(question, tr)}</p>}<p>{tr(question.explanation)}</p><MaterialSources ids={question.materialIds}/></div></div>}
       <div ref={actions} className="question-actions"><span className="muted">{mode === 'exam' ? tr('Auswertung am Ende') : tr('Direktes Feedback')}</span>{mode === 'learn' && !checked ? <button className="button primary" disabled={!isComplete(question, answer)} onClick={() => {if(!checked){checkedAt.current=performance.now();setChecked(true);}}}>{tr("Antwort pr\u00FCfen")}<Check size={17}/></button> : <button key="advance" className="button primary" disabled={!isComplete(question, answer)} onClick={event => {
                 if (checked && event.detail>0 && performance.now()-checkedAt.current<225) return;
                 if (pendingNext.current) return;

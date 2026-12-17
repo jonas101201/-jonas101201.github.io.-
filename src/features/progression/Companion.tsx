@@ -1,3 +1,4 @@
+import { PetCanvas } from './PetCanvas';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../../i18n/context';
@@ -19,8 +20,8 @@ function hdImage(filename: string) {
   return `${modelRoot}${filename}.webp 176w, ${modelRoot}${filename}-hd.webp 352w`;
 }
 
-export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', expression, interactive = false, smooth = false, accessoryPreview, onVisible }: {
-  id: CompanionId; stage?: number; look?: Look; motion?: CompanionMotion; expression?: CompanionExpression; interactive?: boolean; smooth?: boolean; accessoryPreview?: string; onVisible?: () => void;
+export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', reaction, expression, interactive = false, smooth = false, accessoryPreview, onVisible }: {
+  id: CompanionId; stage?: number; look?: Look; motion?: CompanionMotion; reaction?:import('./models3d').Pose; expression?: CompanionExpression; interactive?: boolean; smooth?: boolean; accessoryPreview?: string; onVisible?: () => void;
 }) {
   const node = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
@@ -33,7 +34,7 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
   const poster = accessoryPreview && id === 'orbit' ? accessoryPreview + '-accessory.webp'
     : stage || expressionSuffix ? id + '-stage-' + stage + expressionSuffix + '.webp' : id + '-poster.webp';
   const layered = Boolean(accessoryPreview || expressionSuffix || layers.length);
-  const canPlay = !smooth && interactive && visible && !paused && !layered && motion !== 'still';
+  const canPlay = (typeof WebGL2RenderingContext==='undefined'||(id!=='orbit'&&id!=='ember')) && !smooth && interactive && visible && !paused && !layered && motion !== 'still';
   // The HD set covers every base character and all four Orbit stages.
   const hdMotion = canPlay && (stage === 0 || id === 'orbit');
   const sprite = canPlay
@@ -54,6 +55,7 @@ export function CompanionVisual({ id, stage = 0, look = {}, motion = 'idle', exp
   const duration = motion === 'still' ? undefined : `${motionDuration[id][motion]}ms`;
   return <div ref={node} className="companion-model companion-figure" data-character={id} data-motion={motion} data-visible={interactive && visible && !paused}
       data-sprite={animated || undefined} data-body={look.body} data-companion-color={look['companion-color']}>
+    <PetCanvas id={id} look={look} stage={stage} expression={face} motion={reaction??motion}/>
     <div className="companion-figure-art">
       <img className="companion-poster" src={modelRoot + (smooth && hasHdPoster ? poster.replace('.webp','-hd.webp') : poster)}
         srcSet={!smooth && hasHdPoster ? hdImage(poster.slice(0, -5)) : undefined} sizes={hasHdPoster ? posterSizes : undefined}
@@ -73,12 +75,13 @@ export function Companion() {
   const { tr } = useI18n();
   const { state, enabled, dispatch } = useProgression();
   const [previewStage, setPreviewStage] = useState<number | null>(null);
-  const [testMotion, setTestMotion] = useState<'idle' | 'greet' | 'celebrate'>('greet');
-  const [replay, setReplay] = useState<{ id: CompanionId; motion: 'idle' | 'greet' | 'celebrate'; count: number }>();
+  type PreviewMotion=Exclude<import('./models3d').Pose,'still'>;
+  const [testMotion, setTestMotion] = useState<PreviewMotion>('greet');
+  const [replay, setReplay] = useState<{ id: CompanionId; motion: PreviewMotion; count: number }>();
   const [previewExpression, setPreviewExpression] = useState<CompanionExpression | undefined>();
   useEffect(() => {
     if (!replay) return;
-    const duration = motionDuration[replay.id][replay.motion];
+    const duration = replay.motion==='unlock'?2250:replay.motion==='idle'?motionDuration[replay.id].idle:1500;
     const timer = window.setTimeout(() => setReplay(undefined), duration + 450);
     return () => window.clearTimeout(timer);
   }, [replay]);
@@ -110,13 +113,17 @@ export function Companion() {
       <label className="studio-field">{tr('Bewegung testen')}
         <select value={testMotion} onChange={event => {
           const value = event.target.value;
-          if (value === 'idle' || value === 'greet' || value === 'celebrate') {
+          if (value==='joy'||value==='think'||value==='unlock'||value==='encourage'||value === 'idle' || value === 'greet' || value === 'celebrate') {
             setTestMotion(value);
             setReplay(undefined);
           }
         }}>
           <option value="idle">{tr('Ruhebewegung')}</option>
           <option value="greet">{tr('Begrüßung')}</option>
+          <option value="think">{tr('Nachdenken')}</option>
+          <option value="joy">{tr('Freude')}</option>
+          <option value="encourage">{tr('Ermutigung')}</option>
+          <option value="unlock">{tr('Freischaltung')}</option>
           <option value="celebrate">{tr('Lernabschluss')}</option>
         </select>
       </label>
@@ -131,7 +138,7 @@ export function Companion() {
             <CompanionVisual key={rehearsing?.count ?? 0} id={item.id}
               stage={previewStage ?? progress.stage} look={rehearsing ? undefined : state.equipped}
               expression={rehearsing ? undefined : previewExpression} interactive={Boolean(rehearsing) || state.activeCompanion === item.id}
-              motion={rehearsing?.motion ?? 'idle'}/>
+              reaction={rehearsing?.motion} motion={rehearsing?.motion==='celebrate'?'celebrate':rehearsing?.motion==='greet'?'greet':'idle'}/>
           </button>
           {item.id === active.id && recommendation && <CompanionSpeech title={recommendation.title} active={Boolean(activeMission)}/>}
           <h3>{item.name} · {tr(item.role)}</h3>

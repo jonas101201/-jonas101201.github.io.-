@@ -1,3 +1,7 @@
+import { useRef } from 'react';
+import { companions } from './companions';
+import { PetCanvas } from './PetCanvas';
+import { useI18n } from '../../i18n/context';
 import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { useBackgroundPreference } from '../../theme/preferences';
 import { compatibleLook, lookVariables, type Look } from './cosmetics';
@@ -72,5 +76,20 @@ export function CosmeticSurface({ preview = false }: { preview?: boolean | 'stud
     root.dataset.studioPaused = '';
     return () => { delete root.dataset.studioPaused; };
   }, [enabled, backgroundPaused, visible]);
-  return null;
+  const {tr}=useI18n();
+  const prior=useRef<typeof state.owned|undefined>(undefined);
+  const [reward,setReward]=useState<typeof companions[number]>();
+  useEffect(()=>{
+    const before=prior.current;
+    prior.current=optedIn&&!preview?state.owned:undefined;
+    if(!before||!prior.current)return;
+    const earned=companions.find(c=>c.id==='ember'&&!before.includes(c.id)&&state.owned.includes(c.id));
+    if(earned)setReward(earned);
+  },[state.owned,optedIn,preview]);
+  useEffect(()=>{
+    if(!reward)return;
+    const timer=setTimeout(()=>setReward(undefined),3500);
+    return ()=>clearTimeout(timer);
+  },[reward]);
+  return reward&&optedIn&&!preview?<aside className="pet-reward glass" role="status"><span><PetCanvas id={reward.id} motion="unlock"/></span>{tr('{0} freigeschaltet',[reward.name])}</aside>:null;
 }
