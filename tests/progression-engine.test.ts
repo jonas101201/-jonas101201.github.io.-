@@ -197,3 +197,13 @@ it('keeps quiz and examination answer totals separate in statistics', () => {
     self: { count: 0 },
   });
 });
+
+it('books a single fixed bonus without XP and preserves redemption through backup', () => {
+  const claim = { type: 'claim-bonus', code: 'test-only', at: at(1) } as const;
+  const state = applyAction(emptyState(), claim);
+  expect(state).toMatchObject({ credits: 8000, xp: 0, events: [] });
+  expect(JSON.stringify(state)).not.toContain(claim.code);
+  const restored = stateSchema.parse(state);
+  expect(applyAction(restored, { ...claim, at: at(3) })).toBe(restored);
+  expect(stateSchema.safeParse({ ...state, credits: 9000, transactions: [{ ...state.transactions[0], credits: 9000 }] }).success).toBe(false);
+});

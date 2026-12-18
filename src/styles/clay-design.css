@@ -446,3 +446,15 @@
     .lernhub-menu[open] { animation: none; }
   }
 }
+
+.settings-grid .progress-secret {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  touch-action: manipulation;
+  user-select: none;
+}

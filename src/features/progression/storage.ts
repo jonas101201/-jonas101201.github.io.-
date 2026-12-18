@@ -174,7 +174,13 @@ async function updateSnapshot(epoch: string | null, change: (snapshot: ProgressS
   });
 }
 
-export function commitAction(action: Action, epoch = readConsent()): Promise<ProgressSnapshot | null> {
+export async function commitAction(action: Action, epoch = readConsent()): Promise<ProgressSnapshot | null> {
+  // Check before starting IndexedDB work. The code never enters the saved snapshot.
+  if (action.type === 'claim-bonus') {
+    const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(action.code.trim()));
+    const digest = Array.from(new Uint8Array(bytes), byte => byte.toString(16).padStart(2, '0')).join('');
+    if (digest !== 'ee5458c9b371557ea4573daf960866757cdefe0b5d2299510a42407298fc9302') return null;
+  }
   return updateSnapshot(epoch, async snapshot => {
     const state = applyAction(snapshot.state, action);
     return state === snapshot.state ? snapshot : { ...snapshot, state };

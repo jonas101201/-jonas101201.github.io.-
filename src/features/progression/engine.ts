@@ -42,7 +42,9 @@ const learningEventSchema = z.strictObject({
 
 export type LearningEvent = z.infer<typeof learningEventSchema>;
 
-const transactionKinds = ['activity', 'review', 'improvement', 'mission', 'challenge', 'collection', 'purchase'] as const;
+const bonusId = 'bonus:private-8000';
+export const hasPrivateBonus = (state: State) => state.transactions.some(tx => tx.id === bonusId);
+const transactionKinds = ['bonus', 'activity', 'review', 'improvement', 'mission', 'challenge', 'collection', 'purchase'] as const;
 const transactionSchema = z.strictObject({
   id: keySchema,
   kind: z.enum(transactionKinds),
@@ -86,6 +88,7 @@ const stateDataSchema = z.strictObject({
 
 export type State = z.infer<typeof stateDataSchema>;
 export type Action =
+  | { type: 'claim-bonus'; code: string; at: string }
   | { type: 'complete'; event: LearningEvent }
   | { type: 'cosmetic-buy'; id: string; at: string }
   | { type: 'cosmetic-wishlist'; id: string }
@@ -114,7 +117,10 @@ export const stateSchema = stateDataSchema.superRefine((state, ctx) => {
   for (const transaction of state.transactions) {
     const purchase = transaction.kind === 'purchase';
     const observational = transaction.kind === 'review' || transaction.kind === 'improvement';
-    if (purchase ? transaction.xp !== 0 || transaction.credits >= 0 : transaction.credits < 0 || (!observational && transaction.xp === 0)) {
+    if (transaction.kind === 'bonus' || transaction.id === bonusId) {
+      if (transaction.kind !== 'bonus' || transaction.id !== bonusId || transaction.xp !== 0 ||
+          transaction.credits !== 8000 || transaction.eventId !== undefined) inconsistent('transactions');
+    } else if (purchase ? transaction.xp !== 0 || transaction.credits >= 0 : transaction.credits < 0 || (!observational && transaction.xp === 0)) {
       inconsistent('transactions');
       break;
     }
@@ -197,7 +203,7 @@ function grant(state: State, transaction: Transaction) {
   state.transactions.push(transaction);
 }
 
-function reward(state: State, kind: Exclude<Transaction['kind'], 'purchase'>, id: string, title: string, at: string, amounts: Reward, eventId?: string) {
+function reward(state: State, kind: Exclude<Transaction['kind'], 'purchase' | 'bonus'>, id: string, title: string, at: string, amounts: Reward, eventId?: string) {
   grant(state, { id: `${kind}:${id}`, kind, title, at, ...amounts, ...(eventId === undefined ? {} : { eventId }) });
 }
 
@@ -337,6 +343,10 @@ export function applyAction(current: State, action: Action): State {
   const state = structuredClone(current);
   switch (action.type) {
     case 'complete': return completeActivity(state, structuredClone(action.event)) ? state : current;
+    case 'claim-bonus':
+      if (hasPrivateBonus(current)) return current;
+      grant(state, { id: bonusId, kind: 'bonus', title: 'Einmalbonus', at: action.at, xp: 0, credits: 8000 });
+      return state;
     case 'cosmetic-buy': {
       const item = cosmeticById(action.id);
       if (!item || item.condition.type !== 'credits' || state.owned.includes(item.id) || !cosmeticAvailable(state, item.id)) return current;
